@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 850" width="960" height="850" role="img" aria-label="Map of the 18 project steps. PD, LGD and EAD are built separately after step 6 and join at step 12, expected loss. Monitoring in step 18 loops back to step 6." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>18 steps: three models meet at step 12</title>
+<rect x="0.5" y="0.5" width="959" height="849" rx="10" fill="#ffffff" stroke="#d8dade"/><text x="32" y="50" font-size="25" fill="#15171a" font-weight="600" text-anchor="start">18 steps: three models meet at step 12</text>
+<line x1="1" y1="220" x2="959" y2="220" stroke="#d8dade" stroke-width="1" />
+<line x1="1" y1="344" x2="959" y2="344" stroke="#d8dade" stroke-width="1" />
+<line x1="1" y1="538" x2="959" y2="538" stroke="#d8dade" stroke-width="1" />
+<line x1="1" y1="662" x2="959" y2="662" stroke="#d8dade" stroke-width="1" />
+<path d="M876 722L918 722Q930 722 930 710L930 222Q930 210 918 210L876 210" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/>
+<path d="M64 474L64 722" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/>
+<path d="M64 156L876 156" fill="none" stroke="#15171a" stroke-width="5" stroke-linecap="round" />
+<path d="M876 156L876 198Q876 210 864 210L76 210Q64 210 64 222L64 280" fill="none" stroke="#15171a" stroke-width="5" stroke-linecap="round" />
+<path d="M605.333 404L732.05 404Q744.05 404 744.05 416L744.05 516Q744.05 528 756.05 528L856 528Q868 528 868 540L868 598" fill="none" stroke="#15171a" stroke-width="5" stroke-linecap="round" />
+<path d="M605.333 404L732.05 404Q744.05 404 744.05 416L744.05 516Q744.05 528 732.05 528L617.333 528Q605.333 528 605.333 540L605.333 598" fill="none" stroke="#15171a" stroke-width="5" stroke-linecap="round" />
+<path d="M605.333 598L334.667 598" fill="none" stroke="#15171a" stroke-width="5" stroke-linecap="round" />
+<path d="M605.333 598L605.333 722" fill="none" stroke="#15171a" stroke-width="5" stroke-linecap="round" />
+<path d="M334.667 598L334.667 640Q334.667 652 346.667 652L593.333 652Q605.333 652 605.333 664L605.333 722" fill="none" stroke="#15171a" stroke-width="5" stroke-linecap="round" />
+<path d="M876 598L876 640Q876 652 864 652L617.333 652Q605.333 652 605.333 664L605.333 722" fill="none" stroke="#15171a" stroke-width="5" stroke-linecap="round" />
+<path d="M64 722L876 722" fill="none" stroke="#15171a" stroke-width="5" stroke-linecap="round" />
+<path d="M64 280L876 280" fill="none" stroke="#e8480a" stroke-width="5" stroke-linecap="round" />
+<path d="M605.333 280L605.333 404" fill="none" stroke="#e8480a" stroke-width="5" stroke-linecap="round" />
+<path d="M876 280L876 598" fill="none" stroke="#e8480a" stroke-width="5" stroke-linecap="round" />
+<path d="M64 280L64 474" fill="none" stroke="#008a5e" stroke-width="5" stroke-linecap="round" />
+<path d="M64 474L593.333 474Q605.333 474 605.333 462L605.333 404" fill="none" stroke="#008a5e" stroke-width="5" stroke-linecap="round" />
+<path d="M72 280L72 322Q72 334 84 334L322.667 334Q334.667 334 334.667 346L334.667 404" fill="none" stroke="#2457d6" stroke-width="5" stroke-linecap="round" />
+<path d="M334.667 404L605.333 404" fill="none" stroke="#2457d6" stroke-width="5" stroke-linecap="round" />
+<polygon points="923,447.0 937,447.0 930,434.0" fill="#8a9099"/>
+<text x="90" y="122" font-size="15" fill="#5b6068" font-weight="600" text-anchor="start">Phase 01  Data</text>
+<text x="90" y="246" font-size="15" fill="#5b6068" font-weight="600" text-anchor="start">Phase 02  Credit risk models</text>
+<text x="90" y="370" font-size="15" fill="#5b6068" font-weight="600" text-anchor="start">Phase 03  Financial risk</text>
+<text x="90" y="564" font-size="15" fill="#5b6068" font-weight="600" text-anchor="start">Phase 04  Strategy</text>
+<text x="90" y="688" font-size="15" fill="#5b6068" font-weight="600" text-anchor="start">Phase 05  Deployment</text>
+<rect x="43" y="135" width="42" height="42" rx="10" fill="#15171a" />
+<text x="64" y="162" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">1</text>
+<text x="73" y="196" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">Business</text>
+<circle cx="267" cy="156" r="20" fill="#fff" stroke="#15171a" stroke-width="3"/>
+<text x="267" y="162" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">2</text>
+<text x="276" y="196" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">Get data</text>
+<circle cx="470" cy="156" r="20" fill="#fff" stroke="#15171a" stroke-width="3"/>
+<text x="470" y="162" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">3</text>
+<text x="479" y="196" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">Clean</text>
+<circle cx="673" cy="156" r="20" fill="#fff" stroke="#15171a" stroke-width="3"/>
+<text x="673" y="162" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">4</text>
+<text x="682" y="196" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">Explore</text>
+<circle cx="876" cy="156" r="20" fill="#fff" stroke="#15171a" stroke-width="3"/>
+<text x="876" y="162" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">5</text>
+<text x="867" y="196" font-size="16" fill="#15171a" font-weight="400" text-anchor="end">Features</text>
+<circle cx="64" cy="280" r="20" fill="#fff" stroke="#15171a" stroke-width="3"/>
+<text x="64" y="286" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">6</text>
+<text x="82" y="320" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">Split and select</text>
+<circle cx="334.667" cy="280" r="20" fill="#fff" stroke="#15171a" stroke-width="3"/>
+<text x="334.667" y="286" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">7</text>
+<text x="343.667" y="320" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">PD model</text>
+<circle cx="605.333" cy="280" r="20" fill="#fff" stroke="#15171a" stroke-width="3"/>
+<text x="605.333" y="286" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">8</text>
+<text x="596.333" y="320" font-size="16" fill="#15171a" font-weight="400" text-anchor="end">Validate</text>
+<rect x="855" y="259" width="42" height="42" rx="10" fill="#15171a" />
+<text x="876" y="286" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">9</text>
+<text x="867" y="320" font-size="16" fill="#15171a" font-weight="400" text-anchor="end">Scorecard</text>
+<rect x="313.667" y="383" width="42" height="42" rx="10" fill="#15171a" />
+<text x="334.667" y="410" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">10</text>
+<text x="343.667" y="444" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">LGD model</text>
+<rect x="43" y="453" width="42" height="42" rx="10" fill="#15171a" />
+<text x="64" y="480" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">11</text>
+<text x="73" y="514" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">EAD estimate</text>
+<rect x="584.333" y="383" width="42" height="42" rx="10" fill="#15171a" />
+<text x="605.333" y="410" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">12</text>
+<text x="596.333" y="444" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">Expected loss</text>
+<rect x="855" y="577" width="42" height="42" rx="10" fill="#15171a" />
+<text x="876" y="604" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">13</text>
+<text x="867" y="638" font-size="16" fill="#15171a" font-weight="400" text-anchor="end">Decide</text>
+<rect x="584.333" y="577" width="42" height="42" rx="10" fill="#15171a" />
+<text x="605.333" y="604" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">14</text>
+<text x="596.333" y="638" font-size="16" fill="#15171a" font-weight="400" text-anchor="end">Portfolio</text>
+<rect x="313.667" y="577" width="42" height="42" rx="10" fill="#15171a" />
+<text x="334.667" y="604" font-size="17" fill="#fff" font-weight="600" text-anchor="middle">15</text>
+<text x="325.667" y="638" font-size="16" fill="#15171a" font-weight="400" text-anchor="end">Stress test</text>
+<circle cx="64" cy="722" r="20" fill="#fff" stroke="#15171a" stroke-width="3"/>
+<text x="64" y="728" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">16</text>
+<text x="73" y="762" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">Explain</text>
+<circle cx="605.333" cy="722" r="20" fill="#fff" stroke="#15171a" stroke-width="3"/>
+<text x="605.333" y="728" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">17</text>
+<text x="596.333" y="762" font-size="16" fill="#15171a" font-weight="400" text-anchor="end">App</text>
+<circle cx="876" cy="722" r="20" fill="#fff" stroke="#15171a" stroke-width="3"/>
+<text x="876" y="728" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">18</text>
+<text x="867" y="762" font-size="16" fill="#15171a" font-weight="400" text-anchor="end">Monitor</text>
+<rect x="578.333" y="377" width="54" height="54" rx="14" fill="none" stroke="#e8480a" stroke-width="4"/>
+<line x1="1" y1="786" x2="959" y2="786" stroke="#d8dade" stroke-width="1" />
+<circle cx="64" cy="817" r="7" fill="#fff" stroke="#15171a" stroke-width="2.5"/>
+<text x="80" y="822" font-size="15" fill="#5b6068" font-weight="400" text-anchor="start">Technical focus</text>
+<rect x="216" y="809" width="16" height="16" rx="4" fill="#15171a" />
+<text x="240" y="822" font-size="15" fill="#5b6068" font-weight="400" text-anchor="start">Financial focus</text>
+<line x1="374" y1="817" x2="396" y2="817" stroke="#e8480a" stroke-width="5" stroke-linecap="round"/>
+<text x="406" y="822" font-size="15" fill="#5b6068" font-weight="400" text-anchor="start">PD</text>
+<line x1="446" y1="817" x2="468" y2="817" stroke="#2457d6" stroke-width="5" stroke-linecap="round"/>
+<text x="478" y="822" font-size="15" fill="#5b6068" font-weight="400" text-anchor="start">LGD</text>
+<line x1="528" y1="817" x2="550" y2="817" stroke="#008a5e" stroke-width="5" stroke-linecap="round"/>
+<text x="560" y="822" font-size="15" fill="#5b6068" font-weight="400" text-anchor="start">EAD</text>
+<line x1="610" y1="817" x2="636" y2="817" stroke="#8a9099" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round"/>
+<text x="646" y="822" font-size="15" fill="#5b6068" font-weight="400" text-anchor="start">Review and retrain</text>
+</svg>

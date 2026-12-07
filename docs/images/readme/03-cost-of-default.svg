@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-label="A $10,000 loan: $4,000 of principal repaid, $6,000 still owed at default, $1,500 recovered, $4,500 lost, so LGD is 75 percent" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>A $10,000 loan: $4,000 of principal repaid, $6,000 still owed at default, $1,500 recovered, $4,500 lost, so LGD is 75 percent</title>
+<rect x=".5" y=".5" width="959" height="339" rx="10" fill="#fff" stroke="#d8dade"/>
+<text x="32" y="56" font-size="19" fill="#15171a" font-weight="600" text-anchor="start">Day 1</text>
+<text x="32" y="79" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Loan paid out</text>
+<text x="32" y="142" font-size="19" fill="#15171a" font-weight="600" text-anchor="start">Month 16</text>
+<text x="32" y="165" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Payments stop</text>
+<text x="32" y="228" font-size="19" fill="#15171a" font-weight="600" text-anchor="start">Later</text>
+<text x="32" y="251" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">After collections</text>
+<rect x="201" y="32" width="726" height="56" rx="6" fill="#15171a"/>
+<text x="564" y="67" font-size="19" fill="#fff" font-weight="600" text-anchor="middle">$10,000 lent</text>
+<rect x="201" y="118" width="289.2" height="56" rx="6" fill="#e6e8eb"/>
+<text x="345.6" y="153" font-size="19" fill="#15171a" font-weight="600" text-anchor="middle">$4,000 principal repaid</text>
+<rect x="492.2" y="118" width="434.8" height="56" rx="6" fill="#008a5e"/>
+<text x="709.6" y="153" font-size="19" fill="#fff" font-weight="600" text-anchor="middle">$6,000 still owed: EAD</text>
+<rect x="201" y="204" width="289.2" height="56" rx="6" fill="#e6e8eb"/>
+<text x="345.6" y="239" font-size="19" fill="#15171a" font-weight="600" text-anchor="middle">$4,000 principal repaid</text>
+<rect x="492.2" y="204" width="107.2" height="56" rx="6" fill="#e6e8eb"/>
+<text x="545.8" y="239" font-size="19" fill="#15171a" font-weight="600" text-anchor="middle">$1,500</text>
+<rect x="601.4" y="204" width="325.6" height="56" rx="6" fill="#2457d6"/>
+<text x="764.2" y="239" font-size="19" fill="#fff" font-weight="600" text-anchor="middle">$4,500 lost</text>
+<path d="M494.2 276V286H925V276" fill="none" stroke="#5b6068" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="491.2" y="314" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">$1,500 recovered</text>
+<text x="928" y="314" font-size="18" fill="#15171a" font-weight="600" text-anchor="end">$4,500 of $6,000 lost: LGD 75%</text>
+</svg>

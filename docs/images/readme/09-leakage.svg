@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 422" width="960" height="422" role="img" aria-label="Only columns known before lending may be model inputs. Columns filled in after lending would leak the answer" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Only columns known before lending may be model inputs. Columns filled in after lending would leak the answer</title>
+<rect x=".5" y=".5" width="959" height="421" rx="10" fill="#fff" stroke="#d8dade"/>
+<rect x="32" y="32" width="416" height="286" rx="12" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<g transform="translate(76 78)"><circle cx="0" cy="0" r="19" fill="none" stroke="#1a7f4b" stroke-width="3"/><path d="M-7.98 0.57L-1.9 6.84L8.74 -6.08" fill="none" stroke="#1a7f4b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="110" y="86" font-size="23" fill="#1a7f4b" font-weight="600" text-anchor="start">Before lending</text>
+<text x="62" y="136" font-size="18" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">annual_inc</text>
+<text x="62" y="167" font-size="18" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dti</text>
+<text x="62" y="198" font-size="18" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">emp_length</text>
+<text x="62" y="229" font-size="18" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">fico_range_low</text>
+<text x="62" y="260" font-size="18" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loan_amnt</text>
+<text x="62" y="298" font-size="18" fill="#1a7f4b" font-weight="600" text-anchor="start">The model may use these</text>
+<rect x="512" y="32" width="416" height="286" rx="12" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<g transform="translate(556 78)"><circle cx="0" cy="0" r="19" fill="none" stroke="#c62f2f" stroke-width="3"/><path d="M-6.84 -6.84L6.84 6.84M6.84 -6.84L-6.84 6.84" fill="none" stroke="#c62f2f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="590" y="86" font-size="23" fill="#c62f2f" font-weight="600" text-anchor="start">After lending</text>
+<text x="542" y="136" font-size="18" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loan_status</text>
+<text x="542" y="167" font-size="18" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">total_pymnt</text>
+<text x="542" y="198" font-size="18" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">recoveries</text>
+<text x="542" y="229" font-size="18" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">last_pymnt_d</text>
+<text x="542" y="260" font-size="18" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">out_prncp</text>
+<text x="542" y="298" font-size="18" fill="#c62f2f" font-weight="600" text-anchor="start">Never model inputs</text>
+<line x1="480" y1="24" x2="480" y2="352" stroke="#15171a" stroke-width="3" stroke-dasharray="7 7"/>
+<line x1="32" y1="362" x2="919" y2="362" stroke="#15171a" stroke-width="3"/><polygon points="928,362 915,354 915,370" fill="#15171a"/>
+<circle cx="480" cy="362" r="9" fill="#15171a"/>
+<text x="480" y="398" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">Loan approved</text>
+<text x="32" y="398" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">Application</text>
+<text x="928" y="398" font-size="17" fill="#5b6068" font-weight="400" text-anchor="end">Final outcome</text>
+</svg>

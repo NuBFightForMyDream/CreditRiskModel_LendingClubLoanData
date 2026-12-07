@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 458" width="960" height="458" role="img" aria-label="Balance of a $10,000, 12%, 36-month loan. A borrower who stops after payment 12 still owes $7,056; after payment 24 it would be $3,738." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Stop paying after month 12, and $7,056 is still owed</title>
+<rect x="0.5" y="0.5" width="959" height="457" rx="10" fill="#ffffff" stroke="#d8dade"/><text x="32" y="50" font-size="25" fill="#15171a" font-weight="600" text-anchor="start">Stop paying after month 12, and $7,056 is still owed</text><text x="32" y="77" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Balance on $10,000 at 12% over 36 months. Illustrative.</text>
+<line x1="96" y1="384" x2="700" y2="384" stroke="#8a9099" stroke-width="1" />
+<text x="84" y="389" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">$0</text>
+<line x1="96" y1="316" x2="700" y2="316" stroke="#d8dade" stroke-width="1" />
+<text x="84" y="321" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">$2,500</text>
+<line x1="96" y1="248" x2="700" y2="248" stroke="#d8dade" stroke-width="1" />
+<text x="84" y="253" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">$5,000</text>
+<line x1="96" y1="180" x2="700" y2="180" stroke="#d8dade" stroke-width="1" />
+<text x="84" y="185" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">$7,500</text>
+<line x1="96" y1="112" x2="700" y2="112" stroke="#d8dade" stroke-width="1" />
+<text x="84" y="117" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">$10,000</text>
+<text x="96" y="409" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">0</text>
+<text x="196.667" y="409" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">6</text>
+<text x="297.333" y="409" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">12</text>
+<text x="398" y="409" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">18</text>
+<text x="498.667" y="409" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">24</text>
+<text x="599.333" y="409" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">30</text>
+<text x="700" y="409" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">36</text>
+<text x="398" y="434" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">Monthly payments due since the loan was issued</text>
+<polyline points="297.3,192.1 314.1,199.2 330.9,206.4 347.7,213.6 364.4,221.0 381.2,228.4 398.0,235.9 414.8,243.4 431.6,251.0 448.3,258.7 465.1,266.5 481.9,274.4 498.7,282.3 515.4,290.3 532.2,298.4 549.0,306.6 565.8,314.9 582.6,323.2 599.3,331.6 616.1,340.2 632.9,348.7 649.7,357.4 666.4,366.2 683.2,375.1 700.0,384.0" fill="none" stroke="#8a9099" stroke-width="2"/>
+<polyline points="96.0,112.0 112.8,118.3 129.6,124.7 146.3,131.1 163.1,137.6 179.9,144.2 196.7,150.8 213.4,157.5 230.2,164.3 247.0,171.2 263.8,178.1 280.6,185.0 297.3,192.1 700.0,192.1" fill="none" stroke="#008a5e" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="297.3" cy="192.1" r="7" fill="#008a5e" stroke="#fff" stroke-width="2.5"/>
+<text x="303.333" y="174.081" font-size="16" fill="#15171a" font-weight="600" text-anchor="start">Payments stop</text>
+<circle cx="498.7" cy="282.3" r="5" fill="#8a9099" stroke="#fff" stroke-width="2"/>
+<text x="486.667" y="302.318" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">$3,738 if they stop here</text>
+<text x="716" y="190.081" font-size="16" fill="#15171a" font-weight="600" text-anchor="start">Sample loan</text>
+<text x="716" y="212.081" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">stuck at $7,056 (EAD)</text>
+<text x="716" y="360" font-size="16" fill="#15171a" font-weight="600" text-anchor="start">Paid on schedule</text>
+<text x="716" y="382" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">reaches $0</text>
+</svg>

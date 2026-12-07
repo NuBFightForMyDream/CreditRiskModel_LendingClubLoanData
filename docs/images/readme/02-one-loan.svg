@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" role="img" aria-label="One loan: apply, assess, fund, repay. It ends Fully Paid after 36 payments, or Charged Off when payments stop" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>One loan: apply, assess, fund, repay. It ends Fully Paid after 36 payments, or Charged Off when payments stop</title>
+<rect x=".5" y=".5" width="959" height="479" rx="10" fill="#fff" stroke="#d8dade"/>
+<rect x="32" y="32" width="206" height="222" rx="12" fill="#f4f5f6"/>
+<g transform="translate(76 76)"><path d="M-16 -22H8L18 -12V22H-16Z" fill="#fff" stroke="#2457d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="-8" y1="-4" x2="10" y2="-4" stroke="#2457d6" stroke-width="3"/><line x1="-8" y1="5" x2="10" y2="5" stroke="#2457d6" stroke-width="3"/><line x1="-8" y1="14" x2="4" y2="14" stroke="#2457d6" stroke-width="3"/></g>
+<text x="116" y="83" font-size="21" fill="#15171a" font-weight="600" text-anchor="start">Apply</text>
+<text x="50" y="132" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Income</text>
+<text x="220" y="132" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">$60,000</text>
+<text x="50" y="163" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Asks for</text>
+<text x="220" y="163" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">$10,000</text>
+<text x="50" y="194" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Job</text>
+<text x="220" y="194" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">5 years</text>
+<text x="50" y="225" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">DTI</text>
+<text x="220" y="225" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">20%</text>
+<path d="M246 135L254 143L246 151" fill="none" stroke="#15171a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="262" y="32" width="206" height="222" rx="12" fill="#f4f5f6"/>
+<g transform="translate(306 76)"><path d="M-25 -9L0 -24L25 -9Z" fill="none" stroke="#2457d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="-16" y1="-3" x2="-16" y2="14" stroke="#2457d6" stroke-width="4"/><line x1="-5.5" y1="-3" x2="-5.5" y2="14" stroke="#2457d6" stroke-width="4"/><line x1="5.5" y1="-3" x2="5.5" y2="14" stroke="#2457d6" stroke-width="4"/><line x1="16" y1="-3" x2="16" y2="14" stroke="#2457d6" stroke-width="4"/><line x1="-25" y1="21" x2="25" y2="21" stroke="#2457d6" stroke-width="4"/></g>
+<text x="346" y="83" font-size="21" fill="#15171a" font-weight="600" text-anchor="start">Assess</text>
+<text x="280" y="132" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Credit</text>
+<text x="450" y="132" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">Checked</text>
+<text x="280" y="163" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Grade</text>
+<text x="450" y="163" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">B</text>
+<path d="M476 135L484 143L476 151" fill="none" stroke="#15171a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="492" y="32" width="206" height="222" rx="12" fill="#f4f5f6"/>
+<g transform="translate(536 76)"><ellipse cx="0" cy="15" rx="22" ry="8" fill="#fff" stroke="#2457d6" stroke-width="3"/><ellipse cx="0" cy="6" rx="22" ry="8" fill="#fff" stroke="#2457d6" stroke-width="3"/><ellipse cx="0" cy="-3" rx="22" ry="8" fill="#fff" stroke="#2457d6" stroke-width="3"/><ellipse cx="0" cy="-12" rx="22" ry="8" fill="#fff" stroke="#2457d6" stroke-width="3"/></g>
+<text x="576" y="83" font-size="21" fill="#15171a" font-weight="600" text-anchor="start">Fund</text>
+<text x="510" y="132" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Receives</text>
+<text x="680" y="132" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">$10,000</text>
+<text x="510" y="163" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Interest</text>
+<text x="680" y="163" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">12%</text>
+<text x="510" y="194" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Term</text>
+<text x="680" y="194" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">36 months</text>
+<path d="M706 135L714 143L706 151" fill="none" stroke="#15171a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="722" y="32" width="206" height="222" rx="12" fill="#f4f5f6"/>
+<g transform="translate(766 76)"><rect x="-20" y="-17" width="40" height="37" rx="5" fill="#fff" stroke="#2457d6" stroke-width="3"/><line x1="-20" y1="-5" x2="20" y2="-5" stroke="#2457d6" stroke-width="3"/><line x1="-9" y1="-23" x2="-9" y2="-13" stroke="#2457d6" stroke-width="3"/><line x1="9" y1="-23" x2="9" y2="-13" stroke="#2457d6" stroke-width="3"/><circle cx="-10" cy="4" r="2.6" fill="#2457d6"/><circle cx="-10" cy="12" r="2.6" fill="#2457d6"/><circle cx="0" cy="4" r="2.6" fill="#2457d6"/><circle cx="0" cy="12" r="2.6" fill="#2457d6"/><circle cx="10" cy="4" r="2.6" fill="#2457d6"/><circle cx="10" cy="12" r="2.6" fill="#2457d6"/></g>
+<text x="806" y="83" font-size="21" fill="#15171a" font-weight="600" text-anchor="start">Repay</text>
+<text x="740" y="132" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Each month</text>
+<text x="910" y="132" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">$332.14</text>
+<path d="M825 254V274H250V284M710 274V284" fill="none" stroke="#15171a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><polygon points="250,296 242,283 258,283" fill="#15171a"/><polygon points="710,296 702,283 718,283" fill="#15171a"/>
+<rect x="32" y="298" width="436" height="158" rx="12" fill="#edf7f1"/>
+<g transform="translate(70 340)"><circle cx="0" cy="0" r="17" fill="none" stroke="#1a7f4b" stroke-width="3"/><path d="M-7.14 0.51L-1.7 6.12L7.82 -5.44" fill="none" stroke="#1a7f4b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="100" y="338" font-size="21" fill="#1a7f4b" font-weight="600" text-anchor="start">Fully Paid</text>
+<text x="100" y="362" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">All 36 payments made</text>
+<rect x="51" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="73.5" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="96" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="118.5" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="141" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="163.5" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="186" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="208.5" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="231" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="253.5" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="276" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="298.5" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="321" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="343.5" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="366" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="388.5" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="411" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="433.5" y="392" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="51" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="73.5" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="96" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="118.5" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="141" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="163.5" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="186" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="208.5" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="231" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="253.5" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="276" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="298.5" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="321" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="343.5" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="366" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="388.5" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="411" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="433.5" y="418" width="17" height="17" rx="4" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="1.5"/>
+<rect x="492" y="298" width="436" height="158" rx="12" fill="#fdf0ef"/>
+<g transform="translate(530 340)"><circle cx="0" cy="0" r="17" fill="none" stroke="#c62f2f" stroke-width="3"/><path d="M-6.12 -6.12L6.12 6.12M6.12 -6.12L-6.12 6.12" fill="none" stroke="#c62f2f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="560" y="338" font-size="21" fill="#c62f2f" font-weight="600" text-anchor="start">Charged Off</text>
+<text x="560" y="362" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">Payments stop after month 16</text>
+<rect x="511" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="533.5" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="556" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="578.5" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="601" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="623.5" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="646" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="668.5" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="691" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="713.5" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="736" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="758.5" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="781" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="803.5" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="826" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="848.5" y="392" width="17" height="17" rx="4" fill="#c62f2f" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="871" y="392" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="893.5" y="392" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="511" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="533.5" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="556" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="578.5" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="601" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="623.5" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="646" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="668.5" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="691" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="713.5" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="736" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="758.5" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="781" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="803.5" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="826" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="848.5" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="871" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+<rect x="893.5" y="418" width="17" height="17" rx="4" fill="#fff" stroke="#c62f2f" stroke-width="1.5"/>
+</svg>

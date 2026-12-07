@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 482" width="960" height="482" role="img" aria-label="Columns grouped by when they become known. Application columns may predict PD. Pricing, repayment and outcome columns come later and may not." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>The model may only use what was known on application day</title>
+<rect x="0.5" y="0.5" width="959" height="481" rx="10" fill="#ffffff" stroke="#d8dade"/><text x="32" y="50" font-size="25" fill="#15171a" font-weight="600" text-anchor="start">The model may only use what was known on application day</text>
+<rect x="32" y="116" width="284" height="296" rx="8" fill="#fff" stroke="#008a5e" stroke-width="3"/>
+<text x="50" y="148" font-size="18" fill="#15171a" font-weight="600" text-anchor="start">1. Application</text>
+<text x="50" y="184" font-size="15.5" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">annual_inc</text>
+<text x="50" y="211" font-size="15.5" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dti</text>
+<text x="50" y="238" font-size="15.5" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">fico_range_low</text>
+<text x="50" y="265" font-size="15.5" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">emp_length</text>
+<text x="50" y="292" font-size="15.5" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">revol_util</text>
+<text x="50" y="319" font-size="15.5" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">delinq_2yrs</text>
+<text x="50" y="346" font-size="15.5" fill="#15171a" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loan_amnt</text>
+<line x1="50" y1="368" x2="298" y2="368" stroke="#d8dade" stroke-width="1" />
+<text x="50" y="395" font-size="15" fill="#15171a" font-weight="600" text-anchor="start">Use for: predicting PD</text>
+<rect x="356" y="116" width="180" height="296" rx="8" fill="#f1f2f4" stroke="#d8dade" stroke-width="1"/>
+<text x="374" y="148" font-size="18" fill="#15171a" font-weight="600" text-anchor="start">2. Pricing</text>
+<text x="374" y="184" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">grade</text>
+<text x="374" y="211" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">sub_grade</text>
+<text x="374" y="238" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">int_rate</text>
+<text x="374" y="265" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">installment</text>
+<line x1="374" y1="368" x2="518" y2="368" stroke="#d8dade" stroke-width="1" />
+<text x="374" y="395" font-size="15" fill="#15171a" font-weight="600" text-anchor="start">Use for: comparison</text>
+<rect x="552" y="116" width="180" height="296" rx="8" fill="#f1f2f4" stroke="#d8dade" stroke-width="1"/>
+<text x="570" y="148" font-size="18" fill="#15171a" font-weight="600" text-anchor="start">3. Repayment</text>
+<text x="570" y="184" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">total_pymnt</text>
+<text x="570" y="211" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">total_rec_prncp</text>
+<text x="570" y="238" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">out_prncp</text>
+<text x="570" y="265" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">last_pymnt_d</text>
+<text x="570" y="292" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">last_fico_*</text>
+<line x1="570" y1="368" x2="714" y2="368" stroke="#d8dade" stroke-width="1" />
+<text x="570" y="395" font-size="15" fill="#15171a" font-weight="600" text-anchor="start">Use for: EAD</text>
+<rect x="748" y="116" width="180" height="296" rx="8" fill="#f1f2f4" stroke="#d8dade" stroke-width="1"/>
+<text x="766" y="148" font-size="18" fill="#15171a" font-weight="600" text-anchor="start">4. Outcome</text>
+<text x="766" y="184" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loan_status</text>
+<text x="766" y="211" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">recoveries</text>
+<line x1="766" y1="368" x2="910" y2="368" stroke="#d8dade" stroke-width="1" />
+<text x="766" y="395" font-size="15" fill="#15171a" font-weight="600" text-anchor="start">For: PD target, LGD</text>
+<line x1="336" y1="96" x2="336" y2="432" stroke="#e8480a" stroke-width="4" />
+<text x="336" y="456" font-size="16" fill="#15171a" font-weight="600" text-anchor="middle">Application day</text>
+<text x="32" y="456" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">The model may look</text>
+<text x="928" y="456" font-size="16" fill="#15171a" font-weight="400" text-anchor="end">The model must not look</text>
+</svg>

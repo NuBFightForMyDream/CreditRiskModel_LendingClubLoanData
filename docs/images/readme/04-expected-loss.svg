@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 292" width="960" height="292" role="img" aria-label="PD 10 percent times LGD 75 percent times EAD $6,000 equals an expected credit loss of $450" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>PD 10 percent times LGD 75 percent times EAD $6,000 equals an expected credit loss of $450</title>
+<rect x=".5" y=".5" width="959" height="291" rx="10" fill="#fff" stroke="#d8dade"/>
+<rect x="24" y="28" width="204" height="236" rx="12" fill="#f4f5f6"/>
+<text x="126" y="74" font-size="30" fill="#e8480a" font-weight="700" text-anchor="middle">PD</text>
+<text x="126" y="104" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">Probability of Default</text>
+<text x="126" y="142" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">Will they stop</text>
+<text x="126" y="166" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">paying?</text>
+<text x="126" y="232" font-size="40" fill="#15171a" font-weight="700" text-anchor="middle">10%</text>
+<text x="244" y="158" font-size="30" fill="#15171a" font-weight="600" text-anchor="middle">×</text>
+<rect x="260" y="28" width="204" height="236" rx="12" fill="#f4f5f6"/>
+<text x="362" y="74" font-size="30" fill="#2457d6" font-weight="700" text-anchor="middle">LGD</text>
+<text x="362" y="104" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">Loss Given Default</text>
+<text x="362" y="142" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">How much of the</text>
+<text x="362" y="166" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">debt is lost?</text>
+<text x="362" y="232" font-size="40" fill="#15171a" font-weight="700" text-anchor="middle">75%</text>
+<text x="480" y="158" font-size="30" fill="#15171a" font-weight="600" text-anchor="middle">×</text>
+<rect x="496" y="28" width="204" height="236" rx="12" fill="#f4f5f6"/>
+<text x="598" y="74" font-size="30" fill="#008a5e" font-weight="700" text-anchor="middle">EAD</text>
+<text x="598" y="104" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">Exposure at Default</text>
+<text x="598" y="142" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">How much is</text>
+<text x="598" y="166" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">still owed?</text>
+<text x="598" y="232" font-size="40" fill="#15171a" font-weight="700" text-anchor="middle">$6,000</text>
+<text x="716" y="158" font-size="30" fill="#15171a" font-weight="600" text-anchor="middle">=</text>
+<rect x="732" y="28" width="204" height="236" rx="12" fill="#15171a"/>
+<text x="834" y="74" font-size="30" fill="#fff" font-weight="700" text-anchor="middle">ECL</text>
+<text x="834" y="104" font-size="16" fill="#d5d8dc" font-weight="400" text-anchor="middle">Expected Credit Loss</text>
+<text x="834" y="142" font-size="17" fill="#fff" font-weight="400" text-anchor="middle">What should we</text>
+<text x="834" y="166" font-size="17" fill="#fff" font-weight="400" text-anchor="middle">expect to lose?</text>
+<text x="834" y="232" font-size="40" fill="#fff" font-weight="700" text-anchor="middle">$450</text>
+</svg>

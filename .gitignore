@@ -1,0 +1,24 @@
+# System and editor
+.DS_Store
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+.env
+kaggle.json
+
+# Data and models live in Google Drive, not in Git
+Database/*
+data/raw/*
+data/processed/*
+data/external/*
+models/*
+!**/.gitkeep
+*.csv
+*.csv.gz
+*.parquet
+*.pkl
+*.joblib

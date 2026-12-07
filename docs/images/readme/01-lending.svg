@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 306" width="960" height="306" role="img" aria-label="Investors fund loans through Lending Club and borrowers repay them. If a borrower stops paying, investors take the loss" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title>Investors fund loans through Lending Club and borrowers repay them. If a borrower stops paying, investors take the loss</title>
+<rect x=".5" y=".5" width="959" height="305" rx="10" fill="#fff" stroke="#d8dade"/>
+<rect x="32" y="32" width="220" height="164" rx="12" fill="#f4f5f6" stroke="#5b6068" stroke-width="1.5"/>
+<g transform="translate(142 84)"><circle cx="0" cy="-12" r="11" fill="none" stroke="#5b6068" stroke-width="3"/><path d="M-21 23C-21 -1 21 -1 21 23Z" fill="none" stroke="#5b6068" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="142" y="148" font-size="21" fill="#15171a" font-weight="600" text-anchor="middle">Borrower</text>
+<text x="142" y="175" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">Needs $10,000</text>
+<rect x="370" y="32" width="220" height="164" rx="12" fill="#eff3fe" stroke="#2457d6" stroke-width="1.5"/>
+<g transform="translate(480 84)"><path d="M-25 -9L0 -24L25 -9Z" fill="none" stroke="#2457d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="-16" y1="-3" x2="-16" y2="14" stroke="#2457d6" stroke-width="4"/><line x1="-5.5" y1="-3" x2="-5.5" y2="14" stroke="#2457d6" stroke-width="4"/><line x1="5.5" y1="-3" x2="5.5" y2="14" stroke="#2457d6" stroke-width="4"/><line x1="16" y1="-3" x2="16" y2="14" stroke="#2457d6" stroke-width="4"/><line x1="-25" y1="21" x2="25" y2="21" stroke="#2457d6" stroke-width="4"/></g>
+<text x="480" y="148" font-size="21" fill="#15171a" font-weight="600" text-anchor="middle">Lending Club</text>
+<text x="480" y="175" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">Checks and arranges loans</text>
+<rect x="708" y="32" width="220" height="164" rx="12" fill="#f4f5f6" stroke="#5b6068" stroke-width="1.5"/>
+<g transform="translate(818 84)"><ellipse cx="0" cy="15" rx="22" ry="8" fill="#fff" stroke="#5b6068" stroke-width="3"/><ellipse cx="0" cy="6" rx="22" ry="8" fill="#fff" stroke="#5b6068" stroke-width="3"/><ellipse cx="0" cy="-3" rx="22" ry="8" fill="#fff" stroke="#5b6068" stroke-width="3"/><ellipse cx="0" cy="-12" rx="22" ry="8" fill="#fff" stroke="#5b6068" stroke-width="3"/></g>
+<text x="818" y="148" font-size="21" fill="#15171a" font-weight="600" text-anchor="middle">Investors</text>
+<text x="818" y="175" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">Put up the money</text>
+<line x1="366" y1="90" x2="265" y2="90" stroke="#15171a" stroke-width="3"/><polygon points="256,90 269,82 269,98" fill="#15171a"/>
+<text x="311" y="76" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">Money</text>
+<line x1="704" y1="90" x2="603" y2="90" stroke="#15171a" stroke-width="3"/><polygon points="594,90 607,82 607,98" fill="#15171a"/>
+<text x="649" y="76" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">Money</text>
+<line x1="256" y1="146" x2="357" y2="146" stroke="#1a7f4b" stroke-width="3"/><polygon points="366,146 353,138 353,154" fill="#1a7f4b"/>
+<text x="311" y="172" font-size="16" fill="#1a7f4b" font-weight="600" text-anchor="middle">Repayments</text>
+<line x1="594" y1="146" x2="695" y2="146" stroke="#1a7f4b" stroke-width="3"/><polygon points="704,146 691,138 691,154" fill="#1a7f4b"/>
+<text x="649" y="172" font-size="16" fill="#1a7f4b" font-weight="600" text-anchor="middle">Repayments</text>
+<path d="M142 204V262H818V216" fill="none" stroke="#c62f2f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 8"/>
+<polygon points="818,202 810,217 826,217" fill="#c62f2f"/>
+<rect x="228" y="240" width="504" height="44" rx="0" fill="#fff"/>
+<text x="480" y="269" font-size="20" fill="#c62f2f" font-weight="600" text-anchor="middle">Borrower stops paying: investors take the loss</text>
+</svg>
