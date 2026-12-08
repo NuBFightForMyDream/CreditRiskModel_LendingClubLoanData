@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 294" width="960" height="294" role="img" aria-label="คะแนน FICO บอกเป็นช่วง ไม่ใช่เลขเดียว" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>คะแนน FICO บอกเป็นช่วง ไม่ใช่เลขเดียว</title>
+<rect x="0.5" y="0.5" width="959" height="293" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">คะแนน FICO บอกเป็นช่วง ไม่ใช่เลขเดียว</text>
+<g transform="translate(0 -18)">
+<rect x="71.0" y="190" width="162.0" height="40" rx="6" fill="#dfe7fb"/>
+<rect x="235.0" y="190" width="162.0" height="40" rx="6" fill="#b9cbf5"/>
+<rect x="399.0" y="190" width="162.0" height="40" rx="6" fill="#8ba8ee"/>
+<rect x="563.0" y="190" width="162.0" height="40" rx="6" fill="#5a82e4"/>
+<rect x="727.0" y="190" width="162.0" height="40" rx="6" fill="#2457d6"/>
+<text x="70" y="258" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">300</text>
+<text x="890" y="258" font-size="17" fill="#5b6068" font-weight="400" text-anchor="end">850</text>
+<text x="70" y="282" font-size="17" fill="#c62f2f" font-weight="700" text-anchor="start">เสี่ยงสูง</text>
+<text x="890" y="282" font-size="17" fill="#1a7f4b" font-weight="700" text-anchor="end">เสี่ยงต่ำ</text>
+<path d="M643.4363636363637 168L665.4363636363637 168L654.4363636363637 186Z" fill="#15171a" stroke="#15171a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="504.4363636363637" y="104" width="300" height="58" rx="12" fill="#fff" stroke="#15171a" stroke-width="2"/>
+<text x="520.4363636363637" y="128" font-size="14.5" fill="#5b6068" font-weight="600" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">fico_range_low</text>
+<text x="520.4363636363637" y="150" font-size="17" fill="#15171a" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">690</text>
+<text x="788.4363636363637" y="128" font-size="14.5" fill="#5b6068" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">fico_range_high</text>
+<text x="788.4363636363637" y="150" font-size="17" fill="#15171a" font-weight="700" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">694</text>
+<line x1="562.4363636363637" y1="145" x2="746.4363636363637" y2="145" stroke="#8a9099" stroke-width="2.5" stroke-linecap="round"/><path d="M738.4363636363637 139L746.4363636363637 145L738.4363636363637 151" fill="none" stroke="#8a9099" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

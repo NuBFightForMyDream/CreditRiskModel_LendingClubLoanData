@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 284" width="960" height="284" role="img" aria-label="คนใหม่ยังไม่เบี้ยว จะรู้ได้ยังไงว่าค้างเท่าไร?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>คนใหม่ยังไม่เบี้ยว จะรู้ได้ยังไงว่าค้างเท่าไร?</title>
+<rect x="0.5" y="0.5" width="959" height="283" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">คนใหม่ยังไม่เบี้ยว จะรู้ได้ยังไงว่าค้างเท่าไร?</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<rect x="32" y="88" width="260" height="166" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="162" y="122" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="middle">คนเบี้ยวในอดีต</text>
+<g transform="translate(90 170) scale(1.1)"><circle cx="0" cy="-11" r="7" fill="#c62f2f"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#c62f2f" stroke="#c62f2f" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(138 170) scale(1.1)"><circle cx="0" cy="-11" r="7" fill="#c62f2f"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#c62f2f" stroke="#c62f2f" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(186 170) scale(1.1)"><circle cx="0" cy="-11" r="7" fill="#c62f2f"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#c62f2f" stroke="#c62f2f" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(234 170) scale(1.1)"><circle cx="0" cy="-11" r="7" fill="#c62f2f"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#c62f2f" stroke="#c62f2f" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="162" y="228" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">เฉลี่ยค้าง 70% ของยอดกู้</text>
+<line x1="306" y1="171" x2="352" y2="171" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M344 165L352 171L344 177" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="366" y="88" width="228" height="166" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="480" y="122" font-size="18" fill="#2457d6" font-weight="700" text-anchor="middle">คนใหม่มากู้</text>
+<g transform="translate(480 170) scale(1.3)"><circle cx="0" cy="-11" r="7" fill="#2457d6"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#2457d6" stroke="#2457d6" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="480" y="228" font-size="22" fill="#15171a" font-weight="700" text-anchor="middle">$10,000</text>
+<line x1="608" y1="171" x2="654" y2="171" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M646 165L654 171L646 177" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="668" y="88" width="260" height="166" rx="14" fill="#2457d6"/>
+<text x="798" y="126" font-size="18" fill="#fff" font-weight="600" text-anchor="middle">คาดว่าจะค้าง (EAD)</text>
+<text x="798" y="190" font-size="38" fill="#fff" font-weight="700" text-anchor="middle">$7,000</text>
+<text x="798" y="228" font-size="17" fill="#fff" font-weight="400" text-anchor="middle">10,000 × 70%</text>
+</g>
+</svg>

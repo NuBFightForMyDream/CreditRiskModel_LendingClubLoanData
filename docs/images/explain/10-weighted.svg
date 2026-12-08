@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 312" width="960" height="312" role="img" aria-label="เฉลี่ย LGD แบบไหนถูก?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>เฉลี่ย LGD แบบไหนถูก?</title>
+<rect x="0.5" y="0.5" width="959" height="311" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">เฉลี่ย LGD แบบไหนถูก?</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<text x="44" y="118" font-size="17" fill="#15171a" font-weight="600" text-anchor="start">รายเล็ก ค้าง $1,000</text>
+<rect x="44" y="130" width="82" height="44" rx="6" fill="#e3e6ea"/>
+<rect x="44" y="130" width="41" height="44" rx="6" fill="#c62f2f"/>
+<text x="140" y="158" font-size="17" fill="#c62f2f" font-weight="700" text-anchor="start">เสีย $500 (50%)</text>
+<text x="44" y="214" font-size="17" fill="#15171a" font-weight="600" text-anchor="start">รายใหญ่ ค้าง $9,000</text>
+<rect x="44" y="226" width="480" height="44" rx="6" fill="#e3e6ea"/>
+<rect x="44" y="226" width="432" height="44" rx="6" fill="#c62f2f"/>
+<text x="260" y="254" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">เสีย $8,100 (90%)</text>
+<rect x="566" y="96" width="362" height="86" rx="14" fill="#fdf0ef"/>
+<text x="588" y="130" font-size="20" fill="#c62f2f" font-weight="700" text-anchor="start">เฉลี่ยธรรมดา = 70%</text>
+<text x="588" y="160" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="start">(50 + 90) ÷ 2 ต่ำเกินจริง</text>
+<rect x="566" y="196" width="362" height="86" rx="14" fill="#edf7f1"/>
+<text x="588" y="230" font-size="20" fill="#1a7f4b" font-weight="700" text-anchor="start">ถ่วงน้ำหนัก = 86%</text>
+<text x="588" y="260" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="start">เสีย 8,600 ÷ ค้าง 10,000</text>
+</g>
+</svg>

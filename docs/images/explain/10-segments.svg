@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 374" width="960" height="374" role="img" aria-label="LGD เลขเดียวพอ หรือต้องแยกกลุ่ม?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>LGD เลขเดียวพอ หรือต้องแยกกลุ่ม?</title>
+<rect x="0.5" y="0.5" width="959" height="373" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">LGD เลขเดียวพอ หรือต้องแยกกลุ่ม?</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<rect x="32" y="84" width="432" height="266" rx="14" fill="#f3f4f6"/>
+<text x="248.0" y="118" font-size="18.5" fill="#1a7f4b" font-weight="700" text-anchor="middle">ทุกกลุ่มพอ ๆ กัน</text>
+<rect x="102" y="174.75" width="76" height="111.25" rx="5" fill="#1a7f4b"/>
+<text x="140.0" y="165.75" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">89%</text>
+<text x="140.0" y="310" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">กลุ่ม 1</text>
+<rect x="210" y="172.25" width="76" height="113.75" rx="5" fill="#1a7f4b"/>
+<text x="248.0" y="163.25" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">91%</text>
+<text x="248.0" y="310" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">กลุ่ม 2</text>
+<rect x="318" y="173.5" width="76" height="112.5" rx="5" fill="#1a7f4b"/>
+<text x="356.0" y="164.5" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">90%</text>
+<text x="356.0" y="310" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">กลุ่ม 3</text>
+<text x="248" y="338" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="middle">ใช้เลขเดียวกับทุกคน</text>
+<rect x="496" y="84" width="432" height="266" rx="14" fill="#f3f4f6"/>
+<text x="712.0" y="118" font-size="18.5" fill="#a65f00" font-weight="700" text-anchor="middle">ต่างกันชัด</text>
+<rect x="566" y="196.0" width="76" height="90.0" rx="5" fill="#a65f00"/>
+<text x="604.0" y="187.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">72%</text>
+<text x="604.0" y="310" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">กลุ่ม 1</text>
+<rect x="674" y="178.5" width="76" height="107.5" rx="5" fill="#a65f00"/>
+<text x="712.0" y="169.5" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">86%</text>
+<text x="712.0" y="310" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">กลุ่ม 2</text>
+<rect x="782" y="166.0" width="76" height="120.0" rx="5" fill="#a65f00"/>
+<text x="820.0" y="157.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">96%</text>
+<text x="820.0" y="310" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">กลุ่ม 3</text>
+<text x="712" y="338" font-size="18" fill="#a65f00" font-weight="700" text-anchor="middle">แยกเลขตามกลุ่ม</text>
+</g>
+</svg>

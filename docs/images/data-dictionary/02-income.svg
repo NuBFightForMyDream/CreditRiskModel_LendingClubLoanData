@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="กลุ่ม 2: นาย A จ่ายไหวไหม?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>กลุ่ม 2: นาย A จ่ายไหวไหม?</title>
+<rect x="0.5" y="0.5" width="959" height="519" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">กลุ่ม 2: นาย A จ่ายไหวไหม?</text>
+<g transform="translate(0 -26)">
+<text x="200" y="128" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">รายได้เดือนละ $5,000 เท่ากัน</text>
+<text x="860" y="128" font-size="17" fill="#1a7f4b" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dti</text>
+<g transform="translate(70 164) scale(1.25)"><circle cx="0" cy="-11" r="7" fill="#2457d6"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#2457d6" stroke="#2457d6" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="98" y="172" font-size="19" fill="#15171a" font-weight="700" text-anchor="start">นาย A</text>
+<rect x="200" y="142" width="640" height="46" rx="8" fill="#f3f4f6"/>
+<rect x="200" y="142" width="115.2" height="46" rx="8" fill="#2457d6"/>
+<text x="257.6" y="172" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">$900</text>
+<text x="577.5999999999999" y="172" font-size="17" fill="#5b6068" font-weight="400" text-anchor="middle">เหลือใช้ $4,100</text>
+<text x="860" y="174" font-size="27" fill="#2457d6" font-weight="700" text-anchor="start">18%</text>
+<g transform="translate(70 228) scale(1.25)"><circle cx="0" cy="-11" r="7" fill="#c62f2f"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#c62f2f" stroke="#c62f2f" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="98" y="236" font-size="19" fill="#15171a" font-weight="700" text-anchor="start">นาย B</text>
+<rect x="200" y="206" width="640" height="46" rx="8" fill="#f3f4f6"/>
+<rect x="200" y="206" width="256.0" height="46" rx="8" fill="#c62f2f"/>
+<text x="328.0" y="236" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">$2,000</text>
+<text x="648.0" y="236" font-size="17" fill="#5b6068" font-weight="400" text-anchor="middle">เหลือใช้ $3,000</text>
+<text x="860" y="238" font-size="27" fill="#c62f2f" font-weight="700" text-anchor="start">40%</text>
+<text x="200" y="284" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">แถบสี = จ่ายหนี้ทุกเดือน ยิ่งยาว ยิ่งเหลือใช้น้อย</text>
+<rect x="32" y="314" width="250" height="206" rx="14" fill="#edf7f1"/>
+<rect x="298" y="314" width="300" height="206" rx="14" fill="#edf7f1"/>
+<rect x="614" y="314" width="314" height="206" rx="14" fill="#edf7f1"/>
+<text x="157" y="346" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">รายได้ต่อปี</text>
+<g transform="translate(157 392) scale(1.1)"><rect x="-28" y="-17" width="56" height="38" rx="7" fill="#fff" stroke="#1a7f4b" stroke-width="3"/><path d="M-22 -17L12 -27L17 -17" fill="none" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="-5" width="20" height="15" rx="5" fill="#1a7f4b"/><circle cx="15" cy="2.5" r="2.6" fill="#fff"/></g>
+<text x="157" y="452" font-size="26" fill="#15171a" font-weight="700" text-anchor="middle">$60,000</text>
+<rect x="99.625" y="477" width="114.75" height="30" rx="15" fill="#fff" stroke="#1a7f4b" stroke-width="1.5"/><text x="157" y="497" font-size="15" fill="#1a7f4b" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">annual_inc</text>
+<text x="448" y="346" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">ทำงานมากี่ปี</text>
+<line x1="326" y1="400" x2="570" y2="400" stroke="#b4b9c0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="326.0" cy="400" r="5" fill="#1a7f4b"/>
+<circle cx="350.4" cy="400" r="5" fill="#1a7f4b"/>
+<circle cx="374.8" cy="400" r="5" fill="#1a7f4b"/>
+<circle cx="399.2" cy="400" r="5" fill="#1a7f4b"/>
+<circle cx="423.6" cy="400" r="5" fill="#1a7f4b"/>
+<circle cx="448.0" cy="400" r="5" fill="#1a7f4b"/>
+<circle cx="472.4" cy="400" r="5" fill="#b4b9c0"/>
+<circle cx="496.79999999999995" cy="400" r="5" fill="#b4b9c0"/>
+<circle cx="521.2" cy="400" r="5" fill="#b4b9c0"/>
+<circle cx="545.6" cy="400" r="5" fill="#b4b9c0"/>
+<circle cx="570.0" cy="400" r="5" fill="#b4b9c0"/>
+<line x1="326" y1="400" x2="448.0" y2="400" stroke="#1a7f4b" stroke-width="5" stroke-linecap="round"/>
+<circle cx="448" cy="400" r="11" fill="#1a7f4b" stroke="#fff" stroke-width="3"/>
+<text x="326" y="428" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">0</text>
+<text x="570" y="428" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">10+</text>
+<text x="448" y="452" font-size="26" fill="#15171a" font-weight="700" text-anchor="middle">5 ปี</text>
+<rect x="390.625" y="477" width="114.75" height="30" rx="15" fill="#fff" stroke="#1a7f4b" stroke-width="1.5"/><text x="448" y="497" font-size="15" fill="#1a7f4b" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">emp_length</text>
+<text x="771" y="346" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">บ้านเป็นของใคร</text>
+<g transform="translate(672 396) scale(1)"><path d="M-26 -2L0 -24L26 -2M-19 -6L-19 22L19 22L19 -6" fill="none" stroke="#9aa0a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="-6" y="6" width="12" height="16" rx="2" fill="#9aa0a8"/></g>
+<text x="672" y="448" font-size="17" fill="#5b6068" font-weight="400" text-anchor="middle">เช่า</text>
+<g transform="translate(771 396) scale(1)"><path d="M-26 -2L0 -24L26 -2M-19 -6L-19 22L19 22L19 -6" fill="none" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="-6" y="6" width="12" height="16" rx="2" fill="#1a7f4b"/></g>
+<text x="771" y="448" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">ผ่อนอยู่</text>
+<g transform="translate(870 396) scale(1)"><path d="M-26 -2L0 -24L26 -2M-19 -6L-19 22L19 22L19 -6" fill="none" stroke="#9aa0a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="-6" y="6" width="12" height="16" rx="2" fill="#9aa0a8"/></g>
+<text x="870" y="448" font-size="17" fill="#5b6068" font-weight="400" text-anchor="middle">ของตัวเอง</text>
+<rect x="695.475" y="477" width="151.05" height="30" rx="15" fill="#fff" stroke="#1a7f4b" stroke-width="1.5"/><text x="771" y="497" font-size="15" fill="#1a7f4b" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">home_ownership</text>
+</g>
+</svg>

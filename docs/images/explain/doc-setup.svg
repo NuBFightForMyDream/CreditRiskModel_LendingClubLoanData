@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 304" width="960" height="304" role="img" aria-label="ข้อมูลเดินทางยังไง?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ข้อมูลเดินทางยังไง?</title>
+<rect x="0.5" y="0.5" width="959" height="303" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ข้อมูลเดินทางยังไง?</text>
+<g transform="translate(0 0)">
+<rect x="32" y="88" width="232" height="120" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="148" y="142" font-size="24" fill="#2457d6" font-weight="700" text-anchor="middle">Kaggle</text>
+<text x="148" y="176" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">ต้นทางข้อมูล</text>
+<line x1="274" y1="148" x2="354" y2="148" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M346 142L354 148L346 154" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="132" font-size="14" fill="#5b6068" font-weight="400" text-anchor="middle">โหลดครั้งเดียว</text>
+<rect x="364" y="88" width="232" height="120" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="480" y="142" font-size="24" fill="#1a7f4b" font-weight="700" text-anchor="middle">Google Drive</text>
+<text x="480" y="176" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">เก็บไฟล์ถาวร</text>
+<line x1="606" y1="148" x2="686" y2="148" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M678 142L686 148L678 154" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="646" y="132" font-size="14" fill="#5b6068" font-weight="400" text-anchor="middle">เปิดใช้ทุกครั้ง</text>
+<rect x="696" y="88" width="232" height="120" rx="14" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="812" y="142" font-size="24" fill="#a65f00" font-weight="700" text-anchor="middle">Colab</text>
+<text x="812" y="176" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">เขียนโค้ด</text>
+<rect x="32" y="228" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="261" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">Colab ปิดแล้วลืมหมด แต่ไฟล์ใน Drive ยังอยู่</text>
+</g>
+</svg>

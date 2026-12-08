@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 352" width="960" height="352" role="img" aria-label="แปลงข้อความให้คำนวณได้" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>แปลงข้อความให้คำนวณได้</title>
+<rect x="0.5" y="0.5" width="959" height="351" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">แปลงข้อความให้คำนวณได้</text>
+<g transform="translate(0 0)">
+<text x="250" y="104" font-size="17" fill="#c62f2f" font-weight="700" text-anchor="middle">ก่อน: ข้อความ</text>
+<text x="650" y="104" font-size="17" fill="#1a7f4b" font-weight="700" text-anchor="middle">หลัง: คำนวณได้</text>
+<rect x="140" y="120" width="220" height="44" rx="10" fill="#fdf0ef"/>
+<text x="250" y="148" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">&quot; 36 months&quot;</text>
+<line x1="380" y1="142" x2="520" y2="142" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M512 136L520 142L512 148" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540" y="120" width="220" height="44" rx="10" fill="#edf7f1"/>
+<text x="650" y="148" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">36</text>
+<text x="784" y="148" font-size="15" fill="#5b6068" font-weight="600" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">term</text>
+<rect x="140" y="174" width="220" height="44" rx="10" fill="#fdf0ef"/>
+<text x="250" y="202" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">&quot;10+ years&quot;</text>
+<line x1="380" y1="196" x2="520" y2="196" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M512 190L520 196L512 202" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540" y="174" width="220" height="44" rx="10" fill="#edf7f1"/>
+<text x="650" y="202" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">10</text>
+<text x="784" y="202" font-size="15" fill="#5b6068" font-weight="600" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">emp_length</text>
+<rect x="140" y="228" width="220" height="44" rx="10" fill="#fdf0ef"/>
+<text x="250" y="256" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">&quot;&lt; 1 year&quot;</text>
+<line x1="380" y1="250" x2="520" y2="250" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M512 244L520 250L512 256" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540" y="228" width="220" height="44" rx="10" fill="#edf7f1"/>
+<text x="650" y="256" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">0</text>
+<text x="784" y="256" font-size="15" fill="#5b6068" font-weight="600" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">emp_length</text>
+<rect x="140" y="282" width="220" height="44" rx="10" fill="#fdf0ef"/>
+<text x="250" y="310" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">&quot;Mar-2014&quot;</text>
+<line x1="380" y1="304" x2="520" y2="304" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M512 298L520 304L512 310" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="540" y="282" width="220" height="44" rx="10" fill="#edf7f1"/>
+<text x="650" y="310" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">2014-03-01</text>
+<text x="784" y="310" font-size="15" fill="#5b6068" font-weight="600" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">issue_d</text>
+</g>
+</svg>

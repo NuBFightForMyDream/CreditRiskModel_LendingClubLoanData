@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-label="ดู profile แค่ 3 อย่าง" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ดู profile แค่ 3 อย่าง</title>
+<rect x="0.5" y="0.5" width="959" height="329" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ดู profile แค่ 3 อย่าง</text>
+<g transform="translate(0 0)">
+<rect x="32" y="84" width="284" height="170" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="174" y="120" font-size="19" fill="#c62f2f" font-weight="700" text-anchor="middle">แทบไม่มีข้อมูล</text>
+<text x="174" y="180" font-size="20" fill="#15171a" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">ว่าง 100%</text>
+<text x="174" y="236" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ไม่มีอะไรให้โมเดลเรียน</text>
+<rect x="338" y="84" width="284" height="170" rx="14" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="480" y="120" font-size="19" fill="#a65f00" font-weight="700" text-anchor="middle">ตัวเลขเป็นข้อความ</text>
+<text x="480" y="180" font-size="20" fill="#15171a" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">&quot; 36 months&quot;</text>
+<text x="480" y="236" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">คำนวณไม่ได้ ต้องแปลง</text>
+<rect x="644" y="84" width="284" height="170" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="786" y="120" font-size="19" fill="#c62f2f" font-weight="700" text-anchor="middle">ค่าเป็นไปไม่ได้</text>
+<text x="786" y="180" font-size="20" fill="#15171a" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dti = 999</text>
+<text x="786" y="236" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ค่าผิด ต้องจัดการ</text>
+<rect x="32" y="268" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="301" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">เจอแล้วจดไว้ ยังไม่ต้องแก้ ไปแก้ใน Step 03</text>
+</g>
+</svg>

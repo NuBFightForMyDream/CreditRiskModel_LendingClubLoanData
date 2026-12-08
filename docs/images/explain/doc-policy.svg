@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-label="ปล่อยง่ายไปก็แย่ เข้มไปก็แย่" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ปล่อยง่ายไปก็แย่ เข้มไปก็แย่</title>
+<rect x="0.5" y="0.5" width="959" height="379" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ปล่อยง่ายไปก็แย่ เข้มไปก็แย่</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<rect x="110" y="231" width="150" height="69" rx="5" fill="#c62f2f"/>
+<text x="185.0" y="222" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">กำไร $23,000</text>
+<text x="185" y="328" font-size="17.5" fill="#15171a" font-weight="700" text-anchor="middle">ปล่อยทุกคน (100 ราย)</text>
+<text x="185" y="352" font-size="16.5" fill="#5b6068" font-weight="400" text-anchor="middle">เบี้ยว 20 ราย</text>
+<rect x="400" y="123" width="150" height="177" rx="5" fill="#1a7f4b"/>
+<text x="475.0" y="114" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">กำไร $59,000</text>
+<text x="475" y="328" font-size="17.5" fill="#15171a" font-weight="700" text-anchor="middle">ปล่อยคนดี 70 ราย</text>
+<text x="475" y="352" font-size="16.5" fill="#5b6068" font-weight="400" text-anchor="middle">เบี้ยว 8 ราย</text>
+<rect x="690" y="228" width="150" height="72" rx="5" fill="#a65f00"/>
+<text x="765.0" y="219" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">กำไร $24,000</text>
+<text x="765" y="328" font-size="17.5" fill="#15171a" font-weight="700" text-anchor="middle">ปล่อยแค่ 20 ราย</text>
+<text x="765" y="352" font-size="16.5" fill="#5b6068" font-weight="400" text-anchor="middle">เบี้ยว 1 ราย</text>
+<line x1="70" y1="301" x2="890" y2="301" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+</g>
+</svg>

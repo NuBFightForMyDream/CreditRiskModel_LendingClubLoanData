@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 354" width="960" height="354" role="img" aria-label="ทำไมนาย A ได้ 570 คะแนน?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ทำไมนาย A ได้ 570 คะแนน?</title>
+<rect x="0.5" y="0.5" width="959" height="353" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ทำไมนาย A ได้ 570 คะแนน?</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<text x="180" y="124" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="end">คะแนนเฉลี่ย</text>
+<rect x="200" y="102" width="450" height="34" rx="6" fill="#b4b9c0"/>
+<text x="660" y="126" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">600</text>
+<text x="180" y="173" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="end">FICO ต่ำ</text>
+<rect x="425" y="150" width="225" height="34" rx="6" fill="#c62f2f"/>
+<text x="660" y="173" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="start">-25</text>
+<line x1="650" y1="136" x2="650" y2="150" stroke="#8a9099" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="180" y="221" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="end">DTI สูง</text>
+<rect x="290" y="198" width="135" height="34" rx="6" fill="#c62f2f"/>
+<text x="435" y="221" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="start">-15</text>
+<line x1="425" y1="184" x2="425" y2="198" stroke="#8a9099" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="180" y="269" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="end">ประวัติยาว</text>
+<rect x="290" y="246" width="90" height="34" rx="6" fill="#1a7f4b"/>
+<text x="390" y="269" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="start">+10</text>
+<line x1="290" y1="232" x2="290" y2="246" stroke="#8a9099" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="180" y="317" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="end">คะแนนของนาย A</text>
+<rect x="200" y="294" width="180" height="34" rx="6" fill="#2457d6"/>
+<text x="390" y="318" font-size="18" fill="#2457d6" font-weight="700" text-anchor="start">570</text>
+<text x="720" y="190" font-size="17" fill="#c62f2f" font-weight="700" text-anchor="start">แท่งแดง = ดึงคะแนนลง</text>
+<text x="720" y="220" font-size="17" fill="#1a7f4b" font-weight="700" text-anchor="start">แท่งเขียว = ช่วยดันขึ้น</text>
+<text x="720" y="268" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">นี่คือเหตุผล</text>
+<text x="720" y="292" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">ที่บอกลูกค้าได้</text>
+</g>
+</svg>

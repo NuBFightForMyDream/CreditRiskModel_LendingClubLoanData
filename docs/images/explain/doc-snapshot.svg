@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 398" width="960" height="398" role="img" aria-label="ข้อมูลนี้เป็นรูปถ่าย ไม่ใช่หนัง" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ข้อมูลนี้เป็นรูปถ่าย ไม่ใช่หนัง</title>
+<rect x="0.5" y="0.5" width="959" height="397" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ข้อมูลนี้เป็นรูปถ่าย ไม่ใช่หนัง</text>
+<g transform="translate(0 0)">
+<rect x="32" y="84" width="432" height="220" rx="14" fill="#edf7f1"/>
+<text x="248.0" y="118" font-size="18.5" fill="#1a7f4b" font-weight="700" text-anchor="middle">เรามี: รูปถ่าย 1 ใบ ตอนจบ</text>
+<rect x="158" y="134" width="180" height="110" rx="8" fill="#fff" stroke="#1a7f4b" stroke-width="3"/>
+<g transform="translate(248 178) scale(1.7)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="248" y="232" font-size="16" fill="#15171a" font-weight="600" text-anchor="middle">เบี้ยว ค้าง $7,056</text>
+<text x="248" y="284" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="middle">รู้ว่าจบยังไง</text>
+<rect x="496" y="84" width="432" height="220" rx="14" fill="#fdf0ef"/>
+<text x="712.0" y="118" font-size="18.5" fill="#c62f2f" font-weight="700" text-anchor="middle">เราไม่มี: หนังทั้งเรื่อง</text>
+<rect x="526" y="150" width="56" height="76" rx="6" fill="#fff" stroke="#b4b9c0" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="554" y="196" font-size="24" fill="#b4b9c0" font-weight="700" text-anchor="middle">?</text>
+<rect x="590" y="150" width="56" height="76" rx="6" fill="#fff" stroke="#b4b9c0" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="618" y="196" font-size="24" fill="#b4b9c0" font-weight="700" text-anchor="middle">?</text>
+<rect x="654" y="150" width="56" height="76" rx="6" fill="#fff" stroke="#b4b9c0" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="682" y="196" font-size="24" fill="#b4b9c0" font-weight="700" text-anchor="middle">?</text>
+<rect x="718" y="150" width="56" height="76" rx="6" fill="#fff" stroke="#b4b9c0" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="746" y="196" font-size="24" fill="#b4b9c0" font-weight="700" text-anchor="middle">?</text>
+<rect x="782" y="150" width="56" height="76" rx="6" fill="#fff" stroke="#b4b9c0" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="810" y="196" font-size="24" fill="#b4b9c0" font-weight="700" text-anchor="middle">?</text>
+<rect x="846" y="150" width="56" height="76" rx="6" fill="#fff" stroke="#b4b9c0" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="874" y="196" font-size="24" fill="#b4b9c0" font-weight="700" text-anchor="middle">?</text>
+<text x="712" y="284" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="middle">ไม่รู้ว่าแต่ละเดือนเกิดอะไร</text>
+<rect x="32" y="322" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="355" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">จึงต้องประมาณ LGD และ EAD เอง เพราะไม่รู้วันที่เริ่มเบี้ยว</text>
+</g>
+</svg>

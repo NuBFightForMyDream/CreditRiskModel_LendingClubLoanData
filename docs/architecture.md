@@ -55,6 +55,8 @@ flowchart LR
 
 ## 2. Dataset structure
 
+![สุดท้าย แต่ละกลุ่มไปอยู่ไฟล์ไหน?](images/data-dictionary/07-two-files.svg)
+
 Each accepted loan is one row mixing application data with the ending. Pending verification in Step 02.
 
 ```mermaid
@@ -118,6 +120,8 @@ flowchart TD
 
 ## 4. Feature availability timeline
 
+![เงินกู้ 1 ราย มีข้อมูล 6 กลุ่ม เรียงตามเวลา](images/data-dictionary/00-map.svg)
+
 Only the first box may feed the PD model. Details: [feature_availability.md](feature_availability.md).
 
 ```mermaid
@@ -145,6 +149,8 @@ flowchart LR
 ```
 
 ## 6. Credit decision workflow
+
+![แบ่งผู้สมัครเป็น 3 โซน](images/explain/13-zones.svg)
 
 Thresholds come from the analysis in Step 13.
 
@@ -179,6 +185,8 @@ flowchart LR
 
 ## 8. Model monitoring loop
 
+![ต้องสอนโมเดลใหม่ไหม?](images/explain/18-retrain.svg)
+
 Drift appears at once; actual defaults take months. Watch both.
 
 ```mermaid
@@ -195,6 +203,8 @@ flowchart LR
 ```
 
 ## Where files live
+
+![ข้อมูลเดินทางยังไง?](images/explain/doc-setup.svg)
 
 Colab is wiped after each session, so anything worth keeping goes elsewhere.
 

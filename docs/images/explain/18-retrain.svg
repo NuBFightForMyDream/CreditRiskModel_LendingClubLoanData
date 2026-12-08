@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 368" width="960" height="368" role="img" aria-label="ต้องสอนโมเดลใหม่ไหม?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ต้องสอนโมเดลใหม่ไหม?</title>
+<rect x="0.5" y="0.5" width="959" height="367" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ต้องสอนโมเดลใหม่ไหม?</text>
+<g transform="translate(0 0)">
+<line x1="480" y1="130" x2="220" y2="214" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/>
+<line x1="480" y1="130" x2="640" y2="206" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/>
+<line x1="640" y1="220" x2="500" y2="306" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/>
+<line x1="640" y1="220" x2="790" y2="306" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/>
+<rect x="350.0" y="90" width="260" height="52" rx="12" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="480" y="123" font-size="18" fill="#2457d6" font-weight="700" text-anchor="middle">ยังจัดอันดับถูกไหม?</text>
+<rect x="65.0" y="194" width="270" height="52" rx="12" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="200" y="227" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="middle">สอนใหม่ (เริ่ม Step 06)</text>
+<rect x="520.0" y="186" width="240" height="52" rx="12" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="640" y="219" font-size="18" fill="#2457d6" font-weight="700" text-anchor="middle">แล้ว % ยังตรงไหม?</text>
+<rect x="355.0" y="290" width="230" height="52" rx="12" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="470" y="323" font-size="18" fill="#a65f00" font-weight="700" text-anchor="middle">ปรับแค่ % ก็พอ</text>
+<rect x="700.0" y="290" width="200" height="52" rx="12" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="800" y="323" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="middle">ใช้ต่อได้</text>
+<text x="320" y="158" font-size="17" fill="#5b6068" font-weight="700" text-anchor="middle">ไม่</text>
+<text x="580" y="156" font-size="17" fill="#5b6068" font-weight="700" text-anchor="middle">ใช่</text>
+<text x="546" y="264" font-size="17" fill="#5b6068" font-weight="700" text-anchor="middle">ไม่</text>
+<text x="742" y="264" font-size="17" fill="#5b6068" font-weight="700" text-anchor="middle">ใช่</text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 334" width="960" height="334" role="img" aria-label="ช่องว่างไม่ได้แปลว่าเหมือนกันหมด" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ช่องว่างไม่ได้แปลว่าเหมือนกันหมด</title>
+<rect x="0.5" y="0.5" width="959" height="333" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ช่องว่างไม่ได้แปลว่าเหมือนกันหมด</text>
+<g transform="translate(0 0)">
+<rect x="32" y="84" width="284" height="176" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="174" y="120" font-size="19" fill="#1a7f4b" font-weight="700" text-anchor="middle">ว่าง = ข่าวดี</text>
+<circle cx="174" cy="170" r="22" fill="#1a7f4b"/><path d="M164.76 170.5L171.8 177.92L184.12 162.96" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="174" y="217" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">mths_since_last_delinq</text>
+<text x="174" y="242" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">น่าจะไม่เคยจ่ายช้า</text>
+<rect x="338" y="84" width="284" height="176" rx="14" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="480" y="120" font-size="19" fill="#a65f00" font-weight="700" text-anchor="middle">ว่าง = ไม่รู้</text>
+<circle cx="480" cy="170" r="22" fill="#a65f00"/><text x="480" y="180" font-size="27" fill="#fff" font-weight="700" text-anchor="middle">?</text>
+<text x="480" y="217" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">emp_length</text>
+<text x="480" y="242" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ไม่ได้บอกอายุงาน</text>
+<rect x="644" y="84" width="284" height="176" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="786" y="120" font-size="19" fill="#c62f2f" font-weight="700" text-anchor="middle">ไม่ว่าง แต่ผิด</text>
+<circle cx="786" cy="170" r="22" fill="#c62f2f"/><path d="M778.52 162.52L793.48 177.48M793.48 162.52L778.52 177.48" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="786" y="217" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">dti = 999</text>
+<text x="786" y="242" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">เป็นไปไม่ได้</text>
+<rect x="32" y="274" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="307" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">ถ้าเติมค่าเฉลี่ยทุกช่อง ข่าวดีจะหายไป</text>
+</g>
+</svg>

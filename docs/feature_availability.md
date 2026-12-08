@@ -10,6 +10,8 @@ If not, the column cannot predict PD. Using it is **data leakage**: the model lo
 
 ## The matrix
 
+![เงินกู้ 1 ราย มีข้อมูล 6 กลุ่ม เรียงตามเวลา](images/data-dictionary/00-map.svg)
+
 Timings were reviewed in Step 02.
 
 | Columns | Known at | PD feature? | Other use |
@@ -32,6 +34,8 @@ Timings were reviewed in Step 02.
 | `recoveries`, `collection_recovery_fee` | 4. Outcome | **Never** | LGD |
 
 ## Three traps
+
+![3 กับดักที่ดูเหมือนไม่มีอะไร](images/explain/doc-traps.svg)
 
 1. **Hidden pricing.** Installment-to-income looks harmless, but the installment is calculated from Lending Club's rate. Use one fixed reference rate for everyone instead.
 2. **Missing years.** A column can be legitimate yet blank before a certain year. The model then learns the year, not the risk.

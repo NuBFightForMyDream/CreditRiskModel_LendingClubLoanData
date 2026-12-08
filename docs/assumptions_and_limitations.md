@@ -2,6 +2,8 @@
 
 ## Open decisions
 
+![6 ข้อที่ตัดสินใจแล้ว](images/explain/doc-decisions.svg)
+
 To be confirmed in Step 01. Nothing is built until they are.
 
 | # | Decision | Proposal | Why |
@@ -35,6 +37,10 @@ Based on published descriptions. Every row needs confirming in Step 02.
 | Later bureau columns | Pending dataset verification | May be blank in early years |
 
 ## Risk register
+
+![ถามทุกคอลัมน์ว่า 'วันที่เขามาขอกู้ รู้ค่านี้หรือยัง?'](images/steps/step-02-idea-leakage.svg)
+
+![เราเห็นข้อมูลแค่บางส่วน (selection bias)](images/explain/13-selection-bias.svg)
 
 | Risk | What it means here | Plan | Step |
 |---|---|---|---|

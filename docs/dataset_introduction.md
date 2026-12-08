@@ -6,6 +6,8 @@ Source: [Lending Club 2007 to 2018 Q4 on Kaggle](https://www.kaggle.com/datasets
 
 ## The two files
 
+![Accepted loans, 151 columns, have outcomes and are used. Rejected applications, 9 columns, have none and are not used for now](images/readme/05-two-files.svg)
+
 | File | One row is | Reported size | Use | Status |
 |---|---|---|---|---|
 | Accepted loans | One issued loan | About 2.26 million rows, 151 columns | Main dataset | Published |
@@ -17,6 +19,8 @@ The two files appear to share no ID, so they cannot be joined row by row.
 
 ## What one row looks like
 
+![เงินกู้ 1 ราย มีข้อมูล 6 กลุ่ม เรียงตามเวลา](images/data-dictionary/00-map.svg)
+
 An invented row, shortened:
 
 | `loan_amnt` | `term` | `annual_inc` | `dti` | `fico_range_low` | `issue_d` | `loan_status` | `total_rec_prncp` | `recoveries` |
@@ -26,6 +30,8 @@ An invented row, shortened:
 The first six values are known when the loan is issued. The last three are the ending of the story. **A row mixes the beginning and the end**, which makes leakage very easy.
 
 ## It is a snapshot, not a history
+
+![ข้อมูลนี้เป็นรูปถ่าย ไม่ใช่หนัง](images/explain/doc-snapshot.svg)
 
 We see each loan once, at the end of the data. There is no month-by-month payment table.
 

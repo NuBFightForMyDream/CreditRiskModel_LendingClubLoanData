@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 338" width="960" height="338" role="img" aria-label="ไฟจราจรของโมเดล (ดูจาก PSI)" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ไฟจราจรของโมเดล (ดูจาก PSI)</title>
+<rect x="0.5" y="0.5" width="959" height="337" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ไฟจราจรของโมเดล (ดูจาก PSI)</text>
+<g transform="translate(0 0)">
+<rect x="32" y="84" width="284" height="180" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="174" y="120" font-size="19" fill="#1a7f4b" font-weight="700" text-anchor="middle">ปกติ</text>
+<circle cx="174" cy="172" r="24" fill="#1a7f4b"/>
+<text x="174" y="221" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">PSI ต่ำกว่า 0.10</text>
+<text x="174" y="246" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ใช้ต่อได้</text>
+<rect x="338" y="84" width="284" height="180" rx="14" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="480" y="120" font-size="19" fill="#a65f00" font-weight="700" text-anchor="middle">เริ่มเปลี่ยน</text>
+<circle cx="480" cy="172" r="24" fill="#f2b01e"/>
+<text x="480" y="221" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">PSI 0.10–0.25</text>
+<text x="480" y="246" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">จับตาดู</text>
+<rect x="644" y="84" width="284" height="180" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="786" y="120" font-size="19" fill="#c62f2f" font-weight="700" text-anchor="middle">เปลี่ยนมาก</text>
+<circle cx="786" cy="172" r="24" fill="#c62f2f"/>
+<text x="786" y="221" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">PSI เกิน 0.25</text>
+<text x="786" y="246" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">หาสาเหตุทันที</text>
+<rect x="32" y="278" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="311" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">ทุกไฟแดงต้องมีคนทำอะไรสักอย่าง ไม่งั้นเตือนไปก็ไม่มีประโยชน์</text>
+</g>
+</svg>

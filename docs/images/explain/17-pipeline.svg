@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 346" width="960" height="346" role="img" aria-label="กดปุ่มเดียว ข้างหลังทำอะไรบ้าง?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>กดปุ่มเดียว ข้างหลังทำอะไรบ้าง?</title>
+<rect x="0.5" y="0.5" width="959" height="345" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">กดปุ่มเดียว ข้างหลังทำอะไรบ้าง?</text>
+<g transform="translate(0 0)">
+<rect x="32" y="92" width="206" height="96" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="135" y="126" font-size="19" fill="#2457d6" font-weight="700" text-anchor="middle">กรอกข้อมูล</text>
+<text x="135" y="152" font-size="16" fill="#15171a" font-weight="400" text-anchor="middle">รายได้ FICO ยอดกู้</text>
+<text x="135" y="176" font-size="14.5" fill="#5b6068" font-weight="400" text-anchor="middle"></text>
+<line x1="241" y1="140" x2="259" y2="140" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M251 134L259 140L251 146" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="262" y="92" width="206" height="96" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="365" y="126" font-size="19" fill="#2457d6" font-weight="700" text-anchor="middle">อัตราส่วน</text>
+<text x="365" y="152" font-size="16" fill="#15171a" font-weight="400" text-anchor="middle">เช่น กู้ ÷ รายได้</text>
+<text x="365" y="176" font-size="14.5" fill="#5b6068" font-weight="400" text-anchor="middle">Step 05</text>
+<line x1="471" y1="140" x2="489" y2="140" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M481 134L489 140L481 146" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="492" y="92" width="206" height="96" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="595" y="126" font-size="19" fill="#2457d6" font-weight="700" text-anchor="middle">WoE</text>
+<text x="595" y="152" font-size="16" fill="#15171a" font-weight="400" text-anchor="middle">แปลงเป็นช่วง</text>
+<text x="595" y="176" font-size="14.5" fill="#5b6068" font-weight="400" text-anchor="middle">Step 06</text>
+<line x1="701" y1="140" x2="719" y2="140" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M711 134L719 140L711 146" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="722" y="92" width="206" height="96" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="825" y="126" font-size="19" fill="#2457d6" font-weight="700" text-anchor="middle">คะแนน</text>
+<text x="825" y="152" font-size="16" fill="#15171a" font-weight="400" text-anchor="middle">บวกกัน</text>
+<text x="825" y="176" font-size="14.5" fill="#5b6068" font-weight="400" text-anchor="middle">Step 09</text>
+<line x1="825" y1="192" x2="825" y2="216" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M819 208L825 216L831 208" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="222" width="300" height="96" rx="14" fill="#1a7f4b"/>
+<text x="182.0" y="256" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">ผลและเหตุผล</text>
+<text x="182.0" y="282" font-size="16" fill="#fff" font-weight="400" text-anchor="middle">อนุมัติ หรือ ปฏิเสธ</text>
+<text x="182.0" y="306" font-size="14.5" fill="#fff" font-weight="400" text-anchor="middle">Step 13, 16</text>
+<rect x="400" y="222" width="256" height="96" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="528.0" y="256" font-size="19" fill="#2457d6" font-weight="700" text-anchor="middle">LGD และ EAD</text>
+<text x="528.0" y="282" font-size="16" fill="#15171a" font-weight="400" text-anchor="middle">ถ้าเบี้ยวเสียเท่าไร</text>
+<text x="528.0" y="306" font-size="14.5" fill="#5b6068" font-weight="400" text-anchor="middle">Step 10, 11</text>
+<rect x="722" y="222" width="206" height="96" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="825.0" y="256" font-size="19" fill="#2457d6" font-weight="700" text-anchor="middle">PD</text>
+<text x="825.0" y="282" font-size="16" fill="#15171a" font-weight="400" text-anchor="middle">โอกาสเบี้ยว</text>
+<text x="825.0" y="306" font-size="14.5" fill="#5b6068" font-weight="400" text-anchor="middle">Step 07, 09</text>
+<line x1="716" y1="270" x2="664" y2="270" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M672 264L664 270L672 276" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="394" y1="270" x2="340" y2="270" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M348 264L340 270L348 276" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

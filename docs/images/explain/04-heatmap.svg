@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 384" width="960" height="384" role="img" aria-label="ดู 2 คอลัมน์พร้อมกัน เห็นอะไรเพิ่ม?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ดู 2 คอลัมน์พร้อมกัน เห็นอะไรเพิ่ม?</title>
+<rect x="0.5" y="0.5" width="959" height="383" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ดู 2 คอลัมน์พร้อมกัน เห็นอะไรเพิ่ม?</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<text x="228" y="146" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">FICO ต่ำ</text>
+<rect x="244" y="104" width="128" height="70" rx="8" fill="#ee9d98"/>
+<text x="308" y="147" font-size="22" fill="#15171a" font-weight="700" text-anchor="middle">18%</text>
+<rect x="378" y="104" width="128" height="70" rx="8" fill="#df6560"/>
+<text x="442" y="147" font-size="22" fill="#fff" font-weight="700" text-anchor="middle">22%</text>
+<rect x="512" y="104" width="128" height="70" rx="8" fill="#c62f2f"/>
+<text x="576" y="147" font-size="22" fill="#fff" font-weight="700" text-anchor="middle">28%</text>
+<text x="228" y="222" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">FICO กลาง</text>
+<rect x="244" y="180" width="128" height="70" rx="8" fill="#f7c9c6"/>
+<text x="308" y="223" font-size="22" fill="#15171a" font-weight="700" text-anchor="middle">12%</text>
+<rect x="378" y="180" width="128" height="70" rx="8" fill="#ee9d98"/>
+<text x="442" y="223" font-size="22" fill="#15171a" font-weight="700" text-anchor="middle">15%</text>
+<rect x="512" y="180" width="128" height="70" rx="8" fill="#ee9d98"/>
+<text x="576" y="223" font-size="22" fill="#15171a" font-weight="700" text-anchor="middle">19%</text>
+<text x="228" y="298" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">FICO สูง</text>
+<rect x="244" y="256" width="128" height="70" rx="8" fill="#fdeceb"/>
+<text x="308" y="299" font-size="22" fill="#15171a" font-weight="700" text-anchor="middle">6%</text>
+<rect x="378" y="256" width="128" height="70" rx="8" fill="#fdeceb"/>
+<text x="442" y="299" font-size="22" fill="#15171a" font-weight="700" text-anchor="middle">9%</text>
+<rect x="512" y="256" width="128" height="70" rx="8" fill="#f7c9c6"/>
+<text x="576" y="299" font-size="22" fill="#15171a" font-weight="700" text-anchor="middle">13%</text>
+<text x="308" y="360" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">DTI ต่ำ</text>
+<text x="442" y="360" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">DTI กลาง</text>
+<text x="576" y="360" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">DTI สูง</text>
+<text x="676" y="150" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">% ในช่อง = คนเบี้ยว</text>
+<text x="676" y="214" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">FICO สูงเหมือนกัน</text>
+<text x="676" y="244" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="start">แต่ DTI สูง เบี้ยว 13%</text>
+<text x="676" y="274" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="start">DTI ต่ำ เบี้ยวแค่ 6%</text>
+<text x="676" y="326" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">ดูสองอย่างพร้อมกัน</text>
+<text x="676" y="350" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">เห็นชัดกว่าดูทีละอย่าง</text>
+</g>
+</svg>

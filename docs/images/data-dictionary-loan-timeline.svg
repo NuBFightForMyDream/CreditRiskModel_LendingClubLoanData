@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440"
+     role="img" aria-labelledby="title desc"
+     font-family="'Noto Sans Thai', Thonburi, Tahoma, 'Leelawadee UI', sans-serif">
+  <title id="title">สินเชื่อหนึ่งแถว จากวันขอกู้ถึงวันที่รู้ผล</title>
+  <desc id="desc">ตัวอย่างสมมติ ใช้ loan_amnt 10,000 ดอลลาร์ annual_inc 60,000 ดอลลาร์ และ dti 20 เปอร์เซ็นต์เป็นข้อมูลตอนสมัคร ยอดปล่อยจริงคือ 10,000 ดอลลาร์ เมื่อถูกตัดหนี้สูญ เงินต้นที่คืนแล้วคือ 3,000 ดอลลาร์ ตามคืนได้ 800 ดอลลาร์ และจ่ายค่าทวง 100 ดอลลาร์</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4"
+            markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="#657289" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="898" height="438" rx="22" fill="#f8fafc" stroke="#dbe3ed" stroke-width="2"/>
+  <text x="30" y="51" font-size="30" font-weight="700" fill="#17263b">สินเชื่อหนึ่งแถว จากวันขอกู้ถึงวันที่รู้ผล</text>
+  <text x="30" y="85" font-size="18" fill="#425371">ตัวอย่างสมมติ · คอลัมน์ในแถวเดียวกันถูกบันทึกคนละช่วงเวลา</text>
+
+  <g fill="none" stroke="#657289" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M286 156H310"/>
+    <path d="M572 156H596"/>
+  </g>
+
+  <g transform="translate(28 116)">
+    <rect width="254" height="294" rx="16" fill="#eef5ff" stroke="#bfcfe8"/>
+    <path d="M20 26h25v19H20zm5 6h15m-15 7h9" fill="none" stroke="#235196" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="57" y="45" font-size="23" font-weight="700" fill="#173d77">ตอนขอกู้</text>
+    <text x="20" y="84" font-size="17" font-weight="600" fill="#235196">ข้อมูลให้โมเดลอ่าน (X)</text>
+    <path d="M20 104H234" stroke="#bfcfe8"/>
+    <g fill="#17263b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16">
+      <text x="20" y="138">loan_amnt</text><text x="234" y="138" text-anchor="end">$10,000</text>
+      <text x="20" y="176">annual_inc</text><text x="234" y="176" text-anchor="end">$60,000</text>
+      <text x="20" y="214">dti</text><text x="234" y="214" text-anchor="end">20%</text>
+    </g>
+    <text x="20" y="271" font-size="17" fill="#235196">ใช้ทำนายโอกาสผิดนัด</text>
+  </g>
+
+  <g transform="translate(314 116)">
+    <rect width="254" height="294" rx="16" fill="#f2f7f5" stroke="#bfd7cb"/>
+    <path d="M20 32h25v15H20zm4 0v-5h17v5m-15 8h13" fill="none" stroke="#21624d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="57" y="45" font-size="23" font-weight="700" fill="#174937">ตอนปล่อยกู้</text>
+    <text x="20" y="84" font-size="17" font-weight="600" fill="#21624d">ยอดและเงื่อนไขที่กำหนด</text>
+    <path d="M20 104H234" stroke="#bfd7cb"/>
+    <g fill="#17263b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16">
+      <text x="20" y="138">funded_amnt</text><text x="234" y="138" text-anchor="end">$10,000</text>
+      <text x="20" y="176">grade</text><text x="234" y="176" text-anchor="end">B</text>
+      <text x="20" y="214">issue_d</text><text x="234" y="214" text-anchor="end">Mar-2014</text>
+    </g>
+    <text x="20" y="271" font-size="17" fill="#21624d">ใช้คำนวณยอดค้างและแบ่งปี</text>
+  </g>
+
+  <g transform="translate(600 116)">
+    <rect width="272" height="294" rx="16" fill="#fff3ea" stroke="#e5c5b1"/>
+    <path d="M20 28h25v19H20zm0 6h25m-19 6 4 3 8-6" fill="none" stroke="#8f4325" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="57" y="45" font-size="23" font-weight="700" fill="#753618">หลังปล่อยกู้</text>
+    <text x="20" y="84" font-size="17" font-weight="600" fill="#8f4325">ผลจริง (y) และเงินที่ตามคืน</text>
+    <path d="M20 104H252" stroke="#e5c5b1"/>
+    <g fill="#17263b" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15">
+      <text x="20" y="133">loan_status</text><text x="252" y="133" text-anchor="end">Charged Off</text>
+      <text x="20" y="164">total_rec_prncp</text><text x="252" y="164" text-anchor="end">$3,000</text>
+      <text x="20" y="195">recoveries</text><text x="252" y="195" text-anchor="end">$800</text>
+      <text x="20" y="226" font-size="13">collection_recovery_fee</text><text x="252" y="226" text-anchor="end">$100</text>
+    </g>
+    <text x="20" y="271" font-size="17" fill="#8f4325">ใช้สอนโมเดลและวัดความเสียหาย</text>
+  </g>
+</svg>

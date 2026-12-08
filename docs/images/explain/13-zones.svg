@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 382" width="960" height="382" role="img" aria-label="แบ่งผู้สมัครเป็น 3 โซน" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>แบ่งผู้สมัครเป็น 3 โซน</title>
+<rect x="0.5" y="0.5" width="959" height="381" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">แบ่งผู้สมัครเป็น 3 โซน</text>
+<g transform="translate(0 0)">
+<rect x="32" y="96" width="220" height="134" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="142.0" y="176" font-size="22" fill="#c62f2f" font-weight="700" text-anchor="middle">ปฏิเสธ</text>
+<text x="142.0" y="206" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">ขาดทุนชัด</text>
+<rect x="260" y="96" width="270" height="134" rx="14" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="395.0" y="176" font-size="22" fill="#a65f00" font-weight="700" text-anchor="middle">ให้คนดู</text>
+<text x="395.0" y="206" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">ก้ำกึ่ง</text>
+<rect x="538" y="96" width="390" height="134" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="733.0" y="176" font-size="22" fill="#1a7f4b" font-weight="700" text-anchor="middle">อนุมัติ</text>
+<text x="733.0" y="206" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">กำไรชัด</text>
+<circle cx="142" cy="130" r="18" fill="#c62f2f"/><path d="M135.88 123.88L148.12 136.12M148.12 123.88L135.88 136.12" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="395" cy="130" r="18" fill="#a65f00"/><text x="395" y="139" font-size="24" fill="#fff" font-weight="700" text-anchor="middle">?</text>
+<circle cx="733" cy="130" r="18" fill="#1a7f4b"/><path d="M725.44 130.5L731.2 136.48L741.28 124.24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="32" y1="258" x2="928" y2="258" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M920 252L928 258L920 264" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32" y="288" font-size="16.5" fill="#5b6068" font-weight="400" text-anchor="start">คะแนนต่ำ</text>
+<text x="928" y="288" font-size="16.5" fill="#5b6068" font-weight="400" text-anchor="end">คะแนนสูง</text>
+<rect x="32" y="306" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="339" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">โซนกลางห้ามเกิน 30% เพราะคนตรวจ 10 คน ดูได้แค่ 300 จาก 1,000 ราย</text>
+</g>
+</svg>

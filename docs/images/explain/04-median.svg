@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 386" width="960" height="386" role="img" aria-label="คนรวยคนเดียว ดึงค่าเฉลี่ยให้เพี้ยน" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>คนรวยคนเดียว ดึงค่าเฉลี่ยให้เพี้ยน</title>
+<rect x="0.5" y="0.5" width="959" height="385" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">คนรวยคนเดียว ดึงค่าเฉลี่ยให้เพี้ยน</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<rect x="90" y="309.2" width="58" height="10.8" rx="5" fill="#2457d6"/>
+<text x="119.0" y="300.2" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">$40K</text>
+<g transform="translate(119 348) scale(0.85)"><circle cx="0" cy="-11" r="7" fill="#2457d6"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#2457d6" stroke="#2457d6" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="182" y="306.5" width="58" height="13.5" rx="5" fill="#2457d6"/>
+<text x="211.0" y="297.5" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">$50K</text>
+<g transform="translate(211 348) scale(0.85)"><circle cx="0" cy="-11" r="7" fill="#2457d6"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#2457d6" stroke="#2457d6" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="274" y="303.8" width="58" height="16.200000000000003" rx="5" fill="#1a7f4b"/>
+<text x="303.0" y="294.8" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">$60K</text>
+<g transform="translate(303 348) scale(0.85)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="366" y="301.1" width="58" height="18.900000000000002" rx="5" fill="#2457d6"/>
+<text x="395.0" y="292.1" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">$70K</text>
+<g transform="translate(395 348) scale(0.85)"><circle cx="0" cy="-11" r="7" fill="#2457d6"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#2457d6" stroke="#2457d6" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="458" y="110" width="58" height="210" rx="5" fill="#2457d6"/>
+<text x="487.0" y="101" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">$780K</text>
+<g transform="translate(487 348) scale(0.85)"><circle cx="0" cy="-11" r="7" fill="#2457d6"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#2457d6" stroke="#2457d6" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="590" y="108" width="338" height="104" rx="14" fill="#edf7f1"/>
+<text x="614" y="146" font-size="22" fill="#1a7f4b" font-weight="700" text-anchor="start">median = $60K</text>
+<text x="614" y="180" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="start">คนที่อยู่ตรงกลาง ตรงกับคนทั่วไป</text>
+<rect x="590" y="228" width="338" height="104" rx="14" fill="#fdf0ef"/>
+<text x="614" y="266" font-size="22" fill="#c62f2f" font-weight="700" text-anchor="start">ค่าเฉลี่ย = $200K</text>
+<text x="614" y="300" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="start">ไม่มีใครได้ใกล้เลขนี้เลย</text>
+</g>
+</svg>

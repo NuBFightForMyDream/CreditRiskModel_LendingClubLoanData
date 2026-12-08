@@ -46,6 +46,8 @@ In the dataset: estimated from `loan_status` and application-time columns.
 
 ## 3. EAD: how much is still owed?
 
+![ยิ่งเบี้ยวเร็ว ยิ่งค้างเยอะ](images/steps/step-11-idea.svg)
+
 **Exposure at Default** is the balance when the borrower stops paying.
 
 $$EAD = \text{funded amount} - \text{principal repaid}$$
@@ -57,6 +59,8 @@ $$EAD = 10{,}000 - 2{,}944.16 = \$7{,}055.84$$
 In the dataset: `funded_amnt` and `total_rec_prncp` give a **proxy** for loans that have already failed.
 
 ## 4. LGD: how much of that is lost?
+
+![LGD = เมื่อเบี้ยวแล้ว เสียกี่ % ของหนี้ที่ค้าง](images/steps/step-10-idea.svg)
 
 **Loss Given Default** is the share of EAD that never comes back.
 
@@ -81,6 +85,8 @@ No single loan loses $953. Most lose nothing and a few lose thousands; $953 is t
 
 ## 6. WoE and IV: how useful is a feature?
 
+![WoE บอกว่าคนกลุ่มนี้ปลอดภัยแค่ไหน](images/explain/06-woe.svg)
+
 **Weight of Evidence** replaces a group with one number: is this group safer or riskier than average?
 
 $$WoE = \ln\left(\frac{\text{share of all goods}}{\text{share of all bads}}\right)$$
@@ -97,6 +103,8 @@ $$WoE = \ln\left(\frac{\text{share of all goods}}{\text{share of all bads}}\righ
 Positive WoE means safer. A common rule of thumb: IV under 0.02 is useless, 0.1 to 0.3 is medium, and above 0.5 is suspicious and often means leakage.
 
 ## 7. Credit score
+
+![คะแนนคือ PD ที่อ่านง่ายขึ้น](images/explain/doc-score.svg)
 
 A score is PD on a friendlier scale, where higher is safer.
 
@@ -116,6 +124,10 @@ Pick three settings: 600 points at odds of 30 to 1, and 20 points to double the 
 
 ## 8. Is the model good?
 
+![AUC วัดอะไร?](images/explain/07-auc.svg)
+
+![ทำไม accuracy หลอกเรา?](images/explain/06-accuracy.svg)
+
 | Measure | Plain question | Reading it |
 |---|---|---|
 | AUC | Given one good and one bad borrower, how often is the bad one ranked riskier? | 0.5 is a coin flip, 1.0 is perfect |
@@ -131,6 +143,8 @@ Accuracy misleads here. If 15% default, predicting "nobody defaults" is 85% accu
 
 ## 9. Portfolio terms
 
+![อย่าใส่ไข่ไว้ในตะกร้าใบเดียว](images/explain/14-concentration.svg)
+
 | Term | Meaning |
 |---|---|
 | Vintage | All loans issued in the same period, followed as a group |
@@ -140,6 +154,8 @@ Accuracy misleads here. If 15% default, predicting "nobody defaults" is 85% accu
 | Stress test | "What if the economy gets worse?" |
 
 ## 10. IFRS 9 in one minute
+
+![IFRS 9 แบ่งหนี้เป็น 3 ขั้น](images/explain/12-stages.svg)
 
 An accounting standard for setting aside money for future credit losses.
 

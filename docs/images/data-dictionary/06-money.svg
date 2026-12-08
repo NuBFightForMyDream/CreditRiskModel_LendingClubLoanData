@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 510" width="960" height="510" role="img" aria-label="ถ้านาย A เลิกจ่ายหลังงวดที่ 12 เงินหายไปเท่าไร?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ถ้านาย A เลิกจ่ายหลังงวดที่ 12 เงินหายไปเท่าไร?</title>
+<rect x="0.5" y="0.5" width="959" height="509" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ถ้านาย A เลิกจ่ายหลังงวดที่ 12 เงินหายไปเท่าไร?</text>
+<g transform="translate(0 -18)">
+<text x="32" y="118" font-size="17" fill="#15171a" font-weight="600" text-anchor="start">ปล่อยกู้ไป</text>
+<text x="112" y="118" font-size="15.5" fill="#5b6068" font-weight="600" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">funded_amnt = $10,000</text>
+<rect x="32" y="130" width="261.7824" height="60" rx="8" fill="#1a7f4b"/>
+<text x="163.8912" y="167" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">คืนเงินต้น $2,944</text>
+<rect x="297.7824" y="130" width="630.2176" height="60" rx="8" fill="#15171a"/>
+<text x="611.8912" y="167" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">ยังค้าง $7,056</text>
+<text x="163.8912" y="214" font-size="15" fill="#1a7f4b" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">total_rec_prncp</text>
+<line x1="297.7824" y1="196" x2="297.7824" y2="256" stroke="#8a9099" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+<line x1="928" y1="196" x2="928" y2="256" stroke="#8a9099" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/>
+<rect x="297.7824" y="262" width="62.521587301587296" height="60" rx="8" fill="#2457d6"/>
+<rect x="364.3039873015873" y="262" width="563.6960126984127" height="60" rx="8" fill="#c62f2f"/>
+<text x="644.1519936507937" y="299" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">เสียไปจริง $6,356</text>
+<text x="329.0431936507936" y="298" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">$700</text>
+<text x="32" y="284" font-size="17" fill="#15171a" font-weight="600" text-anchor="start">ทวงหนี้แล้ว</text>
+<text x="32" y="308" font-size="17" fill="#15171a" font-weight="600" text-anchor="start">ได้คืนเท่าไร?</text>
+<text x="297.7824" y="348" font-size="15.5" fill="#2457d6" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">recoveries $800 − collection_recovery_fee $100 = $700</text>
+<rect x="32" y="380" width="896" height="124" rx="12" fill="#f3f4f6"/>
+<text x="56" y="412" font-size="18" fill="#15171a" font-weight="600" text-anchor="start">เงินที่ได้รับทั้งหมดมาจาก 4 ก้อน</text>
+<text x="130" y="448" font-size="18" fill="#15171a" font-weight="700" text-anchor="middle">เงินต้น $2,944</text>
+<text x="130" y="474" font-size="14" fill="#5b6068" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">total_rec_prncp</text>
+<text x="218" y="456" font-size="24" fill="#5b6068" font-weight="700" text-anchor="middle">+</text>
+<text x="305" y="448" font-size="18" fill="#15171a" font-weight="700" text-anchor="middle">ดอกเบี้ย $1,042</text>
+<text x="305" y="474" font-size="14" fill="#5b6068" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">total_rec_int</text>
+<text x="393" y="456" font-size="24" fill="#5b6068" font-weight="700" text-anchor="middle">+</text>
+<text x="480" y="448" font-size="18" fill="#15171a" font-weight="700" text-anchor="middle">ค่าปรับ $0</text>
+<text x="480" y="474" font-size="14" fill="#5b6068" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">total_rec_late_fee</text>
+<text x="568" y="456" font-size="24" fill="#5b6068" font-weight="700" text-anchor="middle">+</text>
+<text x="655" y="448" font-size="18" fill="#15171a" font-weight="700" text-anchor="middle">ตามคืน $800</text>
+<text x="655" y="474" font-size="14" fill="#5b6068" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">recoveries</text>
+<text x="743" y="456" font-size="24" fill="#5b6068" font-weight="700" text-anchor="middle">=</text>
+<text x="830" y="448" font-size="18" fill="#15171a" font-weight="700" text-anchor="middle">รวม $4,786</text>
+<text x="830" y="474" font-size="14" fill="#5b6068" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">total_pymnt</text>
+</g>
+</svg>

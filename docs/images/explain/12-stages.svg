@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="IFRS 9 แบ่งหนี้เป็น 3 ขั้น" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>IFRS 9 แบ่งหนี้เป็น 3 ขั้น</title>
+<rect x="0.5" y="0.5" width="959" height="419" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">IFRS 9 แบ่งหนี้เป็น 3 ขั้น</text>
+<g transform="translate(0 0)">
+<rect x="32" y="196" width="284" height="130" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="174" y="234" font-size="19" fill="#1a7f4b" font-weight="700" text-anchor="middle">Stage 1: ปกติ</text>
+<text x="174" y="264" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">ยังจ่ายตรง</text>
+<text x="174" y="294" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">เผื่อเสีย 12 เดือน</text>
+<rect x="338" y="144" width="284" height="182" rx="14" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="480" y="182" font-size="19" fill="#a65f00" font-weight="700" text-anchor="middle">Stage 2: เริ่มเสี่ยง</text>
+<text x="480" y="212" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">จ่ายช้า</text>
+<text x="480" y="242" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">เผื่อเสียตลอดอายุ</text>
+<rect x="644" y="92" width="284" height="234" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="786" y="130" font-size="19" fill="#c62f2f" font-weight="700" text-anchor="middle">Stage 3: เบี้ยวแล้ว</text>
+<text x="786" y="160" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">หยุดจ่าย</text>
+<text x="786" y="190" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">เผื่อเสียตลอดอายุ, PD 100%</text>
+<rect x="32" y="344" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="377" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">หนี้ยิ่งเสี่ยง ยิ่งต้องกันเงินเผื่อมาก (โปรเจกต์นี้แค่จำลอง)</text>
+</g>
+</svg>

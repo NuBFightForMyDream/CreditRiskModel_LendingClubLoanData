@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 384" width="960" height="384" role="img" aria-label="โมเดลยุติธรรมไหม?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>โมเดลยุติธรรมไหม?</title>
+<rect x="0.5" y="0.5" width="959" height="383" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">โมเดลยุติธรรมไหม?</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<rect x="32" y="84" width="432" height="206" rx="14" fill="#f3f4f6"/>
+<text x="248.0" y="118" font-size="18.5" fill="#15171a" font-weight="700" text-anchor="middle">กลุ่ม X: คนดี 10 คน</text>
+<g transform="translate(98 162) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(172 162) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(246 162) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(320 162) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(394 162) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(98 218) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(172 218) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(246 218) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(320 218) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(394 218) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#b4b9c0"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#b4b9c0" stroke="#b4b9c0" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="408" cy="204" r="9" fill="#c62f2f"/><path d="M404.94 200.94L411.06 207.06M411.06 200.94L404.94 207.06" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="248" y="278" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="middle">ถูกปฏิเสธ 1 คน = 10%</text>
+<rect x="496" y="84" width="432" height="206" rx="14" fill="#f3f4f6"/>
+<text x="712.0" y="118" font-size="18.5" fill="#15171a" font-weight="700" text-anchor="middle">กลุ่ม Y: คนดี 10 คน</text>
+<g transform="translate(562 162) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(636 162) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(710 162) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(784 162) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(858 162) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(562 218) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(636 218) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#b4b9c0"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#b4b9c0" stroke="#b4b9c0" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="650" cy="204" r="9" fill="#c62f2f"/><path d="M646.94 200.94L653.06 207.06M653.06 200.94L646.94 207.06" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(710 218) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#b4b9c0"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#b4b9c0" stroke="#b4b9c0" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="724" cy="204" r="9" fill="#c62f2f"/><path d="M720.94 200.94L727.06 207.06M727.06 200.94L720.94 207.06" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(784 218) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#b4b9c0"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#b4b9c0" stroke="#b4b9c0" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="798" cy="204" r="9" fill="#c62f2f"/><path d="M794.94 200.94L801.06 207.06M801.06 200.94L794.94 207.06" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(858 218) scale(1.2)"><circle cx="0" cy="-11" r="7" fill="#b4b9c0"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#b4b9c0" stroke="#b4b9c0" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="872" cy="204" r="9" fill="#c62f2f"/><path d="M868.94 200.94L875.06 207.06M875.06 200.94L868.94 207.06" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="712" y="278" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="middle">ถูกปฏิเสธ 4 คน = 40%</text>
+<rect x="32" y="308" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="341" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">เป็นคนดีเหมือนกัน แต่กลุ่ม Y ถูกปฏิเสธบ่อยกว่า 4 เท่า = ไม่ยุติธรรม</text>
+</g>
+</svg>

@@ -20,6 +20,8 @@
 
 ## Phase 01: Data Engineering & Analytics
 
+![ถามทุกคอลัมน์ว่า 'วันที่เขามาขอกู้ รู้ค่านี้หรือยัง?'](images/steps/step-02-idea-leakage.svg)
+
 | Step | คำถาม | ต้องเสร็จก่อน | ได้ | ข้อมูล |
 |---|---|---|---|---|
 | [01 Business Understanding](../notebooks/01_data_engineering/01_business_understanding.ipynb) | ทำนายอะไร ของใคร วันไหน? | Phase 00 | นิยาม Good/Bad, ช่วงปี, D1–D6 | ตรง |
@@ -30,6 +32,8 @@
 
 ## Phase 02: Credit Risk Modeling
 
+![โมเดลรวมทุกเบาะแส ออกมาเป็น 'โอกาสเบี้ยว' ตัวเดียว](images/steps/step-07-idea.svg)
+
 | Step | คำถาม | ต้องเสร็จก่อน | ได้ | ข้อมูล |
 |---|---|---|---|---|
 | [06 Data Splitting & Feature Selection](../notebooks/02_credit_risk_modeling/06_feature_selection.ipynb) | feature ไหนควรเก็บ? | 05 | `train`, `valid`, `test_oot`, bins | ตรง |
@@ -39,6 +43,8 @@
 
 ## Phase 03: Financial Risk Modeling
 
+![คูณ 3 ตัวเข้าด้วยกัน ได้เงินที่คาดว่าจะเสีย](images/steps/step-12-idea.svg)
+
 | Step | คำถาม | ต้องเสร็จก่อน | ได้ | ข้อมูล |
 |---|---|---|---|---|
 | [10 Loss Given Default Modeling](../notebooks/03_financial_risk_modeling/10_lgd_modeling.ipynb) | เบี้ยวแล้วเสียกี่ %? | 06 | ตาราง LGD | proxy |
@@ -47,6 +53,8 @@
 
 ## Phase 04: Business & Portfolio Strategy
 
+![ไม่เข้มไป ไม่หลวมไป: หาจุดที่กำไรสูงสุด](images/steps/step-13-idea.svg)
+
 | Step | คำถาม | ต้องเสร็จก่อน | ได้ | ข้อมูล |
 |---|---|---|---|---|
 | [13 Credit Decision Strategy](../notebooks/04_business_strategy/13_credit_decision.ipynb) | อนุมัติใครถึงกำไรสุด? | 09, 12 | นโยบายอนุมัติ | จำลอง |
@@ -54,6 +62,8 @@
 | [15 Stress Testing & Scenario Analysis](../notebooks/04_business_strategy/15_stress_testing.ipynb) | เศรษฐกิจแย่ เสียเพิ่มเท่าไร? | 14 | ECL แต่ละสถานการณ์ | ข้อมูลภายนอก |
 
 ## Phase 05: Deployment & Governance
+
+![กรอกข้อมูล กดปุ่มเดียว เห็นคะแนน ผล และเหตุผล](images/steps/step-17-idea.svg)
 
 | Step | คำถาม | ต้องเสร็จก่อน | ได้ | ข้อมูล |
 |---|---|---|---|---|

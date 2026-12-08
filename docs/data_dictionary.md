@@ -1,70 +1,209 @@
-# Data Dictionary
+# Data Dictionary: แต่ละคอลัมน์แปลว่าอะไร?
 
-The columns most likely to matter, grouped by type. The remaining columns are added in Step 02.
+1 แถวในไฟล์ = เงินกู้ 1 ราย หน้านี้เล่าผ่าน **นาย A** ซึ่งเป็นคนสมมติ มาขอกู้ $10,000
 
-> **Checked in Step 02:** `recoveries` and `total_rec_prncp`. The other meanings have not been tested against the data. For *when* each column is known, see [feature_availability.md](feature_availability.md).
+![เงินกู้ 1 รายมีข้อมูล 6 กลุ่ม กลุ่ม 1 ถึง 4 รู้ตั้งแต่วันขอกู้ ใช้ทำนายได้ กลุ่ม 5 เก็บไว้เทียบผล กลุ่ม 6 ห้ามใช้ทำนาย](images/data-dictionary/00-map.svg)
 
-## Loan
+**วิธีจำ:** ถามว่า "วันที่นาย A มาขอกู้ เรารู้ค่านี้หรือยัง?" ถ้ารู้แล้ว ใช้ทำนายได้
 
-| Column | Plain meaning |
+---
+
+## ตารางด่วน: ค่าที่ต้องใช้ใน Step 03
+
+![ค่าในตารางมี 3 แบบ: ข้อความให้เลือกต้องสะกดตรง ตัวเลขเทียบได้เลย วันที่ที่เป็นข้อความต้องแปลงก่อน](images/data-dictionary/08-value-types.svg)
+
+| อยากได้ | คอลัมน์ | ค่าที่ต้องใช้ |
+|---|---|---|
+| เฉพาะ 36 เดือน | `term` | `"36 months"` แต่ต้อง `.str.strip()` ก่อน |
+| เฉพาะปี 2012–2015 | `issue_d` | `"Jan-2012"` ถึง `"Dec-2015"` แปลงเป็นวันที่ก่อน |
+| เฉพาะกู้คนเดียว | `application_type` | `"Individual"` |
+| คนคืนครบ (`default_flag` = 0) | `loan_status` | `"Fully Paid"` |
+| คนเบี้ยว (`default_flag` = 1) | `loan_status` | `"Charged Off"`, `"Default"` |
+
+**ตัวเลขในหน้านี้** มาจากเงินกู้ที่เราใช้จริง 589,396 ราย (36 เดือน ปี 2012–2015 กู้คนเดียว) ค่ากลางมีไว้ให้เห็นภาพ อย่าเอาไปเติมช่องว่าง
+
+---
+
+## กลุ่ม 1: คำขอกู้
+
+![นาย A ขอกู้ 10,000 ดอลลาร์ ผ่อน 36 เดือน เอาไปรวมหนี้ กู้คนเดียว](images/data-dictionary/01-loan-request.svg)
+
+| คอลัมน์ | แปลว่า | ค่าที่เป็นไปได้ | ต้องทำอะไร |
+|---|---|---|---|
+| `loan_amnt` | ยอดที่ขอกู้ ($) | 1,000 ถึง 35,000 (ค่ากลาง 10,000) | ใช้ได้เลย |
+| `term` | ผ่อนกี่เดือน | `" 36 months"`, `" 60 months"` | ตัดช่องว่าง แล้วเก็บแค่ 36 เดือน |
+| `purpose` | เอาเงินไปทำอะไร | 14 ค่า ดูข้างล่าง | เก็บเป็นข้อความ |
+| `application_type` | กู้คนเดียวหรือกู้ร่วม | `"Individual"`, `"Joint App"` | เก็บแค่ `"Individual"` |
+
+![term ในไฟล์จริงมีช่องว่างนำหน้า 1 ตัว ถ้าเทียบกับ 36 months ตรง ๆ จะได้ 0 แถว ต้องใช้ str.strip ก่อน](images/data-dictionary/01-term-space.svg)
+
+**ค่าของ `purpose` (14 ค่า)**
+
+| ค่า | แปลว่า | กี่ราย |
+|---|---|---:|
+| `debt_consolidation` | รวมหนี้หลายก้อนเป็นก้อนเดียว | 337,623 |
+| `credit_card` | ใช้หนี้บัตรเครดิต | 145,966 |
+| `home_improvement` | ซ่อมหรือแต่งบ้าน | 33,561 |
+| `other` | อื่น ๆ | 30,562 |
+| `major_purchase` | ซื้อของชิ้นใหญ่ | 11,205 |
+| `medical` | ค่ารักษา | 6,381 |
+| `small_business` | ทำธุรกิจเล็ก ๆ | 6,166 |
+| `car` | รถ | 5,915 |
+| `moving` | ย้ายบ้าน | 4,140 |
+| `vacation` | เที่ยว | 3,991 |
+| `house` | ซื้อบ้าน | 2,317 |
+| `wedding` | แต่งงาน | 1,174 |
+| `renewable_energy` | พลังงานสะอาด เช่น โซลาร์ | 394 |
+| `educational` | การศึกษา | 1 |
+
+---
+
+## กลุ่ม 2: รายได้และงาน
+
+![รายได้เดือนละ 5,000 เท่ากัน นาย A จ่ายหนี้ 900 DTI 18% นาย B จ่ายหนี้ 2,000 DTI 40%](images/data-dictionary/02-income.svg)
+
+| คอลัมน์ | แปลว่า | ค่าที่เป็นไปได้ | ต้องทำอะไร |
+|---|---|---|---|
+| `annual_inc` | รายได้ต่อปี ($) ลูกค้าแจ้งเอง | 3,000 ถึง 9,000,000 (ค่ากลาง 60,000) | ไม่มี 0 แต่มี 103 รายที่เกิน 1 ล้าน |
+| `dti` | จ่ายหนี้ต่อเดือน ÷ รายได้ต่อเดือน (%) | 0 ถึง 39.99 (ค่ากลาง 17.25) | ใช้ได้เลย ไม่มีช่องว่าง ไม่มี 999 |
+| `emp_length` | ทำงานมากี่ปี | 11 ค่า และช่องว่าง ดูข้างล่าง | แปลงเป็นตัวเลข 0–10 |
+| `home_ownership` | บ้านแบบไหน | 6 ค่า ดูข้างล่าง | รวม 3 ค่าเล็กเป็นกลุ่มเดียว |
+
+**ค่าของ `emp_length`**
+
+| ค่า | แปลงเป็น |
 |---|---|
-| `id` | Loan identifier |
-| `loan_amnt` | Amount the borrower asked for, possibly reduced by the lender |
-| `funded_amnt` | Amount actually lent |
-| `term` | 36 or 60 months |
-| `int_rate` | Yearly interest rate set by Lending Club |
-| `installment` | Monthly payment |
-| `grade`, `sub_grade` | Lending Club's own risk rating, A to G |
-| `purpose`, `title` | Why the borrower wants the money |
-| `issue_d` | Month the loan was issued |
-| `application_type` | Individual or joint |
-| `policy_code` | Product policy code |
+| `"< 1 year"` | 0 |
+| `"1 year"` | 1 (ไม่มี s) |
+| `"2 years"` ถึง `"9 years"` | 2 ถึง 9 |
+| `"10+ years"` | 10 (เจอบ่อยสุด 184,484 ราย) |
+| ช่องว่าง | ไม่รู้ ปล่อยว่างไว้ก่อน (6%) |
 
-## Financial
+**ค่าของ `home_ownership`** (ตัวพิมพ์ใหญ่ทั้งหมด)
 
-| Column | Plain meaning |
-|---|---|
-| `annual_inc` | Stated yearly income |
-| `verification_status` | Whether income was verified |
-| `dti` | Monthly debt payments ÷ monthly income, in percent |
-| `revol_bal` | Balance on credit cards and similar accounts |
-| `revol_util` | Share of available revolving credit in use |
-| `tot_cur_bal` | Total balance across all accounts |
+| ค่า | แปลว่า | ต้องทำอะไร |
+|---|---|---|
+| `"MORTGAGE"` | ผ่อนบ้านอยู่ | เก็บ |
+| `"RENT"` | เช่า | เก็บ |
+| `"OWN"` | บ้านตัวเอง ผ่อนหมดแล้ว | เก็บ |
+| `"OTHER"`, `"NONE"`, `"ANY"` | ไม่ชัดเจน รวมกันแค่ 77 ราย | รวมเป็น `"OTHER"` |
 
-## Demographic
+![purpose ส่วนใหญ่คือรวมหนี้ 57.3% และใช้หนี้บัตร 24.8% ส่วน home_ownership คือผ่อนบ้าน 46.7% เช่า 43.0% บ้านตัวเอง 10.3%](images/data-dictionary/08-choices.svg)
 
-| Column | Plain meaning |
-|---|---|
-| `emp_title`, `emp_length` | Job title and years employed |
-| `home_ownership` | Rent, own or mortgage |
-| `addr_state`, `zip_code` | State and first three ZIP digits. Fairness-sensitive |
+---
 
-Age, gender and race do not appear to be included.
+## กลุ่ม 3: ประวัติเครดิต
 
-## Credit history
+![เส้นเวลาย้อนหลังจากวันขอกู้: เปิดบัญชีแรกปี 2004 จ่ายช้า 1 ครั้งเมื่อ 14 เดือนก่อน มีคนมาเช็กเครดิต 2 ครั้งใน 6 เดือนล่าสุด](images/data-dictionary/03-credit-history.svg)
 
-| Column | Plain meaning |
-|---|---|
-| `fico_range_low`, `fico_range_high` | FICO score range at application |
-| `earliest_cr_line` | Month of the first credit account |
-| `delinq_2yrs` | Times 30+ days late in the last two years |
-| `inq_last_6mths` | Credit inquiries in the last six months |
-| `mths_since_last_delinq` | Months since last late payment. Blank may mean "never" |
-| `open_acc`, `total_acc` | Open accounts; accounts ever held |
-| `pub_rec`, `pub_rec_bankruptcies` | Negative public records; bankruptcies |
+| คอลัมน์ | แปลว่า | ค่าที่เป็นไปได้ | รู้ไว้ |
+|---|---|---|---|
+| `earliest_cr_line` | เดือนที่เปิดบัญชีสินเชื่อแรก | ข้อความ เช่น `"Aug-2003"` (ปี 1944 ถึง 2012) | แปลงเป็นวันที่ |
+| `delinq_2yrs` | จ่ายช้า 30 วันขึ้นไปกี่ครั้ง ใน 2 ปีล่าสุด | 0 ถึง 30 | 80.5% เป็น 0 |
+| `mths_since_last_delinq` | จ่ายช้าครั้งล่าสุดผ่านมากี่เดือน | 0 ถึง 188 หรือช่องว่าง (50.5%) | **ว่าง = น่าจะไม่เคยจ่ายช้า** (ข่าวดี) |
+| `inq_last_6mths` | มีคนมาเช็กเครดิตกี่ครั้ง ใน 6 เดือนล่าสุด | 0 ถึง 8 | 56.5% เป็น 0 ยิ่งเยอะ = กำลังวิ่งขอกู้หลายที่ |
+| `pub_rec` | ประวัติเสียในบันทึกราชการกี่รายการ | 0 ถึง 86 | 83.5% เป็น 0 |
+| `pub_rec_bankruptcies` | เคยล้มละลายกี่ครั้ง | 0 ถึง 12 | 88% เป็น 0 |
 
-## Repayment and outcome
+![คะแนน FICO ของนาย A อยู่ในช่วง 690 ถึง 694 จากสเกล 300 ถึง 850](images/data-dictionary/03-fico.svg)
 
-Known only after the loan is issued. **Never PD features.**
+| คอลัมน์ | แปลว่า | ค่าที่เป็นไปได้ |
+|---|---|---|
+| `fico_range_low` | ขอบล่างของคะแนนเครดิต ณ วันขอกู้ | 660, 665, 670, … 845 (ทีละ 5) |
+| `fico_range_high` | ขอบบน | ขอบล่าง + 4 (สูงสุด 850) |
 
-| Column | Plain meaning |
-|---|---|
-| `loan_status` | Where the loan stood at the snapshot |
-| `out_prncp` | Principal still owed |
-| `total_pymnt` | All money received |
-| `total_rec_prncp`, `total_rec_int` | Principal and interest received. Principal excludes recoveries |
-| `recoveries` | Money collected after charge-off, before collection fees |
-| `collection_recovery_fee` | Cost of collecting it |
-| `last_pymnt_d`, `last_pymnt_amnt` | Last payment date and amount |
-| `last_fico_range_low`, `last_fico_range_high` | Most recent FICO, pulled after issue |
-| `hardship_*`, `settlement_*` | Hardship plans and settlements |
+ไม่มีใครต่ำกว่า 660 เพราะเราเห็นเฉพาะคนที่กู้ผ่าน และ 2 คอลัมน์นี้แทบเหมือนกัน ใช้ตัวเดียวก็พอ
+
+---
+
+## กลุ่ม 4: หนี้ที่มีอยู่
+
+![หนี้บัตร 3,000 เท่ากัน นาย A ใช้ไป 30% ของวงเงิน 10,000 นาย B ใช้ไป 75% ของวงเงิน 4,000](images/data-dictionary/04-card-usage.svg)
+
+![นาย A เคยมี 8 บัญชี ยังเปิดอยู่ 5 บัญชี หนี้รวม 170,000 ดอลลาร์](images/data-dictionary/04-accounts.svg)
+
+| คอลัมน์ | แปลว่า | ค่าที่เป็นไปได้ | รู้ไว้ |
+|---|---|---|---|
+| `revol_bal` | หนี้บัตรเครดิตค้างอยู่ ($) | 0 ถึง 2,904,836 (ค่ากลาง 10,742) | มีค่าสูงโดดไม่กี่ราย |
+| `revol_util` | ใช้วงเงินบัตรไปกี่ % | 0 ถึง 892.3 (ค่ากลาง 54.6) | เกิน 100 มี 2,208 ราย เกิน 150 แค่ 11 ราย ว่าง 300 ราย |
+| `open_acc` | บัญชีที่ยังเปิดอยู่ | 0 ถึง 84 (ค่ากลาง 10) | |
+| `total_acc` | บัญชีทั้งหมด รวมที่ปิดแล้ว | 2 ถึง 169 (ค่ากลาง 23) | |
+| `tot_cur_bal` | หนี้รวมทุกบัญชี ($) | 0 ถึง 8,000,078 (ค่ากลาง 64,405) | **ว่าง 52% ในปี 2012** ต้องระวัง |
+
+---
+
+## กลุ่ม 5: เงื่อนไขเงินกู้
+
+![Lending Club ดูข้อมูลนาย A แล้วให้เกรด C คิดดอกเบี้ย 12% ผ่อนเดือนละ 332.14 ดอลลาร์](images/data-dictionary/05-loan-terms.svg)
+
+| คอลัมน์ | แปลว่า | ค่าที่เป็นไปได้ | เก็บไว้ทำอะไร |
+|---|---|---|---|
+| `grade` | เกรดความเสี่ยง | `"A"` (ดีสุด) ถึง `"G"` รวม 7 ค่า | เทียบกับโมเดลของเรา |
+| `sub_grade` | เกรดย่อย | `"A1"` ถึง `"G5"` รวม 35 ค่า | เทียบกับโมเดลของเรา |
+| `int_rate` | ดอกเบี้ยต่อปี (%) | 5.32 ถึง 28.99 (ค่ากลาง 12.05) | เทียบผล คิดเงิน (12 คือ 12% หาร 100 ก่อนคูณ) |
+| `installment` | ค่างวดต่อเดือน ($) | 14.01 ถึง 1,445.46 (ค่ากลาง 346.68) | คิดเงิน |
+| `funded_amnt` | ยอดที่ปล่อยกู้จริง ($) | 1,000 ถึง 35,000 | คิดหนี้ที่ค้าง |
+| `issue_d` | เดือนที่ปล่อยกู้ | ข้อความ เช่น `"Dec-2015"` | แปลงเป็นวันที่ แบ่งข้อมูลตามปี |
+| `verification_status` | ตรวจรายได้หรือยัง | `"Not Verified"`, `"Verified"`, `"Source Verified"` | ไม่ใช้ทำนาย |
+
+---
+
+## กลุ่ม 6: ตอนจบ
+
+![loan_status มี 3 แบบ: คืนครบได้ 0 เบี้ยวได้ 1 ยังไม่รู้ผลตัดทิ้ง](images/data-dictionary/06-loan-status.svg)
+
+**ค่าของ `loan_status`** (ใช้สร้างเฉลย `default_flag`)
+
+| ค่า | แปลว่า | `default_flag` | กี่ราย |
+|---|---|---|---:|
+| `"Fully Paid"` | คืนครบ | 0 | 506,564 |
+| `"Charged Off"` | เบี้ยว ลงบัญชีเป็นขาดทุนแล้ว | 1 | 82,685 |
+| `"Default"` | เบี้ยว กำลังจะลงเป็นขาดทุน | 1 | 0 |
+| `"Current"` | ยังผ่อนอยู่ | ตัดทิ้ง | 72 |
+| `"In Grace Period"` | เพิ่งเลยกำหนดจ่าย ยังผ่อนผันอยู่ | ตัดทิ้ง | 9 |
+| `"Late (16-30 days)"` | ช้า 16–30 วัน | ตัดทิ้ง | 5 |
+| `"Late (31-120 days)"` | ช้า 31–120 วัน | ตัดทิ้ง | 61 |
+| `"Does not meet the credit policy. Status:Fully Paid"` | เงินกู้รุ่นเก่าก่อนปี 2011 | ตัดทิ้ง | 0 |
+| `"Does not meet the credit policy. Status:Charged Off"` | เงินกู้รุ่นเก่าก่อนปี 2011 | ตัดทิ้ง | 0 |
+
+![ปล่อยกู้ 10,000 ได้เงินต้นคืน 2,944 ค้าง 7,056 ทวงคืนได้สุทธิ 700 เสียไปจริง 6,356](images/data-dictionary/06-money.svg)
+
+| คอลัมน์ | แปลว่า | ค่าที่เป็นไปได้ ($) | เก็บไว้ทำอะไร |
+|---|---|---|---|
+| `total_rec_prncp` | เงินต้นที่ได้คืน (ไม่รวมเงินตามคืน) | 0 ถึง 35,000 | คิดหนี้ที่ค้าง |
+| `total_rec_int` | ดอกเบี้ยที่ได้ | 0 ถึง 16,603 | คิดเงิน |
+| `total_rec_late_fee` | ค่าปรับที่ได้ | 0 ถึง 1,098 (96% เป็น 0) | คิดเงิน |
+| `recoveries` | เงินที่ทวงคืนได้หลังเบี้ยว | 0 ถึง 34,294 (คนคืนครบเป็น 0 ทุกราย) | คิดเงินที่เสีย |
+| `collection_recovery_fee` | ค่าทวงหนี้ | 0 ถึง 6,125 | คิดเงินที่เสีย |
+| `total_pymnt` | เงินที่ได้รับทั้งหมด | 0 ถึง 51,913 | คิดกำไรขาดทุน |
+| `last_pymnt_d` | เดือนที่จ่ายล่าสุด | ข้อความ เช่น `"Jan-2019"` ว่าง 424 ราย (เป็นคนเบี้ยวทั้งหมด) | ดูว่าหยุดจ่ายเมื่อไร |
+
+---
+
+## สรุป: แต่ละกลุ่มไปไหนต่อ?
+
+![กลุ่ม 1 ถึง 4 ไปที่ loans_clean ใช้สอนโมเดล กลุ่ม 5 ถึง 6 ไปที่ loans_outcomes ใช้คิดเงินที่เสีย](images/data-dictionary/07-two-files.svg)
+
+<details>
+<summary>คอลัมน์อื่นที่ไม่ค่อยได้ใช้ (กดเพื่อดู)</summary>
+
+| คอลัมน์ | แปลว่า | ค่าที่เป็นไปได้ | รู้ไว้ |
+|---|---|---|---|
+| `id` | รหัสเงินกู้ | ข้อความตัวเลข เช่น `"68407277"` | ใช้เช็กแถวซ้ำ และเชื่อม 2 ไฟล์ |
+| `addr_state` | รัฐ | ตัวย่อ 2 ตัว เช่น `"CA"` รวม 51 ค่า | ไม่ใช้ทำนาย เพราะอาจไม่เป็นธรรม |
+| `zip_code` | รหัสไปรษณีย์ 3 ตัวแรก | เช่น `"190xx"` | ไม่ใช้ทำนาย เพราะอาจไม่เป็นธรรม |
+| `emp_title`, `title` | ชื่อตำแหน่งงาน และหัวข้อคำขอกู้ | พิมพ์เอง ไม่ซ้ำกันเป็นหมื่นเป็นแสนค่า | |
+| `policy_code` | รหัสประเภทสินเชื่อ | 1 ค่าเดียว | ไม่มีประโยชน์ เพราะเหมือนกันทุกราย |
+| `open_acc_6m`, `il_util`, `all_util` | บัญชีที่เปิดใหม่ และการใช้วงเงิน | ว่างเกิน 97% | ไม่ใช้ เพราะว่าง 100% ในปี 2012–2014 |
+| `out_prncp` | เงินต้นที่ยังเหลือ ($) | 0 ถึง 3,196 | หลังปล่อยกู้ ห้ามใช้ทำนาย |
+| `last_pymnt_amnt` | ยอดจ่ายครั้งล่าสุด ($) | 0 ถึง 36,189 | หลังปล่อยกู้ ห้ามใช้ทำนาย |
+| `last_fico_range_low`, `last_fico_range_high` | คะแนน FICO ล่าสุด | 0 ถึง 850 | หลังปล่อยกู้ ห้ามใช้ทำนาย |
+| `hardship_*`, `settlement_*` | แผนช่วยลูกหนี้ และการประนอมหนี้ | ส่วนใหญ่ว่าง | หลังปล่อยกู้ ห้ามใช้ทำนาย |
+
+ข้อมูลไม่มีอายุ เพศ หรือเชื้อชาติ
+
+</details>
+
+> **ตรวจกับข้อมูลจริงแล้ว:** ค่าที่เป็นไปได้ทุกคอลัมน์ และ เงินต้น + ดอกเบี้ย + ค่าปรับ + เงินตามคืน = `total_pymnt` ส่วนความหมายอื่นยังไม่ได้ตรวจ รวมถึงข้อที่ว่า `recoveries` ยังไม่หักค่าทวง
+
+อ่านต่อ: [คอลัมน์ไหนใช้ทำนายได้](feature_availability.md) · [วิธีคิด PD, EAD, LGD](financial_concepts.md) · [Step 03](../notebooks/01_data_engineering/03_data_cleaning.ipynb)

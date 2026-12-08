@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 334" width="960" height="334" role="img" aria-label="ข้อมูลไหนบอกความมั่นคง โดยไม่ลำเอียง?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ข้อมูลไหนบอกความมั่นคง โดยไม่ลำเอียง?</title>
+<rect x="0.5" y="0.5" width="959" height="333" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ข้อมูลไหนบอกความมั่นคง โดยไม่ลำเอียง?</text>
+<g transform="translate(0 0)">
+<rect x="32" y="84" width="284" height="176" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="174" y="120" font-size="19" fill="#1a7f4b" font-weight="700" text-anchor="middle">ทำงานนานไหม</text>
+<g transform="translate(174 172) scale(0.95)"><circle cx="0" cy="0" r="24" fill="#fff" stroke="#1a7f4b" stroke-width="3"/><path d="M0 -13L0 1L10 8" fill="none" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="174" y="217" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">emp_years</text>
+<text x="174" y="242" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ใช้ได้</text>
+<rect x="338" y="84" width="284" height="176" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="480" y="120" font-size="19" fill="#1a7f4b" font-weight="700" text-anchor="middle">บ้านเป็นของใคร</text>
+<g transform="translate(480 172) scale(0.95)"><path d="M-26 -2L0 -24L26 -2M-19 -6L-19 22L19 22L19 -6" fill="none" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="-6" y="6" width="12" height="16" rx="2" fill="#1a7f4b"/></g>
+<text x="480" y="217" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">home_group</text>
+<text x="480" y="242" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ใช้ได้</text>
+<rect x="644" y="84" width="284" height="176" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="786" y="120" font-size="19" fill="#c62f2f" font-weight="700" text-anchor="middle">อยู่ที่ไหน</text>
+<circle cx="786" cy="170" r="24" fill="#c62f2f"/><path d="M777.84 161.84L794.16 178.16M794.16 161.84L777.84 178.16" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="786" y="217" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">addr_state, zip_code</text>
+<text x="786" y="242" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ไม่ใช้ อาจสะท้อนเชื้อชาติ</text>
+<rect x="32" y="274" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="307" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">เก็บที่อยู่ไว้ตรวจความยุติธรรมใน Step 16 เท่านั้น</text>
+</g>
+</svg>

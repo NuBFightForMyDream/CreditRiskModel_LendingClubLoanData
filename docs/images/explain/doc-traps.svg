@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 338" width="960" height="338" role="img" aria-label="3 กับดักที่ดูเหมือนไม่มีอะไร" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>3 กับดักที่ดูเหมือนไม่มีอะไร</title>
+<rect x="0.5" y="0.5" width="959" height="337" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">3 กับดักที่ดูเหมือนไม่มีอะไร</text>
+<g transform="translate(0 0)">
+<rect x="32" y="84" width="284" height="180" rx="14" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="174" y="120" font-size="19" fill="#a65f00" font-weight="700" text-anchor="middle">ดอกเบี้ยแฝง</text>
+<g transform="translate(174 172) scale(0.95)"><circle cx="0" cy="0" r="25" fill="#fff" stroke="#a65f00" stroke-width="3"/><text x="0" y="10" font-size="28" fill="#a65f00" font-weight="700" text-anchor="middle">%</text></g>
+<text x="174" y="221" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ค่างวดคิดมาจากดอกเบี้ย</text>
+<text x="174" y="246" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ที่ Lending Club ตั้ง</text>
+<rect x="338" y="84" width="284" height="180" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="480" y="120" font-size="19" fill="#2457d6" font-weight="700" text-anchor="middle">ว่างบางปี</text>
+<rect x="410" y="152" width="24" height="40" rx="5" fill="#fff" stroke="#2457d6" stroke-width="2" stroke-dasharray="4 4"/><rect x="439" y="152" width="24" height="40" rx="5" fill="#fff" stroke="#2457d6" stroke-width="2" stroke-dasharray="4 4"/><rect x="468" y="152" width="24" height="40" rx="5" fill="#fff" stroke="#2457d6" stroke-width="2" stroke-dasharray="4 4"/><rect x="497" y="152" width="24" height="40" rx="5" fill="#2457d6" stroke="#2457d6" stroke-width="2"/><rect x="526" y="152" width="24" height="40" rx="5" fill="#2457d6" stroke="#2457d6" stroke-width="2"/>
+<text x="480" y="221" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">โมเดลจะจำ &quot;ปี&quot;</text>
+<text x="480" y="246" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">แทนที่จะจำความเสี่ยง</text>
+<rect x="644" y="84" width="284" height="180" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="786" y="120" font-size="19" fill="#1a7f4b" font-weight="700" text-anchor="middle">ช่องว่างมีความหมาย</text>
+<circle cx="786" cy="170" r="24" fill="#1a7f4b"/><path d="M775.92 170.5L783.6 178.64L797.04 162.32" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="786" y="221" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ว่าง = ไม่เคยจ่ายช้า</text>
+<text x="786" y="246" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">เติมมั่วข่าวดีจะหาย</text>
+<rect x="32" y="278" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="311" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">เจอคอลัมน์ใหม่เมื่อไร เช็ก 3 ข้อนี้ก่อนใช้</text>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width="960" height="326" role="img" aria-label="6 ข้อที่ตัดสินใจแล้ว" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>6 ข้อที่ตัดสินใจแล้ว</title>
+<rect x="0.5" y="0.5" width="959" height="325" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">6 ข้อที่ตัดสินใจแล้ว</text>
+<g transform="translate(0 0)">
+<rect x="32" y="84" width="284" height="102" rx="14" fill="#eef2fd"/>
+<rect x="48" y="102" width="50" height="34" rx="8" fill="#2457d6"/>
+<text x="73" y="126" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">D1</text>
+<text x="112" y="126" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">ใช้เงินกู้ไหน</text>
+<text x="50" y="166" font-size="17.5" fill="#2457d6" font-weight="700" text-anchor="start">36 เดือน ปี 2012–2015</text>
+<rect x="338" y="84" width="284" height="102" rx="14" fill="#eef2fd"/>
+<rect x="354" y="102" width="50" height="34" rx="8" fill="#2457d6"/>
+<text x="379" y="126" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">D2</text>
+<text x="418" y="126" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">แบบไหนคือเบี้ยว</text>
+<text x="356" y="166" font-size="17.5" fill="#2457d6" font-weight="700" text-anchor="start">Charged Off, Default</text>
+<rect x="644" y="84" width="284" height="102" rx="14" fill="#eef2fd"/>
+<rect x="660" y="102" width="50" height="34" rx="8" fill="#2457d6"/>
+<text x="685" y="126" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">D3</text>
+<text x="724" y="126" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">ทายไกลแค่ไหน</text>
+<text x="662" y="166" font-size="17.5" fill="#2457d6" font-weight="700" text-anchor="start">ตลอด 36 เดือน</text>
+<rect x="32" y="202" width="284" height="102" rx="14" fill="#eef2fd"/>
+<rect x="48" y="220" width="50" height="34" rx="8" fill="#2457d6"/>
+<text x="73" y="244" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">D4</text>
+<text x="112" y="244" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">ใช้ grade ทายไหม</text>
+<text x="50" y="284" font-size="17.5" fill="#2457d6" font-weight="700" text-anchor="start">ไม่ใช้ เก็บไว้เทียบ</text>
+<rect x="338" y="202" width="284" height="102" rx="14" fill="#eef2fd"/>
+<rect x="354" y="220" width="50" height="34" rx="8" fill="#2457d6"/>
+<text x="379" y="244" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">D5</text>
+<text x="418" y="244" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">แบ่งข้อมูลยังไง</text>
+<text x="356" y="284" font-size="17.5" fill="#2457d6" font-weight="700" text-anchor="start">สอน 12–13 เลือก 14 สอบ 15</text>
+<rect x="644" y="202" width="284" height="102" rx="14" fill="#eef2fd"/>
+<rect x="660" y="220" width="50" height="34" rx="8" fill="#2457d6"/>
+<text x="685" y="244" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">D6</text>
+<text x="724" y="244" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">ทำแค่ไหนก่อน</text>
+<text x="662" y="284" font-size="17.5" fill="#2457d6" font-weight="700" text-anchor="start">Step 01–13</text>
+</g>
+</svg>

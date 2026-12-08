@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 354" width="960" height="354" role="img" aria-label="คนส่วนใหญ่เลือกอะไร? (ข้อมูลจริง 589,396 ราย)" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>คนส่วนใหญ่เลือกอะไร? (ข้อมูลจริง 589,396 ราย)</title>
+<rect x="0.5" y="0.5" width="959" height="353" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">คนส่วนใหญ่เลือกอะไร? (ข้อมูลจริง 589,396 ราย)</text>
+<g transform="translate(0 0)">
+<text x="32" y="104" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">purpose: เอาเงินไปทำอะไร</text>
+<text x="540" y="104" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">home_ownership: บ้านแบบไหน</text>
+<text x="212" y="138" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">debt_consolidation</text>
+<rect x="224" y="124" width="120.0" height="20" rx="4" fill="#2457d6"/>
+<text x="353.0" y="139" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">57.3%  รวมหนี้</text>
+<text x="212" y="172" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">credit_card</text>
+<rect x="224" y="158" width="51.93717277486911" height="20" rx="4" fill="#2457d6"/>
+<text x="284.9371727748691" y="173" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">24.8%  ใช้หนี้บัตร</text>
+<text x="212" y="206" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">home_improvement</text>
+<rect x="224" y="192" width="11.93717277486911" height="20" rx="4" fill="#2457d6"/>
+<text x="244.9371727748691" y="207" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">5.7%  ซ่อมบ้าน</text>
+<text x="212" y="240" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">other</text>
+<rect x="224" y="226" width="10.890052356020943" height="20" rx="4" fill="#2457d6"/>
+<text x="243.89005235602093" y="241" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">5.2%  อื่น ๆ</text>
+<text x="212" y="274" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">อีก 10 ค่ารวมกัน</text>
+<rect x="224" y="260" width="14.86910994764398" height="20" rx="4" fill="#2457d6"/>
+<text x="247.86910994764398" y="275" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">7.1%  </text>
+<text x="650" y="138" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">MORTGAGE</text>
+<rect x="662" y="124" width="118.17626527050611" height="20" rx="4" fill="#2457d6"/>
+<text x="789.1762652705061" y="139" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">46.7%  ผ่อนบ้านอยู่</text>
+<text x="650" y="172" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">RENT</text>
+<rect x="662" y="158" width="108.81326352530542" height="20" rx="4" fill="#2457d6"/>
+<text x="779.8132635253054" y="173" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">43.0%  เช่า</text>
+<text x="650" y="206" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">OWN</text>
+<rect x="662" y="192" width="26.06457242582897" height="20" rx="4" fill="#2457d6"/>
+<text x="697.0645724258289" y="207" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">10.3%  บ้านตัวเอง</text>
+<text x="650" y="240" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">OTHER</text>
+<rect x="662" y="226" width="3" height="20" rx="4" fill="#2457d6"/>
+<text x="674" y="241" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">40 ราย  </text>
+<text x="650" y="274" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">NONE</text>
+<rect x="662" y="260" width="3" height="20" rx="4" fill="#2457d6"/>
+<text x="674" y="275" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">35 ราย  </text>
+<text x="650" y="308" font-size="14.5" fill="#15171a" font-weight="600" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">ANY</text>
+<rect x="662" y="294" width="3" height="20" rx="4" fill="#2457d6"/>
+<text x="674" y="309" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">2 ราย  </text>
+</g>
+</svg>

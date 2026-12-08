@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" width="960" height="364" role="img" aria-label="ค่าในตารางมี 3 แบบ เขียนโค้ดไม่เหมือนกัน" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ค่าในตารางมี 3 แบบ เขียนโค้ดไม่เหมือนกัน</title>
+<rect x="0.5" y="0.5" width="959" height="363" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ค่าในตารางมี 3 แบบ เขียนโค้ดไม่เหมือนกัน</text>
+<g transform="translate(0 0)">
+<rect x="32" y="78" width="288" height="262" rx="14" fill="#eef2fd"/>
+<text x="176" y="114" font-size="21" fill="#2457d6" font-weight="700" text-anchor="middle">ข้อความให้เลือก</text>
+<rect x="145.85" y="133" width="60.3" height="30" rx="15" fill="#fff" stroke="#d8dade" stroke-width="1.5"/><text x="176" y="153" font-size="15" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">RENT</text>
+<rect x="127.7" y="171" width="96.6" height="30" rx="15" fill="#fff" stroke="#d8dade" stroke-width="1.5"/><text x="176" y="191" font-size="15" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">MORTGAGE</text>
+<rect x="150.3875" y="209" width="51.224999999999994" height="30" rx="15" fill="#fff" stroke="#d8dade" stroke-width="1.5"/><text x="176" y="229" font-size="15" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">OWN</text>
+<text x="176" y="274" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">ต้องสะกดตรงทุกตัว</text>
+<rect x="62" y="290" width="228" height="36" rx="8" fill="#fff" stroke="#d8dade" stroke-width="1.5"/>
+<text x="176" y="313" font-size="14.5" fill="#2457d6" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">== &quot;RENT&quot;</text>
+<rect x="336" y="78" width="288" height="262" rx="14" fill="#edf7f1"/>
+<text x="480" y="114" font-size="21" fill="#1a7f4b" font-weight="700" text-anchor="middle">ตัวเลข</text>
+<rect x="436.2375" y="133" width="87.525" height="30" rx="15" fill="#fff" stroke="#d8dade" stroke-width="1.5"/><text x="480" y="153" font-size="15" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">10000.0</text>
+<rect x="449.85" y="171" width="60.3" height="30" rx="15" fill="#fff" stroke="#d8dade" stroke-width="1.5"/><text x="480" y="191" font-size="15" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">18.2</text>
+<rect x="445.3125" y="209" width="69.375" height="30" rx="15" fill="#fff" stroke="#d8dade" stroke-width="1.5"/><text x="480" y="229" font-size="15" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">690.0</text>
+<text x="480" y="274" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">เทียบมากกว่า น้อยกว่าได้เลย</text>
+<rect x="366" y="290" width="228" height="36" rx="8" fill="#fff" stroke="#d8dade" stroke-width="1.5"/>
+<text x="480" y="313" font-size="14.5" fill="#1a7f4b" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">df[&quot;dti&quot;] &gt; 30</text>
+<rect x="640" y="78" width="288" height="262" rx="14" fill="#fff6e6"/>
+<text x="784" y="114" font-size="21" fill="#a65f00" font-weight="700" text-anchor="middle">วันที่ที่เป็นข้อความ</text>
+<rect x="735.7" y="133" width="96.6" height="30" rx="15" fill="#fff" stroke="#d8dade" stroke-width="1.5"/><text x="784" y="153" font-size="15" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Dec-2015</text>
+<rect x="735.7" y="171" width="96.6" height="30" rx="15" fill="#fff" stroke="#d8dade" stroke-width="1.5"/><text x="784" y="191" font-size="15" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Aug-2003</text>
+<rect x="735.7" y="209" width="96.6" height="30" rx="15" fill="#fff" stroke="#d8dade" stroke-width="1.5"/><text x="784" y="229" font-size="15" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Mar-2014</text>
+<text x="784" y="274" font-size="17" fill="#15171a" font-weight="600" text-anchor="middle">ต้องแปลงเป็นวันที่ก่อน</text>
+<rect x="670" y="290" width="228" height="36" rx="8" fill="#fff" stroke="#d8dade" stroke-width="1.5"/>
+<text x="784" y="313" font-size="14.5" fill="#a65f00" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">format=&quot;%b-%Y&quot;</text>
+</g>
+</svg>

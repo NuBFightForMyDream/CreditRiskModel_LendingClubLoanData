@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 314" width="960" height="314" role="img" aria-label="เราเห็นข้อมูลแค่บางส่วน (selection bias)" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>เราเห็นข้อมูลแค่บางส่วน (selection bias)</title>
+<rect x="0.5" y="0.5" width="959" height="313" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">เราเห็นข้อมูลแค่บางส่วน (selection bias)</text>
+<g transform="translate(0 0)">
+<rect x="32" y="88" width="560" height="150" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="312" y="122" font-size="18.5" fill="#1a7f4b" font-weight="700" text-anchor="middle">คนที่เคยได้กู้: รู้ว่าใครเบี้ยว</text>
+<g transform="translate(90 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(164 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(238 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(312 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(386 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(460 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(534 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#c62f2f"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#c62f2f" stroke="#c62f2f" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="616" y="88" width="312" height="150" rx="14" fill="#f3f4f6" stroke="#5b6068" stroke-width="2"/>
+<text x="772" y="122" font-size="18.5" fill="#5b6068" font-weight="700" text-anchor="middle">คนที่ถูกปฏิเสธ: ไม่มีทางรู้</text>
+<g transform="translate(670 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#b4b9c0"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#b4b9c0" stroke="#b4b9c0" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="670" y="196" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">?</text>
+<g transform="translate(738 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#b4b9c0"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#b4b9c0" stroke="#b4b9c0" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="738" y="196" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">?</text>
+<g transform="translate(806 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#b4b9c0"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#b4b9c0" stroke="#b4b9c0" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="806" y="196" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">?</text>
+<g transform="translate(874 180) scale(1.5)"><circle cx="0" cy="-11" r="7" fill="#b4b9c0"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#b4b9c0" stroke="#b4b9c0" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="874" y="196" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">?</text>
+<circle cx="64" cy="276" r="15" fill="#1a7f4b"/><path d="M57.7 276.5L62.5 281.4L70.9 271.2" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="282" font-size="18" fill="#15171a" font-weight="600" text-anchor="start">&quot;เข้มขึ้นแล้วคนเบี้ยวลด&quot; พอพูดได้</text>
+<circle cx="520" cy="276" r="15" fill="#c62f2f"/><path d="M514.9 270.9L525.1 281.1M525.1 270.9L514.9 281.1" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="546" y="282" font-size="18" fill="#15171a" font-weight="600" text-anchor="start">&quot;ปล่อยง่ายขึ้นแล้วกำไร&quot; พูดไม่ได้</text>
+</g>
+</svg>

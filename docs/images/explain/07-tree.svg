@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" width="960" height="364" role="img" aria-label="Decision tree คือการถามทีละข้อ" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Decision tree คือการถามทีละข้อ</title>
+<rect x="0.5" y="0.5" width="959" height="363" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">Decision tree คือการถามทีละข้อ</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<line x1="480" y1="130" x2="260" y2="200" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/>
+<line x1="480" y1="130" x2="700" y2="200" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/>
+<line x1="260" y1="210" x2="150" y2="296" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/>
+<line x1="260" y1="210" x2="370" y2="296" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/>
+<line x1="700" y1="210" x2="590" y2="296" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/>
+<line x1="700" y1="210" x2="810" y2="296" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/>
+<rect x="375.0" y="90" width="210" height="52" rx="12" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="480" y="123" font-size="18" fill="#2457d6" font-weight="700" text-anchor="middle">FICO เกิน 700 ไหม?</text>
+<rect x="155.0" y="180" width="210" height="52" rx="12" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="260" y="213" font-size="18" fill="#2457d6" font-weight="700" text-anchor="middle">DTI ต่ำกว่า 20?</text>
+<rect x="595.0" y="180" width="210" height="52" rx="12" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="700" y="213" font-size="18" fill="#2457d6" font-weight="700" text-anchor="middle">DTI ต่ำกว่า 20?</text>
+<rect x="75.0" y="286" width="150" height="52" rx="12" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="150" y="319" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="middle">PD 5%</text>
+<rect x="295.0" y="286" width="150" height="52" rx="12" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="370" y="319" font-size="18" fill="#a65f00" font-weight="700" text-anchor="middle">PD 12%</text>
+<rect x="515.0" y="286" width="150" height="52" rx="12" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="590" y="319" font-size="18" fill="#a65f00" font-weight="700" text-anchor="middle">PD 15%</text>
+<rect x="735.0" y="286" width="150" height="52" rx="12" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="810" y="319" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="middle">PD 28%</text>
+<text x="352" y="156" font-size="16" fill="#5b6068" font-weight="600" text-anchor="middle">ใช่</text>
+<text x="612" y="156" font-size="16" fill="#5b6068" font-weight="600" text-anchor="middle">ไม่</text>
+<text x="182" y="256" font-size="16" fill="#5b6068" font-weight="600" text-anchor="middle">ใช่</text>
+<text x="338" y="256" font-size="16" fill="#5b6068" font-weight="600" text-anchor="middle">ไม่</text>
+<text x="622" y="256" font-size="16" fill="#5b6068" font-weight="600" text-anchor="middle">ใช่</text>
+<text x="778" y="256" font-size="16" fill="#5b6068" font-weight="600" text-anchor="middle">ไม่</text>
+</g>
+</svg>

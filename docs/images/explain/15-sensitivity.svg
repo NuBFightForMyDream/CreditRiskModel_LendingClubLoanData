@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-label="เพิ่มทีละตัว ตัวไหนเจ็บที่สุด?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>เพิ่มทีละตัว ตัวไหนเจ็บที่สุด?</title>
+<rect x="0.5" y="0.5" width="959" height="369" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">เพิ่มทีละตัว ตัวไหนเจ็บที่สุด?</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<text x="44" y="128" font-size="20" fill="#15171a" font-weight="700" text-anchor="start">PD × 1.5</text>
+<rect x="170" y="98" width="350" height="46" rx="6" fill="#c62f2f"/>
+<text x="532" y="128" font-size="19" fill="#c62f2f" font-weight="700" text-anchor="start">เสียเพิ่ม 50%</text>
+<text x="920" y="128" font-size="16" fill="#5b6068" font-weight="400" text-anchor="end">15% → 22.5%</text>
+<text x="44" y="190" font-size="20" fill="#15171a" font-weight="700" text-anchor="start">EAD × 1.5</text>
+<rect x="170" y="160" width="294" height="46" rx="6" fill="#a65f00"/>
+<text x="476" y="190" font-size="19" fill="#a65f00" font-weight="700" text-anchor="start">เสียเพิ่ม 42%</text>
+<text x="920" y="190" font-size="16" fill="#5b6068" font-weight="400" text-anchor="end">ชนเพดาน: ไม่เกินยอดกู้ $10,000</text>
+<text x="44" y="252" font-size="20" fill="#15171a" font-weight="700" text-anchor="start">LGD × 1.5</text>
+<rect x="170" y="222" width="77" height="46" rx="6" fill="#1a7f4b"/>
+<text x="259" y="252" font-size="19" fill="#1a7f4b" font-weight="700" text-anchor="start">เสียเพิ่ม 11%</text>
+<text x="920" y="252" font-size="16" fill="#5b6068" font-weight="400" text-anchor="end">ชนเพดาน: ไม่เกิน 100%</text>
+<rect x="32" y="294" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="327" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">LGD สูงอยู่แล้ว (90.1%) เพิ่มได้ไม่มาก PD จึงทำให้เจ็บที่สุด</text>
+</g>
+</svg>

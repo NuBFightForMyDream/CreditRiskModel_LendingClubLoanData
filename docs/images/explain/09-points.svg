@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" width="960" height="344" role="img" aria-label="Scorecard คือการบวกคะแนน" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Scorecard คือการบวกคะแนน</title>
+<rect x="0.5" y="0.5" width="959" height="343" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">Scorecard คือการบวกคะแนน</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<rect x="32" y="88" width="176" height="160" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="120" y="122" font-size="18" fill="#2457d6" font-weight="700" text-anchor="middle">FICO</text>
+<text x="120" y="152" font-size="17" fill="#5b6068" font-weight="400" text-anchor="middle">690</text>
+<text x="120" y="214" font-size="40" fill="#15171a" font-weight="700" text-anchor="middle">215</text>
+<text x="227" y="180" font-size="30" fill="#5b6068" font-weight="700" text-anchor="middle">+</text>
+<rect x="246" y="88" width="176" height="160" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="334" y="122" font-size="18" fill="#2457d6" font-weight="700" text-anchor="middle">DTI</text>
+<text x="334" y="152" font-size="17" fill="#5b6068" font-weight="400" text-anchor="middle">18%</text>
+<text x="334" y="214" font-size="40" fill="#15171a" font-weight="700" text-anchor="middle">190</text>
+<text x="441" y="180" font-size="30" fill="#5b6068" font-weight="700" text-anchor="middle">+</text>
+<rect x="460" y="88" width="176" height="160" rx="14" fill="#eef2fd" stroke="#2457d6" stroke-width="2"/>
+<text x="548" y="122" font-size="18" fill="#2457d6" font-weight="700" text-anchor="middle">อายุเครดิต</text>
+<text x="548" y="152" font-size="17" fill="#5b6068" font-weight="400" text-anchor="middle">10 ปี</text>
+<text x="548" y="214" font-size="40" fill="#15171a" font-weight="700" text-anchor="middle">182</text>
+<text x="655" y="180" font-size="30" fill="#5b6068" font-weight="700" text-anchor="middle">=</text>
+<rect x="674" y="88" width="254" height="160" rx="14" fill="#2457d6"/>
+<text x="801" y="126" font-size="18" fill="#fff" font-weight="600" text-anchor="middle">คะแนนรวม</text>
+<text x="801" y="206" font-size="60" fill="#fff" font-weight="700" text-anchor="middle">587</text>
+<rect x="32" y="268" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="301" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">แต่ละข้อมีคะแนนของตัวเอง บวกกันได้เลย ไม่ต้องใช้คอมพิวเตอร์</text>
+</g>
+</svg>

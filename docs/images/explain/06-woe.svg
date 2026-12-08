@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 384" width="960" height="384" role="img" aria-label="WoE บอกว่าคนกลุ่มนี้ปลอดภัยแค่ไหน" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>WoE บอกว่าคนกลุ่มนี้ปลอดภัยแค่ไหน</title>
+<rect x="0.5" y="0.5" width="959" height="383" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">WoE บอกว่าคนกลุ่มนี้ปลอดภัยแค่ไหน</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<line x1="480" y1="96" x2="480" y2="290" stroke="#8a9099" stroke-width="2.5" stroke-linecap="round"/>
+<text x="330" y="110" font-size="17" fill="#c62f2f" font-weight="700" text-anchor="middle">เสี่ยงกว่าเฉลี่ย</text>
+<text x="630" y="110" font-size="17" fill="#1a7f4b" font-weight="700" text-anchor="middle">ปลอดภัยกว่าเฉลี่ย</text>
+<text x="44" y="156" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="start">DTI ต่ำกว่า 15</text>
+<rect x="480" y="130" width="226.8" height="40" rx="6" fill="#1a7f4b"/>
+<text x="718.8" y="157" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="start">+0.405</text>
+<text x="44" y="210" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="start">DTI 15–25</text>
+<rect x="404.96" y="184" width="75.04" height="40" rx="6" fill="#c62f2f"/>
+<text x="392.96" y="211" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="end">-0.134</text>
+<text x="44" y="264" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="start">DTI มากกว่า 25</text>
+<rect x="253.2" y="238" width="226.8" height="40" rx="6" fill="#c62f2f"/>
+<text x="241.2" y="265" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="end">-0.405</text>
+<rect x="32" y="308" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="341" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">WoE = เลขในแต่ละแท่ง  ·  IV = แรงรวมทั้ง feature (ตัวอย่างนี้ 0.108 = ปานกลาง)</text>
+</g>
+</svg>

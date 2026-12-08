@@ -17,6 +17,8 @@ The platform stopped offering notes to retail investors in 2020 and became part 
 
 ## The business problem
 
+![คูณ 3 ตัวเข้าด้วยกัน ได้เงินที่คาดว่าจะเสีย](images/steps/step-12-idea.svg)
+
 The loans are **unsecured**: there is no house or car to take back. When a borrower stops paying, most of the remaining balance may be lost.
 
 So for every application, a lender needs three answers:
@@ -29,6 +31,8 @@ Multiplied together, they give the expected loss in dollars (**ECL**).
 
 ## Why this is a balance
 
+![ปล่อยง่ายไปก็แย่ เข้มไปก็แย่](images/explain/doc-policy.svg)
+
 Suppose a lender makes 100 loans of $10,000. These numbers are illustrative.
 
 | Policy | Loans approved | Defaults | Interest earned | Credit losses | Result |
@@ -40,6 +44,8 @@ Suppose a lender makes 100 loans of $10,000. These numbers are illustrative.
 Too loose and losses eat the interest. Too strict and there is too little business. Step 13 looks for the middle.
 
 ## Our point of view
+
+![ถามทุกคอลัมน์ว่า 'วันที่เขามาขอกู้ รู้ค่านี้หรือยัง?'](images/steps/step-02-idea-leakage.svg)
 
 This project acts as **a lender deciding whether to approve an application**, using only what is known on the application date. This choice decides which columns the model may use. See [feature_availability.md](feature_availability.md).
 

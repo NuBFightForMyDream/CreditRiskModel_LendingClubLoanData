@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 414" width="960" height="414" role="img" aria-label="เงินที่จ่ายแต่ละงวด ไปไหน?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>เงินที่จ่ายแต่ละงวด ไปไหน?</title>
+<rect x="0.5" y="0.5" width="959" height="413" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">เงินที่จ่ายแต่ละงวด ไปไหน?</text>
+<g transform="translate(0 0)">
+<text x="150" y="126" font-size="18" fill="#15171a" font-weight="700" text-anchor="end">งวดที่ 1</text>
+<rect x="170" y="98" width="178.6467152405612" height="42" rx="5" fill="#a65f00"/>
+<rect x="352.6467152405612" y="98" width="417.3532847594388" height="42" rx="5" fill="#2457d6"/>
+<text x="560.3233576202806" y="126" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">เงินต้น $232.14</text>
+<text x="786" y="126" font-size="17" fill="#a65f00" font-weight="700" text-anchor="start">ดอกเบี้ย $100.00</text>
+<text x="260.3233576202806" y="126" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">ดอกเบี้ย</text>
+<text x="150" y="184" font-size="18" fill="#15171a" font-weight="700" text-anchor="end">งวดที่ 12</text>
+<rect x="170" y="156" width="130.14307219847052" height="42" rx="5" fill="#a65f00"/>
+<rect x="304.1430721984705" y="156" width="465.8569278015295" height="42" rx="5" fill="#2457d6"/>
+<text x="536.0715360992352" y="184" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">เงินต้น $258.99</text>
+<text x="786" y="184" font-size="17" fill="#a65f00" font-weight="700" text-anchor="start">ดอกเบี้ย $73.15</text>
+<text x="236.07153609923526" y="184" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">ดอกเบี้ย</text>
+<text x="150" y="242" font-size="18" fill="#15171a" font-weight="700" text-anchor="end">งวดที่ 24</text>
+<rect x="170" y="214" width="70.80062624194618" height="42" rx="5" fill="#a65f00"/>
+<rect x="244.8006262419462" y="214" width="525.1993737580539" height="42" rx="5" fill="#2457d6"/>
+<text x="506.4003131209731" y="242" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">เงินต้น $291.84</text>
+<text x="786" y="242" font-size="17" fill="#a65f00" font-weight="700" text-anchor="start">ดอกเบี้ย $40.30</text>
+<text x="150" y="300" font-size="18" fill="#15171a" font-weight="700" text-anchor="end">งวดที่ 36</text>
+<rect x="170" y="272" width="3.943276931414464" height="42" rx="5" fill="#a65f00"/>
+<rect x="177.94327693141446" y="272" width="592.0567230685855" height="42" rx="5" fill="#2457d6"/>
+<text x="472.9716384657072" y="300" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">เงินต้น $328.85</text>
+<text x="786" y="300" font-size="17" fill="#a65f00" font-weight="700" text-anchor="start">ดอกเบี้ย $3.29</text>
+<rect x="32" y="338" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="371" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">จ่ายเท่ากันทุกงวด ($332.14) แต่งวดแรก ๆ หนี้ลดช้า จึงเบี้ยวเร็ว = ค้างเยอะ</text>
+</g>
+</svg>

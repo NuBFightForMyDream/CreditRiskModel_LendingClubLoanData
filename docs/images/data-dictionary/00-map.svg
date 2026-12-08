@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="960" height="536" role="img" aria-label="เงินกู้ 1 ราย มีข้อมูล 6 กลุ่ม เรียงตามเวลา" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>เงินกู้ 1 ราย มีข้อมูล 6 กลุ่ม เรียงตามเวลา</title>
+<rect x="0.5" y="0.5" width="959" height="535" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">เงินกู้ 1 ราย มีข้อมูล 6 กลุ่ม เรียงตามเวลา</text>
+<g transform="translate(0 0)">
+<rect x="32" y="78" width="496" height="434" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="280.0" y="112" font-size="20" fill="#1a7f4b" font-weight="700" text-anchor="middle">วันที่มาขอกู้</text>
+<rect x="552" y="78" width="178" height="434" rx="14" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="641.0" y="112" font-size="20" fill="#a65f00" font-weight="700" text-anchor="middle">ตอนอนุมัติ</text>
+<rect x="754" y="78" width="174" height="434" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="841.0" y="112" font-size="20" fill="#c62f2f" font-weight="700" text-anchor="middle">หลังปล่อยกู้</text>
+<rect x="48" y="130" width="226" height="154" rx="12" fill="#fff"/>
+<circle cx="74" cy="156" r="15" fill="#1a7f4b"/><text x="74" y="162" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<g transform="translate(161.0 182) scale(1.05)"><rect x="-21" y="-27" width="42" height="54" rx="6" fill="#fff" stroke="#1a7f4b" stroke-width="3"/><line x1="-11" y1="-13" x2="11" y2="-13" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round"/><line x1="-11" y1="-2" x2="11" y2="-2" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round"/><line x1="-11" y1="9" x2="3" y2="9" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round"/></g>
+<text x="161.0" y="240" font-size="19" fill="#15171a" font-weight="700" text-anchor="middle">คำขอกู้</text>
+<text x="161.0" y="266" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">ขอเท่าไร เอาไปทำอะไร?</text>
+<rect x="286" y="130" width="226" height="154" rx="12" fill="#fff"/>
+<circle cx="312" cy="156" r="15" fill="#1a7f4b"/><text x="312" y="162" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<g transform="translate(399.0 182) scale(1.05)"><rect x="-28" y="-17" width="56" height="38" rx="7" fill="#fff" stroke="#1a7f4b" stroke-width="3"/><path d="M-22 -17L12 -27L17 -17" fill="none" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="8" y="-5" width="20" height="15" rx="5" fill="#1a7f4b"/><circle cx="15" cy="2.5" r="2.6" fill="#fff"/></g>
+<text x="399.0" y="240" font-size="19" fill="#15171a" font-weight="700" text-anchor="middle">รายได้และงาน</text>
+<text x="399.0" y="266" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">จ่ายไหวไหม?</text>
+<rect x="48" y="296" width="226" height="154" rx="12" fill="#fff"/>
+<circle cx="74" cy="322" r="15" fill="#1a7f4b"/><text x="74" y="328" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<g transform="translate(161.0 348) scale(1.05)"><circle cx="0" cy="0" r="24" fill="#fff" stroke="#1a7f4b" stroke-width="3"/><path d="M0 -13L0 1L10 8" fill="none" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="161.0" y="406" font-size="19" fill="#15171a" font-weight="700" text-anchor="middle">ประวัติเครดิต</text>
+<text x="161.0" y="432" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">ที่ผ่านมาจ่ายดีไหม?</text>
+<rect x="286" y="296" width="226" height="154" rx="12" fill="#fff"/>
+<circle cx="312" cy="322" r="15" fill="#1a7f4b"/><text x="312" y="328" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<g transform="translate(399.0 348) scale(1.05)"><rect x="-29" y="-19" width="58" height="38" rx="6" fill="#fff" stroke="#1a7f4b" stroke-width="3"/><rect x="-29" y="-10" width="58" height="9" rx="0" fill="#1a7f4b"/><line x1="-20" y1="9" x2="-4" y2="9" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round"/></g>
+<text x="399.0" y="406" font-size="19" fill="#15171a" font-weight="700" text-anchor="middle">หนี้ที่มีอยู่</text>
+<text x="399.0" y="432" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">ตอนนี้เป็นหนี้แค่ไหน?</text>
+<rect x="566" y="130" width="150" height="320" rx="12" fill="#fff"/>
+<circle cx="592" cy="156" r="15" fill="#a65f00"/><text x="592" y="162" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<g transform="translate(641.0 244) scale(1.35)"><circle cx="0" cy="0" r="25" fill="#fff" stroke="#a65f00" stroke-width="3"/><text x="0" y="10" font-size="28" fill="#a65f00" font-weight="700" text-anchor="middle">%</text></g>
+<text x="641.0" y="316" font-size="19" fill="#15171a" font-weight="700" text-anchor="middle">เงื่อนไขเงินกู้</text>
+<text x="641.0" y="342" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">ได้เกรดอะไร</text>
+<text x="641.0" y="364" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">ดอกเบี้ยเท่าไร?</text>
+<rect x="768" y="130" width="146" height="320" rx="12" fill="#fff"/>
+<circle cx="794" cy="156" r="15" fill="#c62f2f"/><text x="794" y="162" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<g transform="translate(841.0 244) scale(1.35)"><line x1="-17" y1="-27" x2="-17" y2="27" stroke="#c62f2f" stroke-width="4" stroke-linecap="round"/><path d="M-17 -25L20 -25L11 -12L20 1L-17 1Z" fill="#fff" stroke="#c62f2f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="841.0" y="316" font-size="19" fill="#15171a" font-weight="700" text-anchor="middle">ตอนจบ</text>
+<text x="841.0" y="342" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">คืนครบ</text>
+<text x="841.0" y="364" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">หรือเบี้ยว?</text>
+<line x1="532" y1="300" x2="547" y2="300" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M539 294L547 300L539 306" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="734" y1="300" x2="749" y2="300" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M741 294L749 300L741 306" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="174" cy="481" r="14" fill="#1a7f4b"/><path d="M168.12 481.5L172.6 486.04L180.44 476.52" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="196" y="487" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="start">ให้โมเดลใช้ทำนายได้</text>
+<text x="641" y="487" font-size="18" fill="#a65f00" font-weight="700" text-anchor="middle">เก็บไว้เทียบผล</text>
+<circle cx="776" cy="481" r="14" fill="#c62f2f"/><path d="M771.24 476.24L780.76 485.76M780.76 476.24L771.24 485.76" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="797" y="487" font-size="17" fill="#c62f2f" font-weight="700" text-anchor="start">ห้ามใช้ทำนาย</text>
+</g>
+</svg>

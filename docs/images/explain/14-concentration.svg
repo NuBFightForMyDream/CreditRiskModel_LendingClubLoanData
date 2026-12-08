@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-label="อย่าใส่ไข่ไว้ในตะกร้าใบเดียว" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>อย่าใส่ไข่ไว้ในตะกร้าใบเดียว</title>
+<rect x="0.5" y="0.5" width="959" height="339" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">อย่าใส่ไข่ไว้ในตะกร้าใบเดียว</text>
+<g transform="translate(0 0)">
+<rect x="32" y="84" width="432" height="232" rx="14" fill="#fdf0ef"/>
+<text x="248.0" y="118" font-size="18.5" fill="#c62f2f" font-weight="700" text-anchor="middle">กระจุก: HHI = 1</text>
+<ellipse cx="191.75" cy="204" rx="13" ry="17" fill="#fff" stroke="#c62f2f" stroke-width="2.5"/>
+<ellipse cx="229.25" cy="204" rx="13" ry="17" fill="#fff" stroke="#c62f2f" stroke-width="2.5"/>
+<ellipse cx="266.75" cy="204" rx="13" ry="17" fill="#fff" stroke="#c62f2f" stroke-width="2.5"/>
+<ellipse cx="304.25" cy="204" rx="13" ry="17" fill="#fff" stroke="#c62f2f" stroke-width="2.5"/>
+<ellipse cx="191.75" cy="180" rx="13" ry="17" fill="#fff" stroke="#c62f2f" stroke-width="2.5"/>
+<ellipse cx="229.25" cy="180" rx="13" ry="17" fill="#fff" stroke="#c62f2f" stroke-width="2.5"/>
+<ellipse cx="266.75" cy="180" rx="13" ry="17" fill="#fff" stroke="#c62f2f" stroke-width="2.5"/>
+<ellipse cx="304.25" cy="180" rx="13" ry="17" fill="#fff" stroke="#c62f2f" stroke-width="2.5"/>
+<path d="M165.0 214L331.0 214L315.0 260L181.0 260Z" fill="#c62f2f" stroke="#c62f2f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="248" y="298" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="middle">ตะกร้าตก ไข่แตกหมด</text>
+<rect x="496" y="84" width="432" height="232" rx="14" fill="#edf7f1"/>
+<text x="712.0" y="118" font-size="18.5" fill="#1a7f4b" font-weight="700" text-anchor="middle">กระจาย: HHI = 0.25</text>
+<ellipse cx="551.0" cy="204" rx="13" ry="17" fill="#fff" stroke="#1a7f4b" stroke-width="2.5"/>
+<ellipse cx="581.0" cy="204" rx="13" ry="17" fill="#fff" stroke="#1a7f4b" stroke-width="2.5"/>
+<path d="M528.0 214L604.0 214L588.0 260L544.0 260Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="649.0" cy="204" rx="13" ry="17" fill="#fff" stroke="#1a7f4b" stroke-width="2.5"/>
+<ellipse cx="679.0" cy="204" rx="13" ry="17" fill="#fff" stroke="#1a7f4b" stroke-width="2.5"/>
+<path d="M626.0 214L702.0 214L686.0 260L642.0 260Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="747.0" cy="204" rx="13" ry="17" fill="#fff" stroke="#1a7f4b" stroke-width="2.5"/>
+<ellipse cx="777.0" cy="204" rx="13" ry="17" fill="#fff" stroke="#1a7f4b" stroke-width="2.5"/>
+<path d="M724.0 214L800.0 214L784.0 260L740.0 260Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="845.0" cy="204" rx="13" ry="17" fill="#fff" stroke="#1a7f4b" stroke-width="2.5"/>
+<ellipse cx="875.0" cy="204" rx="13" ry="17" fill="#fff" stroke="#1a7f4b" stroke-width="2.5"/>
+<path d="M822.0 214L898.0 214L882.0 260L838.0 260Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="712" y="298" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="middle">ตกใบเดียว ยังเหลืออีก 3</text>
+</g>
+</svg>

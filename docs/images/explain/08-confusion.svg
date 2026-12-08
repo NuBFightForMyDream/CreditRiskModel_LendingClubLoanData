@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-label="ถ้าปฏิเสธคนเสี่ยงสุด 20% ได้อะไร เสียอะไร?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ถ้าปฏิเสธคนเสี่ยงสุด 20% ได้อะไร เสียอะไร?</title>
+<rect x="0.5" y="0.5" width="959" height="339" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ถ้าปฏิเสธคนเสี่ยงสุด 20% ได้อะไร เสียอะไร?</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<text x="356" y="104" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="middle">คืนครบจริง</text>
+<text x="612" y="104" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="middle">เบี้ยวจริง</text>
+<text x="216" y="176" font-size="18" fill="#15171a" font-weight="700" text-anchor="end">อนุมัติ 800</text>
+<text x="216" y="276" font-size="18" fill="#15171a" font-weight="700" text-anchor="end">ปฏิเสธ 200</text>
+<rect x="232" y="122" width="248" height="92" rx="12" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="356" y="170" font-size="30" fill="#1a7f4b" font-weight="700" text-anchor="middle">710</text>
+<text x="356" y="198" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">ได้ลูกค้าดี</text>
+<rect x="488" y="122" width="248" height="92" rx="12" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
+<text x="612" y="170" font-size="30" fill="#c62f2f" font-weight="700" text-anchor="middle">90</text>
+<text x="612" y="198" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">หลุดไปเบี้ยว</text>
+<rect x="232" y="222" width="248" height="92" rx="12" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
+<text x="356" y="270" font-size="30" fill="#a65f00" font-weight="700" text-anchor="middle">140</text>
+<text x="356" y="298" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">เสียลูกค้าดี</text>
+<rect x="488" y="222" width="248" height="92" rx="12" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
+<text x="612" y="270" font-size="30" fill="#1a7f4b" font-weight="700" text-anchor="middle">60</text>
+<text x="612" y="298" font-size="16.5" fill="#15171a" font-weight="400" text-anchor="middle">จับได้</text>
+<text x="764" y="160" font-size="20" fill="#2457d6" font-weight="700" text-anchor="start">Precision 30%</text>
+<text x="764" y="186" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">60 จาก 200</text>
+<text x="764" y="208" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">ที่ปฏิเสธ</text>
+<text x="764" y="256" font-size="20" fill="#2457d6" font-weight="700" text-anchor="start">Recall 40%</text>
+<text x="764" y="282" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">60 จาก 150</text>
+<text x="764" y="304" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">ที่เบี้ยวจริง</text>
+</g>
+</svg>

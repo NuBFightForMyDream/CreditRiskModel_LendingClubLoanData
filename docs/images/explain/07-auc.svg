@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" width="960" height="318" role="img" aria-label="AUC วัดอะไร?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>AUC วัดอะไร?</title>
+<rect x="0.5" y="0.5" width="959" height="317" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">AUC วัดอะไร?</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<rect x="32" y="84" width="448" height="210" rx="14" fill="#f3f4f6"/>
+<text x="256" y="118" font-size="18" fill="#15171a" font-weight="700" text-anchor="middle">หยิบมา 1 คู่ โมเดลบอกว่าใครเสี่ยงกว่า?</text>
+<g transform="translate(150 180) scale(2)"><circle cx="0" cy="-11" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="150" y="236" font-size="17" fill="#1a7f4b" font-weight="700" text-anchor="middle">คนคืนครบ</text>
+<text x="150" y="266" font-size="19" fill="#15171a" font-weight="700" text-anchor="middle">PD 8%</text>
+<g transform="translate(362 180) scale(2)"><circle cx="0" cy="-11" r="7" fill="#c62f2f"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#c62f2f" stroke="#c62f2f" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="362" y="236" font-size="17" fill="#c62f2f" font-weight="700" text-anchor="middle">คนเบี้ยว</text>
+<text x="362" y="266" font-size="19" fill="#15171a" font-weight="700" text-anchor="middle">PD 20%</text>
+<circle cx="256" cy="180" r="20" fill="#1a7f4b"/><path d="M247.6 180.5L254.0 187.2L265.2 173.6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="256" y="226" font-size="17" fill="#1a7f4b" font-weight="700" text-anchor="middle">ทายถูก</text>
+<text x="512" y="118" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">ทำซ้ำหลาย ๆ คู่ ทายถูกกี่ %?</text>
+<rect x="512" y="180" width="400" height="16" rx="8" fill="#e3e6ea"/>
+<rect x="512" y="180" width="200" height="16" rx="8" fill="#cfdbf9"/>
+<circle cx="512.0" cy="188" r="12" fill="#c62f2f" stroke="#fff" stroke-width="3"/>
+<text x="512.0" y="162" font-size="20" fill="#c62f2f" font-weight="700" text-anchor="start">0.5</text>
+<text x="512.0" y="228" font-size="16" fill="#15171a" font-weight="400" text-anchor="start">เดาสุ่ม</text>
+<circle cx="712.0" cy="188" r="12" fill="#2457d6" stroke="#fff" stroke-width="3"/>
+<text x="712.0" y="162" font-size="20" fill="#2457d6" font-weight="700" text-anchor="middle">0.75</text>
+<text x="712.0" y="228" font-size="16" fill="#15171a" font-weight="400" text-anchor="middle">ถูก 75 จาก 100 คู่</text>
+<circle cx="912.0" cy="188" r="12" fill="#1a7f4b" stroke="#fff" stroke-width="3"/>
+<text x="912.0" y="162" font-size="20" fill="#1a7f4b" font-weight="700" text-anchor="end">1.0</text>
+<text x="912.0" y="228" font-size="16" fill="#15171a" font-weight="400" text-anchor="end">ถูกทุกคู่</text>
+<text x="512" y="276" font-size="18" fill="#2457d6" font-weight="700" text-anchor="start">AUC คือเลขนี้ ยิ่งใกล้ 1 ยิ่งดี</text>
+</g>
+</svg>
