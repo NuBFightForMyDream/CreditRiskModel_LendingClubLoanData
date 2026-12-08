@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 414" width="960" height="414" role="img" aria-label="ดูรูปร่างเส้น ก็รู้ว่าคอลัมน์ไหนช่วยทำนาย" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ดูรูปร่างเส้น ก็รู้ว่าคอลัมน์ไหนช่วยทำนาย</title>
+<rect x="0.5" y="0.5" width="959.0" height="413.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">ดูรูปร่างเส้น ก็รู้ว่าคอลัมน์ไหนช่วยทำนาย</text>
+<rect x="32.0" y="80.0" width="288.0" height="290.0" rx="14" fill="#f4f5f6" />
+<line x1="64.0" y1="110.0" x2="64.0" y2="262.0" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<line x1="64.0" y1="262.0" x2="300.0" y2="262.0" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<path d="M82.0 232.0L132.0 212.0L182.0 188.0L232.0 162.0L282.0 130.0" fill="none" stroke="#1a7f4b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="82.0" cy="232.0" r="7" fill="#1a7f4b" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="132.0" cy="212.0" r="7" fill="#1a7f4b" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="182.0" cy="188.0" r="7" fill="#1a7f4b" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="232.0" cy="162.0" r="7" fill="#1a7f4b" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="282.0" cy="130.0" r="7" fill="#1a7f4b" stroke="#ffffff" stroke-width="2.5"/>
+<text x="64.0" y="102.0" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="start">% เบี้ยว</text>
+<text x="300.0" y="282.0" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="end">ค่าต่ำ → ค่าสูง</text>
+<circle cx="78.0" cy="322.0" r="14" fill="#1a7f4b"/><path d="M72.1 322.4L76.6 327.0L84.4 317.5" fill="none" stroke="#ffffff" stroke-width="2.8000000000000003" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102.0" y="322.0" font-size="20" fill="#15171a" font-weight="700" text-anchor="start">ชัน</text>
+<text x="102.0" y="348.0" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">แยกคนเบี้ยวได้ดี</text>
+<rect x="336.0" y="80.0" width="288.0" height="290.0" rx="14" fill="#f4f5f6" />
+<line x1="368.0" y1="110.0" x2="368.0" y2="262.0" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<line x1="368.0" y1="262.0" x2="604.0" y2="262.0" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<path d="M386.0 184.0L436.0 180.0L486.0 183.0L536.0 179.0L586.0 182.0" fill="none" stroke="#8a9099" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="386.0" cy="184.0" r="7" fill="#8a9099" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="436.0" cy="180.0" r="7" fill="#8a9099" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="486.0" cy="183.0" r="7" fill="#8a9099" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="536.0" cy="179.0" r="7" fill="#8a9099" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="586.0" cy="182.0" r="7" fill="#8a9099" stroke="#ffffff" stroke-width="2.5"/>
+<text x="368.0" y="102.0" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="start">% เบี้ยว</text>
+<text x="604.0" y="282.0" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="end">ค่าต่ำ → ค่าสูง</text>
+<circle cx="382.0" cy="322.0" r="14" fill="#c62f2f"/><path d="M377.2 317.2L386.8 326.8M386.8 317.2L377.2 326.8" fill="none" stroke="#ffffff" stroke-width="2.8000000000000003" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="406.0" y="322.0" font-size="20" fill="#15171a" font-weight="700" text-anchor="start">ราบ</text>
+<text x="406.0" y="348.0" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">แทบไม่ช่วยทำนาย</text>
+<rect x="640.0" y="80.0" width="288.0" height="290.0" rx="14" fill="#f4f5f6" />
+<line x1="672.0" y1="110.0" x2="672.0" y2="262.0" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<line x1="672.0" y1="262.0" x2="908.0" y2="262.0" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<path d="M690.0 202.0L740.0 150.0L790.0 212.0L840.0 140.0L890.0 190.0" fill="none" stroke="#b27300" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="690.0" cy="202.0" r="7" fill="#b27300" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="740.0" cy="150.0" r="7" fill="#b27300" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="790.0" cy="212.0" r="7" fill="#b27300" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="840.0" cy="140.0" r="7" fill="#b27300" stroke="#ffffff" stroke-width="2.5"/>
+<circle cx="890.0" cy="190.0" r="7" fill="#b27300" stroke="#ffffff" stroke-width="2.5"/>
+<text x="672.0" y="102.0" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="start">% เบี้ยว</text>
+<text x="908.0" y="282.0" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="end">ค่าต่ำ → ค่าสูง</text>
+<circle cx="686.0" cy="322.0" r="14" fill="#8a9099"/><text x="686.0" y="329.0" font-size="19.599999999999998" fill="#ffffff" font-weight="700" text-anchor="middle">?</text>
+<text x="710.0" y="322.0" font-size="20" fill="#15171a" font-weight="700" text-anchor="start">ขึ้น ๆ ลง ๆ</text>
+<text x="710.0" y="348.0" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">อาจบังเอิญ ดูจำนวนคนก่อน</text>
+<text x="32.0" y="394.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ภาพจำลองเพื่ออธิบาย ไม่ใช่ผลจริง</text>
+</svg>

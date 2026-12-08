@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 516" width="960" height="516" role="img" aria-label="ตัดแถวทีละชั้น แล้วแยกข้อมูลหลังปล่อยกู้ไว้อีกไฟล์" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ตัดแถวทีละชั้น แล้วแยกข้อมูลหลังปล่อยกู้ไว้อีกไฟล์</title>
+<rect x="0.5" y="0.5" width="959.0" height="515.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">ตัดแถวทีละชั้น แล้วแยกข้อมูลหลังปล่อยกู้ไว้อีกไฟล์</text>
+<text x="262.0" y="111.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">ไฟล์ดิบ</text>
+<rect x="280.0" y="84.0" width="500.0" height="40.0" rx="7" fill="#2457d6" />
+<text x="794.0" y="110.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="start">2,260,701</text>
+<text x="262.0" y="165.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">ตัดบรรทัดสรุป</text>
+<rect x="280.0" y="138.0" width="500.0" height="40.0" rx="7" fill="#2457d6" />
+<text x="794.0" y="164.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="start">2,260,668</text>
+<text x="262.0" y="219.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">เหลือแค่ 36 เดือน</text>
+<rect x="280.0" y="192.0" width="331.8" height="40.0" rx="7" fill="#ffffff" stroke="#8a9099" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="625.8" y="218.0" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">เติมใน Task 01</text>
+<text x="262.0" y="273.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">เหลือแค่ปี 2012–2015</text>
+<rect x="280.0" y="246.0" width="130.4" height="40.0" rx="7" fill="#1a7f4b" />
+<text x="424.4" y="272.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="start">589,635</text>
+<text x="262.0" y="327.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">ตัดกู้ร่วม และที่ยังไม่จบ</text>
+<rect x="280.0" y="300.0" width="119.4" height="40.0" rx="7" fill="#ffffff" stroke="#8a9099" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="413.4" y="326.0" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">เติมใน Task 01–02</text>
+<line x1="480.0" y1="360.0" x2="370.0" y2="388.0" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M378.6 390.7L370.0 388.0L376.3 381.5" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="520.0" y1="360.0" x2="640.0" y2="388.0" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M633.6 381.7L640.0 388.0L631.5 390.8" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="180.0" y="396.0" width="310.0" height="74.0" rx="12" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2" />
+<text x="200.0" y="426.0" font-size="16" fill="#1a7f4b" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loans_clean.parquet</text>
+<text x="200.0" y="452.0" font-size="15" fill="#15171a" font-weight="400" text-anchor="start">สิ่งที่รู้วันขอกู้ + เฉลย 0/1</text>
+<rect x="520.0" y="396.0" width="330.0" height="74.0" rx="12" fill="#fdf5e3" stroke="#b27300" stroke-width="2" />
+<text x="540.0" y="426.0" font-size="16" fill="#b27300" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loans_outcomes.parquet</text>
+<text x="540.0" y="452.0" font-size="15" fill="#15171a" font-weight="400" text-anchor="start">การจ่ายเงิน (ห้ามใช้ทำนาย)</text>
+<text x="32.0" y="496.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ตัวเลขจริงจาก Step 02 · แท่งเส้นประ = ยังไม่รู้ ความยาวไม่ใช่ค่าจริง</text>
+</svg>

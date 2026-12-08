@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-label="คะแนนคือ PD ที่อ่านง่ายขึ้น ยิ่งสูงยิ่งปลอดภัย" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>คะแนนคือ PD ที่อ่านง่ายขึ้น ยิ่งสูงยิ่งปลอดภัย</title>
+<rect x="0.5" y="0.5" width="959.0" height="379.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">คะแนนคือ PD ที่อ่านง่ายขึ้น ยิ่งสูงยิ่งปลอดภัย</text>
+<defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#c62f2f"/><stop offset=".5" stop-color="#d9b04a"/><stop offset="1" stop-color="#1a7f4b"/></linearGradient></defs>
+<rect x="80.0" y="214.0" width="800.0" height="30.0" rx="15" fill="url(#rg)" />
+<line x1="80.0" y1="250.0" x2="80.0" y2="258.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<text x="80.0" y="278.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="middle">540</text>
+<line x1="168.9" y1="250.0" x2="168.9" y2="258.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<line x1="257.8" y1="250.0" x2="257.8" y2="258.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<text x="257.8" y="278.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="middle">560</text>
+<line x1="346.7" y1="250.0" x2="346.7" y2="258.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<line x1="435.6" y1="250.0" x2="435.6" y2="258.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<text x="435.6" y="278.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="middle">580</text>
+<line x1="524.4" y1="250.0" x2="524.4" y2="258.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<line x1="613.3" y1="250.0" x2="613.3" y2="258.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<text x="613.3" y="278.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="middle">600</text>
+<line x1="702.2" y1="250.0" x2="702.2" y2="258.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<line x1="791.1" y1="250.0" x2="791.1" y2="258.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<text x="791.1" y="278.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="middle">620</text>
+<line x1="880.0" y1="250.0" x2="880.0" y2="258.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<path d="M186.66666666666669 210L186.66666666666669 188" fill="none" stroke="#15171a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="186.7" cy="229.0" r="11" fill="#ffffff" stroke="#15171a" stroke-width="4"/>
+<rect x="132.7" y="92.0" width="108.0" height="96.0" rx="10" fill="#ffffff" stroke="#dfe2e6" stroke-width="2" />
+<text x="186.7" y="124.0" font-size="26" fill="#15171a" font-weight="700" text-anchor="middle">552</text>
+<text x="186.7" y="148.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">PD 15%</text>
+<text x="186.7" y="172.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">ดี 5.7 ต่อ 1</text>
+<path d="M497.7777777777778 210L463.7777777777778 188" fill="none" stroke="#15171a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="497.8" cy="229.0" r="11" fill="#ffffff" stroke="#15171a" stroke-width="4"/>
+<rect x="409.8" y="92.0" width="108.0" height="96.0" rx="10" fill="#ffffff" stroke="#dfe2e6" stroke-width="2" />
+<text x="463.8" y="124.0" font-size="26" fill="#15171a" font-weight="700" text-anchor="middle">587</text>
+<text x="463.8" y="148.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">PD 5%</text>
+<text x="463.8" y="172.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">ดี 19 ต่อ 1</text>
+<path d="M613.3333333333333 210L647.3333333333333 188" fill="none" stroke="#15171a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="613.3" cy="229.0" r="11" fill="#ffffff" stroke="#15171a" stroke-width="4"/>
+<rect x="593.3" y="92.0" width="108.0" height="96.0" rx="10" fill="#ffffff" stroke="#dfe2e6" stroke-width="2" />
+<text x="647.3" y="124.0" font-size="26" fill="#15171a" font-weight="700" text-anchor="middle">600</text>
+<text x="647.3" y="148.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">PD 3.2%</text>
+<text x="647.3" y="172.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">ดี 30 ต่อ 1</text>
+<path d="M791.1111111111111 210L791.1111111111111 188" fill="none" stroke="#15171a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="791.1" cy="229.0" r="11" fill="#ffffff" stroke="#15171a" stroke-width="4"/>
+<rect x="737.1" y="92.0" width="108.0" height="96.0" rx="10" fill="#ffffff" stroke="#dfe2e6" stroke-width="2" />
+<text x="791.1" y="124.0" font-size="26" fill="#15171a" font-weight="700" text-anchor="middle">620</text>
+<text x="791.1" y="148.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">PD 1.6%</text>
+<text x="791.1" y="172.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">ดี 60 ต่อ 1</text>
+<path d="M613.3333333333333 300V310H791.1111111111111V300" fill="none" stroke="#2457d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="702.2" y="336.0" font-size="17" fill="#2457d6" font-weight="700" text-anchor="middle">+20 คะแนน = odds ดีขึ้นเท่าตัว</text>
+<text x="80.0" y="312.0" font-size="17" fill="#c62f2f" font-weight="700" text-anchor="start">เสี่ยง</text>
+<text x="880.0" y="312.0" font-size="17" fill="#1a7f4b" font-weight="700" text-anchor="end">ปลอดภัย</text>
+<text x="32.0" y="360.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">&quot;ดี 30 ต่อ 1&quot; = คนดี 30 คนต่อคนเบี้ยว 1 คน · ตั้ง 600 คะแนนไว้ที่จุดนี้</text>
+</svg>

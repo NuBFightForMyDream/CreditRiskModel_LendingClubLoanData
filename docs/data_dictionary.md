@@ -2,7 +2,7 @@
 
 The columns most likely to matter, grouped by type. The remaining columns are added in Step 02.
 
-> **Every definition below is pending verification** against the file and the official Lending Club dictionary. For *when* each column is known, see [feature_availability.md](feature_availability.md).
+> **Checked in Step 02:** `recoveries` and `total_rec_prncp`. The other meanings have not been tested against the data. For *when* each column is known, see [feature_availability.md](feature_availability.md).
 
 ## Loan
 
@@ -62,8 +62,8 @@ Known only after the loan is issued. **Never PD features.**
 | `loan_status` | Where the loan stood at the snapshot |
 | `out_prncp` | Principal still owed |
 | `total_pymnt` | All money received |
-| `total_rec_prncp`, `total_rec_int` | Principal and interest received |
-| `recoveries` | Money collected after charge-off |
+| `total_rec_prncp`, `total_rec_int` | Principal and interest received. Principal excludes recoveries |
+| `recoveries` | Money collected after charge-off, before collection fees |
 | `collection_recovery_fee` | Cost of collecting it |
 | `last_pymnt_d`, `last_pymnt_amnt` | Last payment date and amount |
 | `last_fico_range_low`, `last_fico_range_high` | Most recent FICO, pulled after issue |

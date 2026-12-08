@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="แบ่งตามเวลา เหมือนอ่านหนังสือก่อนแล้วค่อยเข้าห้องสอบ" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>แบ่งตามเวลา เหมือนอ่านหนังสือก่อนแล้วค่อยเข้าห้องสอบ</title>
+<rect x="0.5" y="0.5" width="959.0" height="439.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">แบ่งตามเวลา เหมือนอ่านหนังสือก่อนแล้วค่อยเข้าห้องสอบ</text>
+<rect x="32.0" y="82.0" width="288.0" height="252.0" rx="14" fill="#eff3fe" />
+<g transform="translate(176.0 108.0) scale(1)"><path d="M0 10C-16 -2 -36 -2 -44 4V48C-36 42 -16 42 0 54C16 42 36 42 44 48V4C36 -2 16 -2 0 10ZM0 10V54" fill="#ffffff" stroke="#2457d6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="176.0" y="206.0" font-size="21" fill="#15171a" font-weight="700" text-anchor="middle">อ่านหนังสือ</text>
+<text x="176.0" y="234.0" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">ใช้สอนโมเดล</text>
+<rect x="96.0" y="252.0" width="160.0" height="30.0" rx="15" fill="#ffffff" />
+<text x="176.0" y="272.0" font-size="16" fill="#2457d6" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">train</text>
+<text x="176.0" y="314.0" font-size="20" fill="#15171a" font-weight="700" text-anchor="middle">2012–2013</text>
+<path d="M324 198L332 206L324 214" fill="none" stroke="#15171a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="336.0" y="82.0" width="288.0" height="252.0" rx="14" fill="#eff3fe" />
+<g transform="translate(480.0 108.0) scale(1)"><rect x="-28.0" y="-4.0" width="56.0" height="64.0" rx="6" fill="#ffffff" stroke="#2457d6" stroke-width="4" /><circle cx="-12.0" cy="14.0" r="7" fill="#1a7f4b"/><path d="M-14.9 14.2L-12.7 16.5L-8.8 11.8" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-12.0" cy="34.0" r="7" fill="#1a7f4b"/><path d="M-14.9 34.2L-12.7 36.5L-8.8 31.8" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><line x1="4.0" y1="14.0" x2="18.0" y2="14.0" stroke="#2457d6" stroke-width="4" stroke-linecap="round"/><line x1="4.0" y1="34.0" x2="18.0" y2="34.0" stroke="#2457d6" stroke-width="4" stroke-linecap="round"/></g>
+<text x="480.0" y="206.0" font-size="21" fill="#15171a" font-weight="700" text-anchor="middle">ทำข้อสอบเก่า</text>
+<text x="480.0" y="234.0" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">ใช้เลือกโมเดล</text>
+<rect x="400.0" y="252.0" width="160.0" height="30.0" rx="15" fill="#ffffff" />
+<text x="480.0" y="272.0" font-size="16" fill="#2457d6" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">valid</text>
+<text x="480.0" y="314.0" font-size="20" fill="#15171a" font-weight="700" text-anchor="middle">2014</text>
+<path d="M628 198L636 206L628 214" fill="none" stroke="#15171a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="640.0" y="82.0" width="288.0" height="252.0" rx="14" fill="#f4f5f6" />
+<g transform="translate(784.0 108.0) scale(1)"><path d="M-18 20V6a18 18 0 0 1 36 0V20" fill="none" stroke="#15171a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="-30.0" y="20.0" width="60.0" height="42.0" rx="8" fill="#15171a" /><circle cx="0.0" cy="38.0" r="6" fill="#ffffff"/><line x1="0.0" y1="40.0" x2="0.0" y2="50.0" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/></g>
+<text x="784.0" y="206.0" font-size="21" fill="#15171a" font-weight="700" text-anchor="middle">สอบจริงครั้งเดียว</text>
+<text x="784.0" y="234.0" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">ห้ามเปิดจนถึง Step 08</text>
+<rect x="704.0" y="252.0" width="160.0" height="30.0" rx="15" fill="#ffffff" />
+<text x="784.0" y="272.0" font-size="16" fill="#15171a" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">test_oot</text>
+<text x="784.0" y="314.0" font-size="20" fill="#15171a" font-weight="700" text-anchor="middle">2015</text>
+<line x1="60.0" y1="364.0" x2="900.0" y2="364.0" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M892.3 359.3L900.0 364.0L892.3 368.7" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60.0" y="390.0" font-size="15" fill="#5b6068" font-weight="600" text-anchor="start">อดีต</text>
+<text x="900.0" y="390.0" font-size="15" fill="#5b6068" font-weight="600" text-anchor="end">อนาคต</text>
+<text x="32.0" y="420.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ทุกอย่าง (bins, WoE, IV) คำนวณจาก train แล้วค่อยเอาไปใช้กับชุดอื่น</text>
+</svg>

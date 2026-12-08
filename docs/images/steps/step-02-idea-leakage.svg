@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 424" width="960" height="424" role="img" aria-label="ถามทุกคอลัมน์ว่า &quot;วันที่เขามาขอกู้ รู้ค่านี้หรือยัง?&quot;" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ถามทุกคอลัมน์ว่า &quot;วันที่เขามาขอกู้ รู้ค่านี้หรือยัง?&quot;</title>
+<rect x="0.5" y="0.5" width="959.0" height="423.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">ถามทุกคอลัมน์ว่า &quot;วันที่เขามาขอกู้ รู้ค่านี้หรือยัง?&quot;</text>
+<rect x="32.0" y="96.0" width="352.0" height="262.0" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2" />
+<rect x="576.0" y="96.0" width="352.0" height="262.0" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2" />
+<circle cx="64.0" cy="130.0" r="16" fill="#1a7f4b"/><path d="M57.3 130.5L62.4 135.8L71.4 124.9" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="92.0" y="137.0" font-size="20" fill="#1a7f4b" font-weight="700" text-anchor="start">รู้แล้ว → ใช้ทำนายได้</text>
+<circle cx="608.0" cy="130.0" r="16" fill="#c62f2f"/><path d="M602.6 124.6L613.4 135.4M613.4 124.6L602.6 135.4" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="636.0" y="137.0" font-size="20" fill="#c62f2f" font-weight="700" text-anchor="start">ยังไม่เกิด → ห้ามใช้</text>
+<rect x="52.0" y="164.0" width="312.0" height="36.0" rx="8" fill="#ffffff" />
+<text x="66.0" y="187.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">annual_inc</text>
+<text x="350.0" y="187.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">รายได้</text>
+<rect x="52.0" y="210.0" width="312.0" height="36.0" rx="8" fill="#ffffff" />
+<text x="66.0" y="233.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">dti</text>
+<text x="350.0" y="233.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ภาระหนี้</text>
+<rect x="52.0" y="256.0" width="312.0" height="36.0" rx="8" fill="#ffffff" />
+<text x="66.0" y="279.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">fico_range_low</text>
+<text x="350.0" y="279.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">คะแนนเครดิต</text>
+<rect x="52.0" y="302.0" width="312.0" height="36.0" rx="8" fill="#ffffff" />
+<text x="66.0" y="325.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loan_amnt</text>
+<text x="350.0" y="325.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ยอดที่ขอกู้</text>
+<rect x="596.0" y="164.0" width="312.0" height="36.0" rx="8" fill="#ffffff" />
+<text x="610.0" y="187.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">total_pymnt</text>
+<text x="894.0" y="187.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">จ่ายมาแล้วเท่าไร</text>
+<rect x="596.0" y="210.0" width="312.0" height="36.0" rx="8" fill="#ffffff" />
+<text x="610.0" y="233.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">last_pymnt_d</text>
+<text x="894.0" y="233.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">จ่ายล่าสุดเมื่อไร</text>
+<rect x="596.0" y="256.0" width="312.0" height="36.0" rx="8" fill="#ffffff" />
+<text x="610.0" y="279.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">recoveries</text>
+<text x="894.0" y="279.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตามทวงคืนได้เท่าไร</text>
+<rect x="596.0" y="302.0" width="312.0" height="36.0" rx="8" fill="#ffffff" />
+<text x="610.0" y="325.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loan_status</text>
+<text x="894.0" y="325.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">เฉลย!</text>
+<line x1="480.0" y1="234.0" x2="480.0" y2="390.0" stroke="#15171a" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 7"/>
+<line x1="480.0" y1="96.0" x2="480.0" y2="120.0" stroke="#15171a" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 7"/>
+<g transform="translate(480.0 168.0) scale(2.2)"><circle cx="0.0" cy="-11.0" r="7" fill="#2457d6"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#2457d6" stroke="#2457d6" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="480.0" y="226.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">นาย A มาขอกู้วันนี้</text>
+<line x1="392.0" y1="392.0" x2="568.0" y2="392.0" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M560.3 387.3L568.0 392.0L560.3 396.7" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="384.0" y="398.0" font-size="16" fill="#5b6068" font-weight="600" text-anchor="end">อดีต</text>
+<text x="578.0" y="398.0" font-size="16" fill="#5b6068" font-weight="600" text-anchor="start">อนาคต</text>
+</svg>

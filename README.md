@@ -76,7 +76,7 @@ More: [feature availability](docs/feature_availability.md) · [assumptions](docs
 
 ![Map of the 18 steps: PD, LGD and EAD are built separately and meet at step 12, expected loss](docs/images/project-map.svg)
 
-Every step in detail: [roadmap](docs/roadmap.md) · [architecture](docs/architecture.md)
+Order and dependencies: [roadmap](docs/roadmap.md) · [architecture](docs/architecture.md). Each step is explained in its own [notebook](notebooks/).
 
 **Planned tools:** Google Colab, pandas, DuckDB, statsmodels, optbinning, scikit-learn, LightGBM, SHAP, Streamlit
 

@@ -10,7 +10,7 @@ If not, the column cannot predict PD. Using it is **data leakage**: the model lo
 
 ## The matrix
 
-All timings are pending verification in Step 02.
+Timings were reviewed in Step 02.
 
 | Columns | Known at | PD feature? | Other use |
 |---|---|---|---|
@@ -20,7 +20,7 @@ All timings are pending verification in Step 02.
 | `revol_bal`, `revol_util`, `open_acc`, `total_acc` | 1. Application | Yes | |
 | `tot_cur_bal` and other later bureau columns | 1. Application | If present in all training years | |
 | `addr_state`, `zip_code` | 1. Application | Not proposed: fairness | Fairness checks, concentration |
-| `verification_status` | 1 or 2, unclear | Decide in Step 02 | |
+| `verification_status` | 2. Pricing | No: reflects Lending Club's own screening | |
 | `grade`, `sub_grade`, `int_rate` | 2. Pricing | Not proposed: Lending Club's own answer | Benchmark |
 | `installment` | 2. Pricing | Not directly: it contains `int_rate` | Pricing, EAD |
 | `funded_amnt` | 2. Pricing | No: use `loan_amnt` | EAD |

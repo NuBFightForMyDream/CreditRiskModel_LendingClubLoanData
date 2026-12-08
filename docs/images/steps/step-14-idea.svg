@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 434" width="960" height="434" role="img" aria-label="วางทุกกลุ่มลงตารางนี้ แล้วจะรู้ว่าควรขยายหรือหยุด" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>วางทุกกลุ่มลงตารางนี้ แล้วจะรู้ว่าควรขยายหรือหยุด</title>
+<rect x="0.5" y="0.5" width="959.0" height="433.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">วางทุกกลุ่มลงตารางนี้ แล้วจะรู้ว่าควรขยายหรือหยุด</text>
+<rect x="150.0" y="84.0" width="384.0" height="134.0" rx="12" fill="#edf7f1" />
+<text x="174.0" y="130.0" font-size="22" fill="#1a7f4b" font-weight="700" text-anchor="start">ขยาย</text>
+<text x="174.0" y="160.0" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">กำไรดี เสี่ยงน้อย</text>
+<rect x="542.0" y="84.0" width="384.0" height="134.0" rx="12" fill="#fdf5e3" />
+<text x="566.0" y="130.0" font-size="22" fill="#b27300" font-weight="700" text-anchor="start">ระวัง แต่ยังคุ้ม</text>
+<text x="566.0" y="160.0" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">กำไรดี แต่เสี่ยง</text>
+<rect x="150.0" y="226.0" width="384.0" height="134.0" rx="12" fill="#f4f5f6" />
+<text x="174.0" y="272.0" font-size="22" fill="#15171a" font-weight="700" text-anchor="start">ปลอดภัย แต่กำไรน้อย</text>
+<text x="174.0" y="302.0" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">เก็บไว้ประคองพอร์ต</text>
+<rect x="542.0" y="226.0" width="384.0" height="134.0" rx="12" fill="#fdf0ef" />
+<text x="566.0" y="272.0" font-size="22" fill="#c62f2f" font-weight="700" text-anchor="start">หยุด</text>
+<text x="566.0" y="302.0" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">เสี่ยงแล้วไม่คุ้ม</text>
+<circle cx="440" cy="150" r="36" fill="#1a7f4b" fill-opacity=".75"/>
+<circle cx="820" cy="150" r="26" fill="#b27300" fill-opacity=".75"/>
+<circle cx="450" cy="300" r="22" fill="#8a9099" fill-opacity=".75"/>
+<circle cx="816" cy="300" r="30" fill="#c62f2f" fill-opacity=".75"/>
+<text x="136.0" y="148.0" font-size="15" fill="#5b6068" font-weight="600" text-anchor="end">ผลตอบแทน</text>
+<text x="136.0" y="170.0" font-size="18" fill="#15171a" font-weight="700" text-anchor="end">สูง</text>
+<text x="136.0" y="290.0" font-size="15" fill="#5b6068" font-weight="600" text-anchor="end">ผลตอบแทน</text>
+<text x="136.0" y="312.0" font-size="18" fill="#15171a" font-weight="700" text-anchor="end">ต่ำ</text>
+<text x="342.0" y="390.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">ขาดทุนน้อย</text>
+<text x="734.0" y="390.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">ขาดทุนมาก</text>
+<text x="32.0" y="414.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ภาพจำลองเพื่ออธิบาย ไม่ใช่ผลจริง · ฟองใหญ่ = ยอดกู้มาก</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 352" width="960" height="352" role="img" aria-label="LGD = เมื่อเบี้ยวแล้ว เสียกี่ % ของหนี้ที่ค้าง" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>LGD = เมื่อเบี้ยวแล้ว เสียกี่ % ของหนี้ที่ค้าง</title>
+<rect x="0.5" y="0.5" width="959.0" height="351.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">LGD = เมื่อเบี้ยวแล้ว เสียกี่ % ของหนี้ที่ค้าง</text>
+<text x="32.0" y="104.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="start">กู้ $10,000</text>
+<rect x="160.0" y="82.0" width="226.0" height="44.0" rx="8" fill="#dfe2e6" />
+<rect x="389.0" y="82.0" width="539.0" height="44.0" rx="8" fill="#15171a" />
+<text x="273.0" y="110.0" font-size="16" fill="#15171a" font-weight="600" text-anchor="middle">คืนแล้ว $2,944</text>
+<text x="658.0" y="110.0" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">ยังค้าง $7,056 (ฐานของ LGD)</text>
+<path d="M389 130L160 186M928 130L928 186" fill="none" stroke="#8a9099" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="32.0" y="214.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="start">หนี้ที่ค้าง</text>
+<rect x="160.0" y="190.0" width="76.2" height="64.0" rx="8" fill="#1a7f4b" />
+<rect x="239.2" y="190.0" width="688.8" height="64.0" rx="8" fill="#c62f2f" />
+<text x="198.1" y="229.0" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle">$700</text>
+<text x="582.1" y="230.0" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">เสียไป $6,356</text>
+<text x="204.1" y="282.0" font-size="16" fill="#1a7f4b" font-weight="700" text-anchor="middle">ตามคืนได้ 9.9%</text>
+<text x="580.0" y="290.0" font-size="28" fill="#c62f2f" font-weight="700" text-anchor="middle">LGD = 90.1%</text>
+<text x="32.0" y="332.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ตัวเลขจากเงินกู้ตัวอย่าง (สมมติ) · ตามคืน $800 หักค่าทวง $100 เหลือ $700</text>
+</svg>

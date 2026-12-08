@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 366" width="960" height="366" role="img" aria-label="ปล่อยกู้ผิดคน 1 คน ต้องใช้ลูกค้าดีเกือบ 3 คนมาชดเชย" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ปล่อยกู้ผิดคน 1 คน ต้องใช้ลูกค้าดีเกือบ 3 คนมาชดเชย</title>
+<rect x="0.5" y="0.5" width="959.0" height="365.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">ปล่อยกู้ผิดคน 1 คน ต้องใช้ลูกค้าดีเกือบ 3 คนมาชดเชย</text>
+<rect x="32.0" y="84.0" width="520.0" height="240.0" rx="14" fill="#edf7f1" />
+<rect x="628.0" y="84.0" width="300.0" height="240.0" rx="14" fill="#fdf0ef" />
+<g transform="translate(122.0 160.0) scale(2.6)"><circle cx="0.0" cy="-11.0" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="122.0" y="236.0" font-size="24" fill="#1a7f4b" font-weight="700" text-anchor="middle">+$1,957</text>
+<g transform="translate(292.0 160.0) scale(2.6)"><circle cx="0.0" cy="-11.0" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="292.0" y="236.0" font-size="24" fill="#1a7f4b" font-weight="700" text-anchor="middle">+$1,957</text>
+<g transform="translate(462.0 160.0) scale(2.6)"><circle cx="0.0" cy="-11.0" r="7" fill="#1a7f4b"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#1a7f4b" stroke="#1a7f4b" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="462.0" y="236.0" font-size="24" fill="#1a7f4b" font-weight="700" text-anchor="middle">+$1,957</text>
+<text x="292.0" y="278.0" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">ลูกค้าดี 3 คน = ได้ดอกเบี้ย $5,871</text>
+<text x="292.0" y="303.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">คืนครบทุกงวด</text>
+<g transform="translate(778.0 160.0) scale(2.6)"><circle cx="0.0" cy="-11.0" r="7" fill="#c62f2f"/><path d="M-12 14Q-12 -1 0 -1Q12 -1 12 14Z" fill="#c62f2f" stroke="#c62f2f" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="778.0" y="236.0" font-size="24" fill="#c62f2f" font-weight="700" text-anchor="middle">−$5,314</text>
+<text x="778.0" y="278.0" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">คนเบี้ยว 1 คน</text>
+<text x="778.0" y="303.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">หยุดจ่ายหลังงวดที่ 12</text>
+<text x="590.0" y="215.0" font-size="44" fill="#15171a" font-weight="700" text-anchor="middle">≈</text>
+<text x="32.0" y="346.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ตัวเลขจากเงินกู้ตัวอย่าง (สมมติ): $10,000 ดอกเบี้ย 12% ผ่อน 36 เดือน</text>
+</svg>

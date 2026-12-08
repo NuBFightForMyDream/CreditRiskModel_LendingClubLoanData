@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 448" width="960" height="448" role="img" aria-label="กรอกข้อมูล กดปุ่มเดียว เห็นคะแนน ผล และเหตุผล" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>กรอกข้อมูล กดปุ่มเดียว เห็นคะแนน ผล และเหตุผล</title>
+<rect x="0.5" y="0.5" width="959.0" height="447.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">กรอกข้อมูล กดปุ่มเดียว เห็นคะแนน ผล และเหตุผล</text>
+<rect x="32.0" y="80.0" width="896.0" height="330.0" rx="14" fill="#ffffff" stroke="#15171a" stroke-width="3" />
+<rect x="33.5" y="81.5" width="893.0" height="36.0" rx="12" fill="#f4f5f6" />
+<line x1="32.0" y1="118.0" x2="928.0" y2="118.0" stroke="#15171a" stroke-width="2" stroke-linecap="round"/>
+<circle cx="56.0" cy="100.0" r="6" fill="#c62f2f"/>
+<circle cx="76.0" cy="100.0" r="6" fill="#c9a24a"/>
+<circle cx="96.0" cy="100.0" r="6" fill="#1a7f4b"/>
+<rect x="120.0" y="86.0" width="120.0" height="32.0" rx="6" fill="#ffffff" />
+<text x="180.0" y="107.0" font-size="15" fill="#15171a" font-weight="700" text-anchor="middle">Borrower</text>
+<text x="300.0" y="107.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">Portfolio</text>
+<text x="60.0" y="160.0" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">FICO</text>
+<rect x="190.0" y="138.0" width="150.0" height="34.0" rx="7" fill="#ffffff" stroke="#dfe2e6" stroke-width="2" />
+<text x="326.0" y="161.0" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">690</text>
+<text x="60.0" y="206.0" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">รายได้ต่อปี</text>
+<rect x="190.0" y="184.0" width="150.0" height="34.0" rx="7" fill="#ffffff" stroke="#dfe2e6" stroke-width="2" />
+<text x="326.0" y="207.0" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">$55,000</text>
+<text x="60.0" y="252.0" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">ยอดกู้</text>
+<rect x="190.0" y="230.0" width="150.0" height="34.0" rx="7" fill="#ffffff" stroke="#dfe2e6" stroke-width="2" />
+<text x="326.0" y="253.0" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">$10,000</text>
+<text x="60.0" y="298.0" font-size="15.5" fill="#5b6068" font-weight="400" text-anchor="start">DTI</text>
+<rect x="190.0" y="276.0" width="150.0" height="34.0" rx="7" fill="#ffffff" stroke="#dfe2e6" stroke-width="2" />
+<text x="326.0" y="299.0" font-size="16" fill="#15171a" font-weight="600" text-anchor="end">18.2%</text>
+<rect x="60.0" y="332.0" width="280.0" height="48.0" rx="10" fill="#2457d6" />
+<text x="200.0" y="363.0" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">ดูผล</text>
+<line x1="376.0" y1="138.0" x2="376.0" y2="392.0" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<path d="M420 250A90 90 0 0 1 600 250" fill="none" stroke="#dfe2e6" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 250A90 90 0 0 1 537 164.3" fill="none" stroke="#2457d6" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="510.0" y="240.0" font-size="38" fill="#15171a" font-weight="700" text-anchor="middle">552</text>
+<text x="510.0" y="270.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">คะแนน</text>
+<rect x="420.0" y="296.0" width="180.0" height="40.0" rx="20" fill="#fdf5e3" stroke="#b27300" stroke-width="2" />
+<text x="510.0" y="322.0" font-size="17" fill="#b27300" font-weight="700" text-anchor="middle">ให้คนช่วยดู</text>
+<text x="640.0" y="160.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="start">เหตุผลหลัก</text>
+<circle cx="652.0" cy="190.0" r="10" fill="#2457d6"/>
+<text x="652.0" y="195.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<rect x="674.0" y="185.0" width="190.0" height="10.0" rx="5" fill="#dfe2e6" />
+<circle cx="652.0" cy="222.0" r="10" fill="#2457d6"/>
+<text x="652.0" y="227.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<rect x="674.0" y="217.0" width="160.0" height="10.0" rx="5" fill="#dfe2e6" />
+<circle cx="652.0" cy="254.0" r="10" fill="#2457d6"/>
+<text x="652.0" y="259.0" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<rect x="674.0" y="249.0" width="176.0" height="10.0" rx="5" fill="#dfe2e6" />
+<text x="640.0" y="308.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="start">เงินที่คาดว่าจะเสีย</text>
+<text x="640.0" y="338.0" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">PD × LGD × EAD = $953</text>
+<rect x="420.0" y="360.0" width="480.0" height="32.0" rx="8" fill="#eff3fe" />
+<text x="660.0" y="381.0" font-size="14.5" fill="#2457d6" font-weight="600" text-anchor="middle">Educational prototype · ไม่ใช้ปล่อยกู้จริง</text>
+<text x="32.0" y="428.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ภาพร่างหน้าจอ ตัวเลขสมมติ</text>
+</svg>

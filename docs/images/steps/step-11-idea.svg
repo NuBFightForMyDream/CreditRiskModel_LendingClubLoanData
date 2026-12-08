@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 412" width="960" height="412" role="img" aria-label="ยิ่งเบี้ยวเร็ว ยิ่งค้างเยอะ" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ยิ่งเบี้ยวเร็ว ยิ่งค้างเยอะ</title>
+<rect x="0.5" y="0.5" width="959.0" height="411.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">ยิ่งเบี้ยวเร็ว ยิ่งค้างเยอะ</text>
+<line x1="120.0" y1="100.0" x2="120.0" y2="340.0" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<line x1="120.0" y1="340.0" x2="920.0" y2="340.0" stroke="#8a9099" stroke-width="2" stroke-linecap="round"/>
+<path d="M120 340L120.0 110.0L142.0 115.3L164.0 120.7L186.0 126.2L208.0 131.7L230.0 137.2L252.0 142.8L274.0 148.5L296.0 154.2L318.0 160.0L340.0 165.9L362.0 171.8L384.0 177.7L406.0 183.7L428.0 189.8L450.0 195.9L472.0 202.1L494.0 208.4L516.0 214.7L538.0 221.1L560.0 227.6L582.0 234.1L604.0 240.7L626.0 247.3L648.0 254.0L670.0 260.8L692.0 267.6L714.0 274.6L736.0 281.5L758.0 288.6L780.0 295.7L802.0 302.9L824.0 310.2L846.0 317.5L868.0 324.9L890.0 332.4L912.0 340.0Z" fill="#edf7f1"/>
+<path d="M120.0 110.0L142.0 115.3L164.0 120.7L186.0 126.2L208.0 131.7L230.0 137.2L252.0 142.8L274.0 148.5L296.0 154.2L318.0 160.0L340.0 165.9L362.0 171.8L384.0 177.7L406.0 183.7L428.0 189.8L450.0 195.9L472.0 202.1L494.0 208.4L516.0 214.7L538.0 221.1L560.0 227.6L582.0 234.1L604.0 240.7L626.0 247.3L648.0 254.0L670.0 260.8L692.0 267.6L714.0 274.6L736.0 281.5L758.0 288.6L780.0 295.7L802.0 302.9L824.0 310.2L846.0 317.5L868.0 324.9L890.0 332.4L912.0 340.0" fill="none" stroke="#1a7f4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110.0" y="115.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="end">$10,000</text>
+<text x="110.0" y="230.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="end">$5,000</text>
+<text x="120.0" y="364.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">งวด 0</text>
+<text x="384.0" y="364.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">งวด 12</text>
+<text x="648.0" y="364.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">งวด 24</text>
+<text x="912.0" y="364.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">งวด 36</text>
+<line x1="384.0" y1="177.7" x2="384.0" y2="340.0" stroke="#c62f2f" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 6"/>
+<circle cx="384.0" cy="177.7" r="11" fill="#c62f2f" stroke="#ffffff" stroke-width="3"/>
+<text x="404.0" y="155.7" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">เบี้ยวงวด 12: ค้าง $7,056</text>
+<text x="404.0" y="177.7" font-size="15" fill="#5b6068" font-weight="400" text-anchor="start">70.6% ของยอดกู้</text>
+<line x1="648.0" y1="254.0" x2="648.0" y2="340.0" stroke="#c62f2f" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 6"/>
+<circle cx="648.0" cy="254.0" r="11" fill="#c62f2f" stroke="#ffffff" stroke-width="3"/>
+<text x="668.0" y="232.0" font-size="18" fill="#15171a" font-weight="700" text-anchor="start">เบี้ยวงวด 24: ค้าง $3,738</text>
+<text x="668.0" y="254.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="start">37.4% ของยอดกู้</text>
+<text x="32.0" y="392.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ตัวเลขจากเงินกู้ตัวอย่าง (สมมติ): $10,000 ดอกเบี้ย 12% ผ่อน 36 เดือน</text>
+</svg>

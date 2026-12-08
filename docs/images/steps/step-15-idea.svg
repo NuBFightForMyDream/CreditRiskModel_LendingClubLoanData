@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" width="960" height="416" role="img" aria-label="เศรษฐกิจแย่ลง เงินกู้ก้อนเดิมเสียมากขึ้นเท่าไร?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>เศรษฐกิจแย่ลง เงินกู้ก้อนเดิมเสียมากขึ้นเท่าไร?</title>
+<rect x="0.5" y="0.5" width="959.0" height="415.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">เศรษฐกิจแย่ลง เงินกู้ก้อนเดิมเสียมากขึ้นเท่าไร?</text>
+<rect x="32.0" y="82.0" width="288.0" height="290.0" rx="14" fill="#edf7f1" />
+<g transform="translate(90.0 132.0) scale(1)"><circle cx="0.0" cy="0.0" r="20" fill="#e0a100"/><line x1="24.0" y1="0.0" x2="29.0" y2="0.0" stroke="#e0a100" stroke-width="2.5" stroke-linecap="round"/><line x1="17.0" y1="17.0" x2="20.5" y2="20.5" stroke="#e0a100" stroke-width="2.5" stroke-linecap="round"/><line x1="0.0" y1="24.0" x2="0.0" y2="29.0" stroke="#e0a100" stroke-width="2.5" stroke-linecap="round"/><line x1="-17.0" y1="17.0" x2="-20.5" y2="20.5" stroke="#e0a100" stroke-width="2.5" stroke-linecap="round"/><line x1="-24.0" y1="0.0" x2="-29.0" y2="0.0" stroke="#e0a100" stroke-width="2.5" stroke-linecap="round"/><line x1="-17.0" y1="-17.0" x2="-20.5" y2="-20.5" stroke="#e0a100" stroke-width="2.5" stroke-linecap="round"/><line x1="-0.0" y1="-24.0" x2="-0.0" y2="-29.0" stroke="#e0a100" stroke-width="2.5" stroke-linecap="round"/><line x1="17.0" y1="-17.0" x2="20.5" y2="-20.5" stroke="#e0a100" stroke-width="2.5" stroke-linecap="round"/></g>
+<text x="138.0" y="142.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">ดี</text>
+<text x="56.0" y="204.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">PD 12%</text>
+<text x="56.0" y="232.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">LGD 87.1%</text>
+<text x="56.0" y="260.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">EAD $7,056</text>
+<rect x="56.0" y="284.0" width="240.0" height="16.0" rx="8" fill="#ffffff" />
+<rect x="56.0" y="284.0" width="117.3" height="16.0" rx="8" fill="#1a7f4b" />
+<text x="56.0" y="346.0" font-size="26" fill="#15171a" font-weight="700" text-anchor="start">ECL $737</text>
+<text x="296.0" y="346.0" font-size="20" fill="#1a7f4b" font-weight="700" text-anchor="end">−23%</text>
+<rect x="336.0" y="82.0" width="288.0" height="290.0" rx="14" fill="#f4f5f6" />
+<g transform="translate(394.0 132.0) scale(1)"><g transform="translate(0.0 0.0) scale(1.6)"><path d="M-16 10a10 10 0 0 1 1-20a13 13 0 0 1 24 2a9 9 0 0 1 4 18Z" fill="#8a9099" stroke="#8a9099" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="442.0" y="142.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">ปกติ</text>
+<text x="360.0" y="204.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">PD 15%</text>
+<text x="360.0" y="232.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">LGD 90.1%</text>
+<text x="360.0" y="260.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">EAD $7,056</text>
+<rect x="360.0" y="284.0" width="240.0" height="16.0" rx="8" fill="#ffffff" />
+<rect x="360.0" y="284.0" width="151.7" height="16.0" rx="8" fill="#15171a" />
+<text x="360.0" y="346.0" font-size="26" fill="#15171a" font-weight="700" text-anchor="start">ECL $953</text>
+<text x="600.0" y="346.0" font-size="20" fill="#15171a" font-weight="700" text-anchor="end"></text>
+<rect x="640.0" y="82.0" width="288.0" height="290.0" rx="14" fill="#fdf0ef" />
+<g transform="translate(698.0 132.0) scale(1)"><g transform="translate(0.0 -6.0) scale(1.4)"><path d="M-16 10a10 10 0 0 1 1-20a13 13 0 0 1 24 2a9 9 0 0 1 4 18Z" fill="#15171a" stroke="#15171a" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/><path d="M-2 14L-8 28H0L-5 42" fill="none" stroke="#e8480a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="746.0" y="142.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">แย่</text>
+<text x="664.0" y="204.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">PD 22.5%</text>
+<text x="664.0" y="232.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">LGD 95%</text>
+<text x="664.0" y="260.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">EAD $7,056</text>
+<rect x="664.0" y="284.0" width="240.0" height="16.0" rx="8" fill="#ffffff" />
+<rect x="664.0" y="284.0" width="240.0" height="16.0" rx="8" fill="#c62f2f" />
+<text x="664.0" y="346.0" font-size="26" fill="#15171a" font-weight="700" text-anchor="start">ECL $1,508</text>
+<text x="904.0" y="346.0" font-size="20" fill="#c62f2f" font-weight="700" text-anchor="end">+58%</text>
+<text x="32.0" y="396.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ตัวเลขทุกตัวสมมติ (assumed) จากเงินกู้ตัวอย่าง · EAD เท่าเดิม</text>
+</svg>

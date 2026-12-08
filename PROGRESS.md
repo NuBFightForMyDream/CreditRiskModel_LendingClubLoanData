@@ -1,6 +1,6 @@
 # Progress
 
-Tick a step when its *definition of done* in the [roadmap](docs/roadmap.md) is met.
+Tick a step when every "เสร็จเมื่อ" (done when) box in its notebook is met.
 
 ## Project setup
 
@@ -21,8 +21,8 @@ Tick a step when its *definition of done* in the [roadmap](docs/roadmap.md) is m
   - [ ] Problem statement
   - [ ] Decisions D1 to D6 updated in `docs/assumptions_and_limitations.md`
 - [ ] **[Step 02: Data Acquisition & Understanding](notebooks/01_data_engineering/02_data_acquisition.ipynb)**
-  - [ ] Verified `docs/data_dictionary.md`
-  - [ ] Verified `docs/feature_availability.md`
+  - [x] Verified `docs/data_dictionary.md`
+  - [x] Verified `docs/feature_availability.md`
 - [ ] **[Step 03: Data Cleaning & Preprocessing](notebooks/01_data_engineering/03_data_cleaning.ipynb)**
   - [ ] Clean dataset
   - [ ] Row-count audit table

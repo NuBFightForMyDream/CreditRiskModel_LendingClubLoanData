@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" role="img" aria-label="เปลี่ยนคะแนนที่เสีย เป็นเหตุผลที่ลูกค้าเข้าใจ" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>เปลี่ยนคะแนนที่เสีย เป็นเหตุผลที่ลูกค้าเข้าใจ</title>
+<rect x="0.5" y="0.5" width="959.0" height="409.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
+<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">เปลี่ยนคะแนนที่เสีย เป็นเหตุผลที่ลูกค้าเข้าใจ</text>
+<text x="32.0" y="100.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="start">คะแนนที่เสียไปในแต่ละข้อ</text>
+<text x="206.0" y="141.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="end">ใช้วงเงินบัตรไปเยอะ</text>
+<rect x="220.0" y="118.0" width="174.8" height="32.0" rx="6" fill="#c62f2f" />
+<text x="404.8" y="140.0" font-size="16" fill="#15171a" font-weight="700" text-anchor="start">−38</text>
+<text x="206.0" y="187.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="end">ขอกู้หลายที่ช่วงนี้</text>
+<rect x="220.0" y="164.0" width="124.2" height="32.0" rx="6" fill="#c62f2f" />
+<text x="354.2" y="186.0" font-size="16" fill="#15171a" font-weight="700" text-anchor="start">−27</text>
+<text x="206.0" y="233.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="end">ยอดกู้สูงเทียบรายได้</text>
+<rect x="220.0" y="210.0" width="87.4" height="32.0" rx="6" fill="#c62f2f" />
+<text x="317.4" y="232.0" font-size="16" fill="#15171a" font-weight="700" text-anchor="start">−19</text>
+<text x="206.0" y="279.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="end">อายุเครดิต</text>
+<rect x="220.0" y="256.0" width="27.6" height="32.0" rx="6" fill="#c3c8cf" />
+<text x="257.6" y="278.0" font-size="16" fill="#15171a" font-weight="700" text-anchor="start">−6</text>
+<text x="206.0" y="325.0" font-size="15.5" fill="#15171a" font-weight="500" text-anchor="end">อายุงาน</text>
+<rect x="220.0" y="302.0" width="13.8" height="32.0" rx="6" fill="#c3c8cf" />
+<text x="243.8" y="324.0" font-size="16" fill="#15171a" font-weight="700" text-anchor="start">−3</text>
+<line x1="462.0" y1="220.0" x2="516.0" y2="220.0" stroke="#15171a" stroke-width="4" stroke-linecap="round"/><path d="M508.3 215.3L516.0 220.0L508.3 224.7" fill="none" stroke="#15171a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M548 96H912a16 16 0 0 1 16 16V320a16 16 0 0 1-16 16H620L590 366V336H548a16 16 0 0 1-16-16V112a16 16 0 0 1 16-16Z" fill="#eff3fe" stroke="#2457d6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560.0" y="136.0" font-size="19" fill="#15171a" font-weight="700" text-anchor="start">ที่ยังไม่ผ่าน เพราะ</text>
+<circle cx="574.0" cy="174.0" r="14" fill="#2457d6"/>
+<text x="574.0" y="180.0" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="600.0" y="172.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="start">คุณใช้วงเงินบัตรเครดิตไปเยอะ</text>
+<text x="600.0" y="195.0" font-size="14.5" fill="#5b6068" font-weight="400" text-anchor="start">ลดยอดบัตรลง จะช่วยได้</text>
+<circle cx="574.0" cy="230.0" r="14" fill="#2457d6"/>
+<text x="574.0" y="236.0" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="600.0" y="228.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="start">ช่วงนี้คุณขอกู้หลายที่</text>
+<text x="600.0" y="251.0" font-size="14.5" fill="#5b6068" font-weight="400" text-anchor="start">เว้นไปสักพักค่อยสมัครใหม่</text>
+<circle cx="574.0" cy="286.0" r="14" fill="#2457d6"/>
+<text x="574.0" y="292.0" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="600.0" y="284.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="start">ยอดที่ขอสูงเมื่อเทียบกับรายได้</text>
+<text x="600.0" y="307.0" font-size="14.5" fill="#5b6068" font-weight="400" text-anchor="start">ลองขอน้อยลง</text>
+<text x="32.0" y="390.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ภาพจำลองเพื่ออธิบาย ไม่ใช่ผลจริง</text>
+</svg>
