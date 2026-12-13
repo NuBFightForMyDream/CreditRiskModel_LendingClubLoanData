@@ -36,10 +36,12 @@
 
 | Step | คำถาม | ต้องเสร็จก่อน | ได้ | ข้อมูล |
 |---|---|---|---|---|
-| [06 Data Splitting & Feature Selection](../notebooks/02_credit_risk_modeling/06_feature_selection.ipynb) | feature ไหนควรเก็บ? | 05 | `train`, `valid`, `test_oot`, bins | ตรง |
+| [06 Data Splitting & Feature Selection](../notebooks/02_credit_risk_modeling/06_feature_selection.ipynb) | feature ไหนผ่านเกณฑ์จากข้อมูลปี 2012? | 05 | `train`, `valid`, `test_oot`, `selected_features.joblib` ที่มี WoE สองชุด | ตรง |
 | [07 Probability of Default Modeling](../notebooks/02_credit_risk_modeling/07_pd_modeling.ipynb) | โอกาสเบี้ยวกี่ %? | 06 | โมเดล PD | ตรง |
 | [08 Model Evaluation & Validation](../notebooks/02_credit_risk_modeling/08_model_validation.ipynb) | โมเดลยังแม่นกับปีใหม่ไหม? | 07 | คำตัดสินพร้อมหลักฐาน | ตรง |
 | [09 Credit Scorecard Development](../notebooks/02_credit_risk_modeling/09_credit_scorecard.ipynb) | แปลงเป็นคะแนนยังไง? | 08 | ตารางคะแนน และ bands | ตรง |
+
+รัน Step 06 ถึง Task 05 เพื่อสร้าง `selected_features.joblib` ก่อนเริ่ม Step 07 จูนบนปี 2013 แล้วค่อยเปรียบเทียบและเลือกโมเดลบนปี 2014 Step 08 ใช้ปี 2015 ทดสอบโมเดลที่เลือกแล้ว [รายละเอียดการแบ่งชุดข้อมูล](assumptions_and_limitations.md#pd-time-split)
 
 ## Phase 03: Financial Risk Modeling
 

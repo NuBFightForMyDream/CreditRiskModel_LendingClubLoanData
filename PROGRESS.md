@@ -36,7 +36,9 @@ Tick a step when every "เสร็จเมื่อ" (done when) box in its n
 
 - [ ] **[Step 06: Data Splitting & Feature Selection](notebooks/02_credit_risk_modeling/06_feature_selection.ipynb)**
   - [ ] Feature selection report
+  - [ ] Run Task 05 on the project data and verify both WoE fits in `selected_features.joblib`
 - [ ] **[Step 07: Probability of Default Modeling](notebooks/02_credit_risk_modeling/07_pd_modeling.ipynb)**
+  - [ ] Run tuning on 2013 and refit on 2012–2013 before comparing models on 2014
   - [ ] PD model (Drive)
   - [ ] Model comparison table
 - [ ] **[Step 08: Model Evaluation & Validation](notebooks/02_credit_risk_modeling/08_model_validation.ipynb)**

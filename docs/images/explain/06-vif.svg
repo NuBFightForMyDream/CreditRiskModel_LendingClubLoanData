@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 432" width="960" height="432" role="img" aria-label="VIF: feature นี้ซ้ำกับตัวอื่นแค่ไหน?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>VIF: feature นี้ซ้ำกับตัวอื่นแค่ไหน?</title>
+<defs>
+<clipPath id="vif-left-b"><circle cx="294" cy="206" r="58"/></clipPath>
+<clipPath id="vif-right-b"><circle cx="734" cy="206" r="58"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="959" height="431" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">VIF: feature นี้ซ้ำกับตัวอื่นแค่ไหน?</text>
+<g transform="translate(0 0)">
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<rect x="32" y="84" width="432" height="256" rx="14" fill="#f3f4f6"/>
+<text x="248" y="118" font-size="18.5" fill="#1a7f4b" font-weight="700" text-anchor="middle">คนละเรื่องกัน</text>
+<circle cx="202" cy="206" r="58" fill="#1a7f4b" fill-opacity="0.16" stroke="#1a7f4b" stroke-width="2"/>
+<circle cx="294" cy="206" r="58" fill="#1a7f4b" fill-opacity="0.16" stroke="#1a7f4b" stroke-width="2"/>
+<circle cx="202" cy="206" r="58" fill="#1a7f4b" fill-opacity="0.55" clip-path="url(#vif-left-b)"/>
+<text x="134" y="212" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="end">FICO</text>
+<text x="362" y="212" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="start">DTI</text>
+<text x="248" y="290" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">ทับกันนิดเดียว · R² = 0.20</text>
+<text x="248" y="322" font-size="17" fill="#1a7f4b" font-weight="700" text-anchor="middle">VIF = 1.25 = เก็บทั้งคู่</text>
+<rect x="496" y="84" width="432" height="256" rx="14" fill="#f3f4f6"/>
+<text x="712" y="118" font-size="18.5" fill="#c62f2f" font-weight="700" text-anchor="middle">บอกเรื่องเดียวกัน</text>
+<circle cx="690" cy="206" r="58" fill="#c62f2f" fill-opacity="0.16" stroke="#c62f2f" stroke-width="2"/>
+<circle cx="734" cy="206" r="58" fill="#c62f2f" fill-opacity="0.16" stroke="#c62f2f" stroke-width="2"/>
+<circle cx="690" cy="206" r="58" fill="#c62f2f" fill-opacity="0.55" clip-path="url(#vif-right-b)"/>
+<text x="622" y="212" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="end">ยอดกู้</text>
+<text x="802" y="212" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="start">ค่างวด</text>
+<text x="712" y="290" font-size="16" fill="#5b6068" font-weight="400" text-anchor="middle">ทับกันเกือบหมด · R² = 0.85</text>
+<text x="712" y="322" font-size="17" fill="#c62f2f" font-weight="700" text-anchor="middle">VIF = 6.7 เกิน 5 = ตัดตัวหนึ่ง</text>
+<rect x="32" y="356" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480" y="389" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">VIF = 1 ÷ (1 − R²)  ·  R² = feature อื่นรวมกันทายตัวนี้ได้แม่นแค่ไหน (ส่วนที่ทับ)</text>
+</g>
+</svg>

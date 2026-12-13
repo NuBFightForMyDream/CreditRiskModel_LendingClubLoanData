@@ -12,8 +12,23 @@ To be confirmed in Step 01. Nothing is built until they are.
 | D2 | What counts as default? | Charged Off or Default | Clear final outcomes |
 | D3 | How far ahead do we predict? | The full 36-month term | No exact default date for a 12-month target |
 | D4 | Use `grade`, `sub_grade`, `int_rate` in PD? | No, benchmark only | They are another model's output |
-| D5 | Time split | Train 2012-2013, validate 2014, test 2015 | Imitates predicting the future |
+| D5 | Time split | Tune on 2013 after fitting on 2012. Refit on 2012–2013, validate on 2014, and test on 2015. | Keeps later issue cohorts separate during model development |
 | D6 | Scope | Steps 01 to 13 first | A complete core before extras |
+
+## PD time split
+
+Split loans by `issue_d`. Each fit learns from its own training cohort.
+
+| Step | Fit or select with | Evaluate with |
+|---|---|---|
+| 06 · Select features | Fit bins and calculate IV and VIF on the first half of 2012 | Check PSI and WoE rank stability on the second half of 2012 |
+| 07 · Tune | Fit WoE, tree encoding and imputation, and candidate models on all of 2012 | Use 2013 to choose hyperparameters and the LightGBM tree count |
+| 07 · Compare and calibrate | Refit on 2012–2013 with the selected configurations | Compare on 2014. If calibration is needed, fit it on the first half of 2014 and check it on the second half. |
+| 08 · Final test | Lock the model and any calibrator at the end of Step 07 | Evaluate on 2015 (`test_oot`) |
+
+Step 06 saves the feature list and both WoE fits to `Models/selected_features.joblib`. The top-level fit uses 2012–2013 and the nested `tuning_spec` uses 2012. Regenerate this file in Step 06 Task 05 before running Step 07 with an older Drive artifact.
+
+These are retrospective issue-year cohorts using final 36-month outcomes. A historical deployment simulation would also need to check which training outcomes were available on each simulated fit date.
 
 ## What the data supports
 
@@ -44,13 +59,13 @@ Based on published descriptions. Every row needs confirming in Step 02.
 
 | Risk | What it means here | Plan | Step |
 |---|---|---|---|
-| Data leakage | Using information from after approval | Only columns marked "Yes" in [feature_availability.md](feature_availability.md) | 02, 05, 06 |
+| Data leakage | Using information from after approval or fitting preprocessing on evaluation rows | Use application-time features and learn each transform from its fit cohort. [Feature availability](feature_availability.md) · [PD time split](#pd-time-split) | 02, 05–07 |
 | Selection bias | We see only approved people; PD for rejected types is unknown | State that results apply to approved-type borrowers | 13 |
 | Survivorship bias | In recent years, keeping only finished loans keeps early defaults and early payoffs | Use only years where nearly all loans finished | 03 |
 | Right censoring | A loan still being paid has no outcome yet | Exclude it; never label it good | 03 |
 | Class imbalance | Far fewer bad loans than good | Use PR-AUC, Gini and KS; recalibrate if resampled | 06, 07 |
-| Chronological validation | A random split lets the model see the future | Split by `issue_d`; touch the test set once | 06, 08 |
-| Probability calibration | Ranking can be right while the percentages are wrong | Calibrate on validation data | 07, 08 |
+| Chronological validation | Later loans can influence feature selection or hyperparameters | Split by `issue_d` and keep the 2015 test for the locked model | 06–08 |
+| Probability calibration | Ranking can be right while the percentages are wrong | If needed, fit calibration on the first half of 2014 and check it on the second half | 07, 08 |
 | Explainability | A rejected person deserves a reason | Keep an interpretable scorecard; add SHAP | 09, 16 |
 | Fairness | Location and job can stand in for protected traits | Exclude location; compare outcomes by group | 16 |
 | Reproducibility | Colab forgets everything when it closes | Save to Drive; fix seeds; pin versions | All |

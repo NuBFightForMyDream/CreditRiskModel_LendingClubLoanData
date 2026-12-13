@@ -213,6 +213,7 @@ Colab is wiped after each session, so anything worth keeping goes elsewhere.
 | Notebooks, docs, later `src/` | GitHub | Yes |
 | Raw `.csv.gz` | Drive: `MyDrive/Personal Projects/Lending Club Loan Data/Data` | No |
 | Processed Parquet | Drive: `.../Lending Club Loan Data/Processed` | No |
+| PD feature list and WoE fits (`selected_features.joblib`) | Drive: `.../Lending Club Loan Data/Models` | No |
 | Trained models | Drive: `.../Lending Club Loan Data/Models` | No |
 | Final figures and reports | `reports/` | Yes |
 | Kaggle credentials | Colab Secrets | Never |

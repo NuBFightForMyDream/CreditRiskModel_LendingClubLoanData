@@ -4,7 +4,7 @@ Predicting which Lending Club loans will fail, how much that will cost, and whic
 
 ![The project in five stages: loan history, default risk, credit score, expected loss, decision](docs/images/readme/00-pipeline.svg)
 
-> **Status:** Setup is done and the data is downloaded. Modeling has not started, so there are no results yet. Borrowers and dollar amounts in the pictures are made-up examples.
+> **Status:** The PD notebooks cover feature selection and tuning. The final model evaluation is pending. Borrowers and dollar amounts in the pictures are made-up examples.
 
 ## Start here
 
@@ -64,6 +64,8 @@ A model that sees payment data already knows the answer. It would look excellent
 
 ![Only columns known before lending may be model inputs. Columns filled in after lending would leak the answer](docs/images/readme/09-leakage.svg)
 
+For PD modeling, select features and fit preprocessing on 2012 loans, tune on 2013, then refit on 2012–2013. Use 2014 to compare models and check calibration. Reserve 2015 for the final out-of-time test. [PD time split](docs/assumptions_and_limitations.md#pd-time-split)
+
 ### Rule 2: learn only from finished loans
 
 A borrower who is paying today can still default next year, so `Current` does not mean good.
@@ -71,6 +73,30 @@ A borrower who is paying today can still default next year, so `Current` does no
 ![Fully Paid is good, Charged Off and Default are bad, and loans still being repaid are left out because their outcome is unknown](docs/images/readme/10-loan-status.svg)
 
 More: [feature availability](docs/feature_availability.md) · [assumptions](docs/assumptions_and_limitations.md)
+
+### Why the scorecard points add up
+
+For one borrower, logistic regression adds an intercept $\beta_0$ and one term $\beta_i w_i$ per feature, where $w_i$ is the Weight of Evidence (WoE) for the borrower's bin. This gives the default log-odds $z=\beta_0+\sum_{i=1}^{n}\beta_i w_i$. Step 09 reverses the sign so that higher scores mean lower risk, then uses a factor $F$ and an offset $C$ to set the score scale.
+
+$$
+\mathrm{Score}=C-Fz
+=\underbrace{(C-F\beta_0)}_{\text{base points}}
+-F\sum_{i=1}^{n}\beta_i w_i
+$$
+
+The scorecard puts an equal share of the base points in each of the $n$ feature rows. Each row also includes that feature's adjustment in full. Adding the rows gives
+
+$$
+\begin{aligned}
+\sum_{i=1}^{n}\mathrm{Points}_i
+&=\sum_{i=1}^{n}\left(\frac{C-F\beta_0}{n}-F\beta_i w_i\right)\\
+&=\underbrace{n\cdot\frac{C-F\beta_0}{n}}_{\text{full base points}}
+-F\sum_{i=1}^{n}\beta_i w_i\\
+&=C-Fz=\mathrm{Score}.
+\end{aligned}
+$$
+
+For example, with two features and 560 base points, each row starts at 280. A FICO adjustment of $+12$ and a DTI adjustment of $-9$ give $292+271=563$, the same as $560+12-9=563$. The equality holds before rounding the points in each row. [Full derivation in Thai](docs/glossary/scorecard_explained.md#36-พิสูจน์ว่าผลรวมของแต้มเท่ากับคะแนนจาก-pd) · [Step 09 notebook](notebooks/02_credit_risk_modeling/09_credit_scorecard.ipynb)
 
 ## The plan
 
