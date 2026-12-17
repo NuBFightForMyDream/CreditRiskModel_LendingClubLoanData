@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 06 Task 04 · ขั้นที่ 4.3: เทียบ WoE ของ 2 ครึ่งปี ว่าเรียงความเสี่ยงเหมือนกันไหม" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 06 Task 04 · ขั้นที่ 4.3: เทียบ WoE ของ 2 ครึ่งปี ว่าเรียงความเสี่ยงเหมือนกันไหม</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="156.2" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="110.1" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 04 · ขั้นที่ 4.3</text>
+<text x="202.2" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 06 · Data Splitting &amp; Feature Selection</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">เทียบ WoE ของ 2 ครึ่งปี ว่าเรียงความเสี่ยงเหมือนกันไหม</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="154.0" width="60.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="82.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">bin</text>
+<rect x="52.0" y="172.0" width="60.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="52.0" y="185.0" width="60.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="52.0" y="198.0" width="60.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="115.0" y="154.0" width="82.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="156.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">good</text>
+<rect x="115.0" y="172.0" width="82.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="115.0" y="185.0" width="82.0" height="10.0" rx="2" fill="#fdf3e6" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="115.0" y="198.0" width="82.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="200.0" y="154.0" width="82.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="241.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">bad</text>
+<rect x="200.0" y="172.0" width="82.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="200.0" y="185.0" width="82.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="200.0" y="198.0" width="82.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ตาราง Good/Bad</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">จาก 4.1</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">woe = ln(good / bad)</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">pd.DataFrame({&#x27;train&#x27;: h1,</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">  &#x27;valid&#x27;: h2}).rank().corr()</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">หา WoE ของแต่ละครึ่ง</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">แล้วดูว่าอันดับตรงกันไหม</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676.0" y1="210.0" x2="908.0" y2="210.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="676.0" y1="210.0" x2="676.0" y2="156.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M676.0 204.6 L734.0 193.8 L792.0 183.0 L850.0 172.2 L908.0 161.4" fill="none" stroke="#2457d6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676.0 201.9 L734.0 193.8 L792.0 185.7 L850.0 169.5 L908.0 164.1" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">woe_rank_corr ใกล้ +1</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">= ลำดับความเสี่ยงคงเดิม</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ถ้าช่วงที่เคยปลอดภัยกลายเป็นเสี่ยง โมเดลจะให้คะแนนผิดทาง</text>
+</svg>

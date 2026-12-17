@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 574" width="960" height="574" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">Step 02 โหลดข้อมูลและเลือกช่วงปี</title>
+<desc id="description">เริ่มจาก ไฟล์สินเชื่อที่ได้รับอนุมัติจาก Lending Club Task 1. แปลง CSV เป็น Parquet. โหลดไฟล์ accepted แล้วใช้ DuckDB แปลงไฟล์. ผลคือ loans_raw.parquet · 381 MB. ข้อมูลดิบ 2,260,701 แถวและ 151 คอลัมน์. Task 2. ตรวจ ID และคอลัมน์. นับ ID ซ้ำ แถวสรุป และค่าที่หายไป. ผลคือ เหลือ ID จริงไม่ซ้ำ 2,260,668 รายการ. พบ 33 แถวที่ไม่มี ID เป็นตัวเลข. Task 3. เช็กว่ารู้ผลแล้วกี่สัญญา. เทียบสินเชื่อ 36 เดือนแยกตามปีที่ปล่อย. ผลคือ เลือกปี 2012–2015 · 589,635 สัญญา. ปี 2015 รู้ผล 99.9% เทียบกับ 2016 ที่ 71.8%. Task 4. แยกตามเวลาที่ข้อมูลเกิด. ตรวจแต่ละคอลัมน์ว่ารู้ตอนสมัครหรือหลังปล่อยกู้. ผลคือ recoveries เก็บไว้ใช้คำนวณขาดทุน. ตัวแปรทำนายมาจากข้อมูลที่รู้วันสมัคร. Step 03 ใช้ loans_raw.parquet และขอบเขต 36 เดือน ปี 2012–2015 ไปกรองข้อมูล</desc>
+<rect x="1" y="1" width="958" height="572" rx="18" fill="#f8fafc" stroke="#d1dce8"/>
+<rect x="29" y="27" width="60" height="54" rx="11" fill="#12674f" stroke="none"/>
+<text x="59" y="62" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle">02</text>
+<text x="107" y="62" font-size="29" fill="#17263b" font-weight="700" text-anchor="start">โหลดข้อมูลและเลือกช่วงปี</text>
+<rect x="29" y="96" width="902" height="38" rx="8" fill="#e6f4ee" stroke="none"/>
+<text x="46" y="121" font-size="17" fill="#12674f" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<text x="121" y="121" font-size="17" fill="#17263b" font-weight="400" text-anchor="start">ไฟล์สินเชื่อที่ได้รับอนุมัติจาก Lending Club</text>
+<text x="96" y="162" font-size="16" fill="#425670" font-weight="700" text-anchor="start">ทำอะไร</text>
+<text x="548" y="162" font-size="16" fill="#12674f" font-weight="700" text-anchor="start">ผลที่ได้จากขั้นนี้</text>
+<path d="M53 230V276m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="212" r="16" fill="#12674f"/>
+<text x="53" y="218" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<rect x="81" y="175" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="175" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 212H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="205" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">แปลง CSV เป็น Parquet</text>
+<text x="96" y="231" font-size="16" fill="#425670" font-weight="400" text-anchor="start">โหลดไฟล์ accepted แล้วใช้ DuckDB แปลงไฟล์</text>
+<text x="548" y="205" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">loans_raw.parquet · 381 MB</text>
+<text x="548" y="231" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ข้อมูลดิบ 2,260,701 แถวและ 151 คอลัมน์</text>
+<path d="M53 318V364m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="300" r="16" fill="#12674f"/>
+<text x="53" y="306" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<rect x="81" y="263" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="263" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 300H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="293" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">ตรวจ ID และคอลัมน์</text>
+<text x="96" y="319" font-size="16" fill="#425670" font-weight="400" text-anchor="start">นับ ID ซ้ำ แถวสรุป และค่าที่หายไป</text>
+<text x="548" y="293" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">เหลือ ID จริงไม่ซ้ำ 2,260,668 รายการ</text>
+<text x="548" y="319" font-size="16" fill="#425670" font-weight="400" text-anchor="start">พบ 33 แถวที่ไม่มี ID เป็นตัวเลข</text>
+<path d="M53 406V452m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="388" r="16" fill="#12674f"/>
+<text x="53" y="394" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<rect x="81" y="351" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="351" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 388H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="381" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">เช็กว่ารู้ผลแล้วกี่สัญญา</text>
+<text x="96" y="407" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เทียบสินเชื่อ 36 เดือนแยกตามปีที่ปล่อย</text>
+<text x="548" y="381" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">เลือกปี 2012–2015 · 589,635 สัญญา</text>
+<text x="548" y="407" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ปี 2015 รู้ผล 99.9% เทียบกับ 2016 ที่ 71.8%</text>
+<circle cx="53" cy="476" r="16" fill="#12674f"/>
+<text x="53" y="482" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<rect x="81" y="439" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="439" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 476H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="469" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">แยกตามเวลาที่ข้อมูลเกิด</text>
+<text x="96" y="495" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ตรวจแต่ละคอลัมน์ว่ารู้ตอนสมัครหรือหลังปล่อยกู้</text>
+<text x="548" y="469" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">recoveries เก็บไว้ใช้คำนวณขาดทุน</text>
+<text x="548" y="495" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ตัวแปรทำนายมาจากข้อมูลที่รู้วันสมัคร</text>
+<rect x="29" y="526" width="902" height="33" rx="8" fill="#17263b" stroke="none"/>
+<text x="46" y="548" font-size="15" fill="#ffffff" font-weight="700" text-anchor="start">ส่งต่อ</text>
+<text x="110" y="548" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">Step 03 ใช้ loans_raw.parquet และขอบเขต 36 เดือน ปี 2012–2015 ไปกรองข้อมูล</text>
+</svg>

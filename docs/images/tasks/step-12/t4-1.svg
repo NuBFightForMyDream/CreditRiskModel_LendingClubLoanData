@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 316" width="960" height="316" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">ประมาณ PD 12 เดือนสำหรับ Stage 1</title>
+<desc id="description">PD ตลอดอายุ 12.8% เฉลี่ยจากสินเชื่อทุกสัญญาในชุดทดสอบปี 2015 คูณ 35.4% ที่หยุดจ่ายใน 12 งวดแรกจากสินเชื่อผิดนัดในชุดฝึกปี 2012 ถึง 2013 ได้ PD 12 เดือนประมาณ 4.5%</desc>
+<rect x="1" y="1" width="958" height="314" rx="16" fill="#f8fafc" stroke="#ccd7e3"/>
+<text x="28" y="42" fill="#17263b" font-size="28" font-weight="700" text-anchor="start">ประมาณ PD 12 เดือนสำหรับ Stage 1</text>
+<text x="29" y="71" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">ใช้โอกาสผิดนัดตลอดอายุ คูณสัดส่วนที่หยุดจ่ายใน 12 งวดแรกในกลุ่มที่ผิดนัดแล้ว</text>
+<rect x="28" y="101" width="248" height="158" rx="12" fill="#eaf1ff" stroke="none"/>
+<text x="152" y="136" fill="#1e4eaa" font-size="17" font-weight="700" text-anchor="middle">PD ตลอดอายุ</text>
+<text x="152" y="184" fill="#1e4eaa" font-size="36" font-weight="700" text-anchor="middle">12.8%</text>
+<text x="152" y="218" fill="#44566d" font-size="16" font-weight="400" text-anchor="middle">เฉลี่ย PD จากทุกสัญญา</text>
+<text x="152" y="241" fill="#44566d" font-size="16" font-weight="400" text-anchor="middle">ในชุด test ปี 2015</text>
+<rect x="356" y="101" width="248" height="158" rx="12" fill="#fff3df" stroke="none"/>
+<text x="480" y="136" fill="#875008" font-size="17" font-weight="700" text-anchor="middle">สัดส่วนที่หยุดจ่ายเร็ว</text>
+<text x="480" y="184" fill="#875008" font-size="36" font-weight="700" text-anchor="middle">35.4%</text>
+<text x="480" y="218" fill="#44566d" font-size="16" font-weight="400" text-anchor="middle">นับเฉพาะสัญญาที่ผิดนัดแล้ว</text>
+<text x="480" y="241" fill="#44566d" font-size="16" font-weight="400" text-anchor="middle">ในชุด train ปี 2012–2013</text>
+<rect x="684" y="101" width="248" height="158" rx="12" fill="#e5f4ec" stroke="none"/>
+<text x="808" y="136" fill="#16644e" font-size="17" font-weight="700" text-anchor="middle">PD 12 เดือนโดยประมาณ</text>
+<text x="808" y="184" fill="#16644e" font-size="36" font-weight="700" text-anchor="middle">4.5%</text>
+<text x="808" y="218" fill="#44566d" font-size="16" font-weight="400" text-anchor="middle">ใช้กับ Stage 1</text>
+<text x="808" y="241" fill="#44566d" font-size="16" font-weight="400" text-anchor="middle">ในแบบจำลอง</text>
+<text x="316" y="192" fill="#44566d" font-size="30" font-weight="700" text-anchor="middle">×</text>
+<text x="644" y="192" fill="#44566d" font-size="30" font-weight="700" text-anchor="middle">≈</text>
+<text x="480" y="290" fill="#44566d" font-size="16" font-weight="400" text-anchor="middle">ใช้เดือนที่หยุดจ่ายเป็นค่าประมาณของเดือนที่ผิดนัด</text>
+</svg>

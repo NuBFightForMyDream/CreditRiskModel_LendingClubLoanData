@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 06 Task 03 · ขั้นที่ 2: คำนวณ WoE และ IV ของ FICO ด้วยมือ" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 06 Task 03 · ขั้นที่ 2: คำนวณ WoE และ IV ของ FICO ด้วยมือ</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 03 · ขั้นที่ 2</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 06 · Data Splitting &amp; Feature Selection</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">คำนวณ WoE และ IV ของ FICO ด้วยมือ</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="154.0" width="90.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="97.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">ช่วง FICO</text>
+<rect x="52.0" y="172.0" width="90.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="52.0" y="185.0" width="90.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="52.0" y="198.0" width="90.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="145.0" y="154.0" width="66.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="178.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">good%</text>
+<rect x="145.0" y="172.0" width="66.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="145.0" y="185.0" width="66.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="145.0" y="198.0" width="66.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="214.0" y="154.0" width="66.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="247.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">bad%</text>
+<rect x="214.0" y="172.0" width="66.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="214.0" y="185.0" width="66.0" height="10.0" rx="2" fill="#fdf3e6" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="214.0" y="198.0" width="66.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">% Good กับ % Bad</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ของแต่ละช่วง</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">woe = ln(good% / bad%)</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">iv = sum((good%-bad%)/100</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">         * woe)</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">WoE ต่อช่วง</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">IV = รวมทุกช่วงเป็นเลขเดียว</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676" y1="182" x2="908" y2="182" stroke="#8a9099" stroke-width="1.2"/>
+<rect x="678.0" y="182.0" width="41.4" height="20.8" rx="2" fill="#a65f00"/>
+<rect x="724.4" y="182.0" width="41.4" height="7.8" rx="2" fill="#a65f00"/>
+<rect x="770.8" y="179.4" width="41.4" height="2.6" rx="2" fill="#2457d6"/>
+<rect x="817.2" y="169.0" width="41.4" height="13.0" rx="2" fill="#2457d6"/>
+<rect x="863.6" y="158.6" width="41.4" height="23.4" rx="2" fill="#2457d6"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">WoE เพิ่มตาม FICO</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">บวก = ปลอดภัยกว่าค่าเฉลี่ย</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ทำด้วยมือก่อน 1 ตัว จะเข้าใจว่า optbinning คำนวณอะไรให้ในขั้นถัดไป</text>
+</svg>

@@ -1,21 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="IFRS 9 แบ่งหนี้เป็น 3 ขั้น" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
-<title>IFRS 9 แบ่งหนี้เป็น 3 ขั้น</title>
-<rect x="0.5" y="0.5" width="959" height="419" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
-<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">IFRS 9 แบ่งหนี้เป็น 3 ขั้น</text>
-<g transform="translate(0 0)">
-<rect x="32" y="196" width="284" height="130" rx="14" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2"/>
-<text x="174" y="234" font-size="19" fill="#1a7f4b" font-weight="700" text-anchor="middle">Stage 1: ปกติ</text>
-<text x="174" y="264" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">ยังจ่ายตรง</text>
-<text x="174" y="294" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">เผื่อเสีย 12 เดือน</text>
-<rect x="338" y="144" width="284" height="182" rx="14" fill="#fff6e6" stroke="#a65f00" stroke-width="2"/>
-<text x="480" y="182" font-size="19" fill="#a65f00" font-weight="700" text-anchor="middle">Stage 2: เริ่มเสี่ยง</text>
-<text x="480" y="212" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">จ่ายช้า</text>
-<text x="480" y="242" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">เผื่อเสียตลอดอายุ</text>
-<rect x="644" y="92" width="284" height="234" rx="14" fill="#fdf0ef" stroke="#c62f2f" stroke-width="2"/>
-<text x="786" y="130" font-size="19" fill="#c62f2f" font-weight="700" text-anchor="middle">Stage 3: เบี้ยวแล้ว</text>
-<text x="786" y="160" font-size="17" fill="#15171a" font-weight="400" text-anchor="middle">หยุดจ่าย</text>
-<text x="786" y="190" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">เผื่อเสียตลอดอายุ, PD 100%</text>
-<rect x="32" y="344" width="896" height="52" rx="12" fill="#f3f4f6"/>
-<text x="480" y="377" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">หนี้ยิ่งเสี่ยง ยิ่งต้องกันเงินเผื่อมาก (โปรเจกต์นี้แค่จำลอง)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 358" width="960" height="358" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">ใช้สถานะการชำระจัด Stage ในแบบจำลอง ECL</title>
+<desc id="description">Stage 1 ใช้ Current และ In Grace Period และ PD 12 เดือน 4.5% Stage 2 ใช้สถานะค้าง 16 ถึง 120 วัน และ PD ตลอดอายุ 12.8% Stage 3 ใช้ Default และ Charged Off และ PD 100% กับยอดคงค้าง</desc>
+<rect x="1" y="1" width="958" height="356" rx="16" fill="#f8fafc" stroke="#ccd7e3"/>
+<text x="28" y="42" fill="#17263b" font-size="28" font-weight="700" text-anchor="start">ใช้สถานะการชำระจัด Stage ในแบบจำลอง ECL</text>
+<text x="29" y="71" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">เทียบสามเรื่องในแต่ละ Stage: สถานะที่นับ ช่วงเวลาที่เผื่อ และ PD ที่ใช้</text>
+<rect x="28" y="100" width="288" height="208" rx="12" fill="#e5f4ec" stroke="none"/>
+<text x="49" y="139" fill="#16644e" font-size="24" font-weight="700" text-anchor="start">Stage 1</text>
+<text x="49" y="172" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">Current</text>
+<text x="49" y="195" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">In Grace Period</text>
+<path d="M49 213L295 213" fill="none" stroke="#bdcbd7" stroke-width="1" stroke-linecap="round"/>
+<text x="49" y="244" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">เผื่อการผิดนัดใน 12 เดือน</text>
+<text x="49" y="283" fill="#16644e" font-size="24" font-weight="700" text-anchor="start">PD ≈ 4.5%</text>
+<rect x="336" y="100" width="288" height="208" rx="12" fill="#fff3df" stroke="none"/>
+<text x="357" y="139" fill="#875008" font-size="24" font-weight="700" text-anchor="start">Stage 2</text>
+<text x="357" y="172" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">Late (16–30 days)</text>
+<text x="357" y="195" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">Late (31–120 days)</text>
+<path d="M357 213L603 213" fill="none" stroke="#bdcbd7" stroke-width="1" stroke-linecap="round"/>
+<text x="357" y="244" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">เผื่อตลอดอายุสัญญา</text>
+<text x="357" y="283" fill="#875008" font-size="24" font-weight="700" text-anchor="start">PD ≈ 12.8%</text>
+<rect x="644" y="100" width="288" height="208" rx="12" fill="#fce8ed" stroke="none"/>
+<text x="665" y="139" fill="#9f2943" font-size="24" font-weight="700" text-anchor="start">Stage 3</text>
+<text x="665" y="172" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">Default</text>
+<text x="665" y="195" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">Charged Off</text>
+<path d="M665 213L911 213" fill="none" stroke="#bdcbd7" stroke-width="1" stroke-linecap="round"/>
+<text x="665" y="244" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">ใช้กับเงินต้นที่ยังคงค้าง</text>
+<text x="665" y="283" fill="#9f2943" font-size="24" font-weight="700" text-anchor="start">PD = 100%</text>
+<text x="480" y="337" fill="#44566d" font-size="16" font-weight="400" text-anchor="middle">ตัวเลข PD มาจากผลรอบนี้ · เกณฑ์จัด Stage ตามสถานะใช้เฉพาะการจำลองใน Step 12</text>
 </svg>

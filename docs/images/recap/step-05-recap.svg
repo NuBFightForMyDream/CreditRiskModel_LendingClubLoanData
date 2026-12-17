@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 574" width="960" height="574" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">Step 05 สร้างตัวแปรจากข้อมูลวันขอกู้</title>
+<desc id="description">เริ่มจาก loans_clean.parquet และรูปแบบที่เห็นใน Step 04 Task 1. สร้างตัวแปรภาระการกู้. หารยอดกู้ด้วยรายได้ แล้วเทียบการผ่อนกับรายได้เดือน. ผลคือ loan_to_income แยกได้ชัดกว่ายอดกู้ดิบ. กลุ่มต่ำสุดผิดนัด 10.25% → สูงสุด 16.66%. Task 2. ย่อข้อมูลประวัติเครดิต. คำนวณอายุเครดิต สัญญาณจ่ายช้า และการขอสินเชื่อ. ผลคือ fico_mid รวม FICO สองขอบเป็นค่าเดียว. ได้ credit_age_months และ recent_inquiries ด้วย. Task 3. จัดกลุ่มงาน บ้าน และวัตถุประสงค์. รวม purpose ที่พบน้อย และเก็บอายุงานที่ไม่ทราบแยกไว้. ผลคือ purpose_group ห่าง 11.98 จุดเปอร์เซ็นต์. ช่วงที่นำมาเทียบมีอัตราผิดนัด 10.00%–21.98%. Task 4. ตรวจผลและทำทะเบียนตัวแปร. เทียบกลุ่มบนปี 2012–2013 แล้วเก็บข้อมูลครบทุกปี. ผลคือ สร้าง 12 ตัวแปร · loans_features.parquet. อัตรายอดกู้และอัตราค่างวดจัดอันดับเหมือนกัน. Step 06 ใช้ loans_features.parquet แบ่งชุดตามปีและคัดตัวแปรที่ซ้ำกัน</desc>
+<rect x="1" y="1" width="958" height="572" rx="18" fill="#f8fafc" stroke="#d1dce8"/>
+<rect x="29" y="27" width="60" height="54" rx="11" fill="#12674f" stroke="none"/>
+<text x="59" y="62" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle">05</text>
+<text x="107" y="62" font-size="29" fill="#17263b" font-weight="700" text-anchor="start">สร้างตัวแปรจากข้อมูลวันขอกู้</text>
+<rect x="29" y="96" width="902" height="38" rx="8" fill="#e6f4ee" stroke="none"/>
+<text x="46" y="121" font-size="17" fill="#12674f" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<text x="121" y="121" font-size="17" fill="#17263b" font-weight="400" text-anchor="start">loans_clean.parquet และรูปแบบที่เห็นใน Step 04</text>
+<text x="96" y="162" font-size="16" fill="#425670" font-weight="700" text-anchor="start">ทำอะไร</text>
+<text x="548" y="162" font-size="16" fill="#12674f" font-weight="700" text-anchor="start">ผลที่ได้จากขั้นนี้</text>
+<path d="M53 230V276m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="212" r="16" fill="#12674f"/>
+<text x="53" y="218" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<rect x="81" y="175" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="175" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 212H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="205" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">สร้างตัวแปรภาระการกู้</text>
+<text x="96" y="231" font-size="16" fill="#425670" font-weight="400" text-anchor="start">หารยอดกู้ด้วยรายได้ แล้วเทียบการผ่อนกับรายได้เดือน</text>
+<text x="548" y="205" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">loan_to_income แยกได้ชัดกว่ายอดกู้ดิบ</text>
+<text x="548" y="231" font-size="16" fill="#425670" font-weight="400" text-anchor="start">กลุ่มต่ำสุดผิดนัด 10.25% → สูงสุด 16.66%</text>
+<path d="M53 318V364m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="300" r="16" fill="#12674f"/>
+<text x="53" y="306" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<rect x="81" y="263" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="263" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 300H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="293" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">ย่อข้อมูลประวัติเครดิต</text>
+<text x="96" y="319" font-size="16" fill="#425670" font-weight="400" text-anchor="start">คำนวณอายุเครดิต สัญญาณจ่ายช้า และการขอสินเชื่อ</text>
+<text x="548" y="293" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">fico_mid รวม FICO สองขอบเป็นค่าเดียว</text>
+<text x="548" y="319" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ได้ credit_age_months และ recent_inquiries ด้วย</text>
+<path d="M53 406V452m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="388" r="16" fill="#12674f"/>
+<text x="53" y="394" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<rect x="81" y="351" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="351" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 388H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="381" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">จัดกลุ่มงาน บ้าน และวัตถุประสงค์</text>
+<text x="96" y="407" font-size="16" fill="#425670" font-weight="400" text-anchor="start">รวม purpose ที่พบน้อย และเก็บอายุงานที่ไม่ทราบแยกไว้</text>
+<text x="548" y="381" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">purpose_group ห่าง 11.98 จุดเปอร์เซ็นต์</text>
+<text x="548" y="407" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ช่วงที่นำมาเทียบมีอัตราผิดนัด 10.00%–21.98%</text>
+<circle cx="53" cy="476" r="16" fill="#12674f"/>
+<text x="53" y="482" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<rect x="81" y="439" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="439" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 476H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="469" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">ตรวจผลและทำทะเบียนตัวแปร</text>
+<text x="96" y="495" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เทียบกลุ่มบนปี 2012–2013 แล้วเก็บข้อมูลครบทุกปี</text>
+<text x="548" y="469" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">สร้าง 12 ตัวแปร · loans_features.parquet</text>
+<text x="548" y="495" font-size="16" fill="#425670" font-weight="400" text-anchor="start">อัตรายอดกู้และอัตราค่างวดจัดอันดับเหมือนกัน</text>
+<rect x="29" y="526" width="902" height="33" rx="8" fill="#17263b" stroke="none"/>
+<text x="46" y="548" font-size="15" fill="#ffffff" font-weight="700" text-anchor="start">ส่งต่อ</text>
+<text x="110" y="548" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">Step 06 ใช้ loans_features.parquet แบ่งชุดตามปีและคัดตัวแปรที่ซ้ำกัน</text>
+</svg>

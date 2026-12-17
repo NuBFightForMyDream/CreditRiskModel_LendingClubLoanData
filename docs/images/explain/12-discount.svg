@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="ECL วันนี้ กับ ECL ตอนเบี้ยว: กันเงินไว้วันนี้ 522 ดอลลาร์ ได้ดอก 12% ต่อปี ผ่านไป 1 ปีเป็น 585 ดอลลาร์ ผ่านไป 1.5 ปี วันที่ลูกค้าเบี้ยว เป็น 619 ดอลลาร์ พอดีกับเงินที่เสีย" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>ECL วันนี้ กับ ECL ตอนเบี้ยว</title>
+<rect x="0.5" y="0.5" width="959" height="439" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ECL วันนี้ กับ ECL ตอนเบี้ยว: เงินก้อนเดียวกัน คนละเวลา</text>
+<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<text x="32" y="82" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">กันเงินไว้วันนี้ แล้วปล่อยให้งอกดอก 12% ต่อปี จนถึงวันที่ลูกค้าเบี้ยว</text>
+<g transform="translate(0 0)">
+<line x1="100" y1="290" x2="860" y2="290" stroke="#d8dade" stroke-width="2"/>
+<rect x="140" y="147" width="120" height="143" rx="5" fill="#2457d6"/>
+<text x="200" y="137" font-size="22" fill="#2457d6" font-weight="700" text-anchor="middle">$522</text>
+<text x="200" y="318" font-size="18" fill="#15171a" font-weight="700" text-anchor="middle">วันนี้</text>
+<text x="200" y="342" font-size="15" fill="#2457d6" font-weight="600" text-anchor="middle">ecl_today · ต้องกันไว้เท่านี้</text>
+<rect x="420" y="129" width="120" height="161" rx="5" fill="#b4b9c0"/>
+<text x="480" y="119" font-size="22" fill="#5b6068" font-weight="700" text-anchor="middle">$585</text>
+<text x="480" y="318" font-size="18" fill="#15171a" font-weight="700" text-anchor="middle">ผ่านไป 1 ปี</text>
+<text x="480" y="342" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">522 × 1.12</text>
+<rect x="700" y="120" width="120" height="170" rx="5" fill="#c62f2f"/>
+<text x="760" y="110" font-size="22" fill="#c62f2f" font-weight="700" text-anchor="middle">$619</text>
+<text x="760" y="318" font-size="18" fill="#15171a" font-weight="700" text-anchor="middle">ผ่านไป 1.5 ปี</text>
+<text x="760" y="342" font-size="15" fill="#c62f2f" font-weight="600" text-anchor="middle">ecl · วันที่ลูกค้าเบี้ยว</text>
+<line x1="274" y1="215" x2="396" y2="215" stroke="#1a7f4b" stroke-width="3"/>
+<path d="M406 215 L392 207 L392 223 Z" fill="#1a7f4b"/>
+<text x="340" y="203" font-size="16" fill="#1a7f4b" font-weight="700" text-anchor="middle">+ ดอก 12%</text>
+<line x1="554" y1="205" x2="676" y2="205" stroke="#1a7f4b" stroke-width="3"/>
+<path d="M686 205 L672 197 L672 213 Z" fill="#1a7f4b"/>
+<text x="620" y="193" font-size="16" fill="#1a7f4b" font-weight="700" text-anchor="middle">+ ดอกอีกครึ่งปี</text>
+<rect x="32" y="364" width="896" height="56" rx="12" fill="#f3f4f6"/>
+<text x="480" y="398" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">ยอดเสียไม่ได้ลดลง: เสีย $619 ในอีก 1.5 ปี มีค่าเท่ากับ $522 วันนี้ = 619 ÷ 1.12^1.5</text>
+</g>
+</svg>

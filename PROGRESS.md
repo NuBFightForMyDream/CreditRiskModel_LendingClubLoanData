@@ -49,13 +49,13 @@ Tick a step when every "เสร็จเมื่อ" (done when) box in its n
 
 ## Phase 03: Financial Risk Modeling
 
-- [ ] **[Step 10: Loss Given Default Modeling](notebooks/03_financial_risk_modeling/10_lgd_modeling.ipynb)**
-  - [ ] LGD table with documented method
-- [ ] **[Step 11: Exposure at Default Estimation](notebooks/03_financial_risk_modeling/11_ead_estimation.ipynb)**
-  - [ ] EAD table with documented method
-- [ ] **[Step 12: Expected Credit Loss Calculation](notebooks/03_financial_risk_modeling/12_ecl_calculation.ipynb)**
-  - [ ] ECL table
-  - [ ] ECL assumptions document
+- [x] **[Step 10: Loss Given Default Modeling](notebooks/03_financial_risk_modeling/10_lgd_modeling.ipynb)**
+  - [x] LGD table with documented method
+- [x] **[Step 11: Exposure at Default Estimation](notebooks/03_financial_risk_modeling/11_ead_estimation.ipynb)**
+  - [x] EAD table with documented method
+- [x] **[Step 12: Expected Credit Loss Calculation](notebooks/03_financial_risk_modeling/12_ecl_calculation.ipynb)**
+  - [x] ECL table
+  - [x] ECL assumptions document
 
 ## Phase 04: Business & Portfolio Strategy
 

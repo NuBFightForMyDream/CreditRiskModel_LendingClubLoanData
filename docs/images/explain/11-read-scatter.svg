@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 636" width="960" height="636" role="img" aria-label="จุดอยู่ตรงไหนของเส้น แปลว่าอะไร?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>จุดอยู่ตรงไหนของเส้น แปลว่าอะไร?</title>
+<rect x="0.5" y="0.5" width="959" height="635" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
+<text x="32.0" y="52.0" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">จุดอยู่ตรงไหนของเส้น แปลว่าอะไร?</text>
+<text x="928.0" y="50.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
+<path d="M96 492L96 120L468 120Z" fill="#c62f2f" fill-opacity=".08"/>
+<path d="M96 492L468 492L468 120Z" fill="#1a7f4b" fill-opacity=".08"/>
+<text x="116.0" y="160.0" font-size="20" fill="#c62f2f" font-weight="700" text-anchor="start">เหนือเส้น</text>
+<text x="452.0" y="464.0" font-size="20" fill="#1a7f4b" font-weight="700" text-anchor="end">ใต้เส้น</text>
+<line x1="96.0" y1="492.0" x2="468.0" y2="120.0" stroke="#2457d6" stroke-width="3" stroke-linecap="round" stroke-dasharray="9 8"/>
+<line x1="96.0" y1="120.0" x2="96.0" y2="492.0" stroke="#8a9099" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="96.0" y1="492.0" x2="468.0" y2="492.0" stroke="#8a9099" stroke-width="2.5" stroke-linecap="round"/>
+<text x="96.0" y="106.0" font-size="16" fill="#5b6068" font-weight="600" text-anchor="start">หนี้ที่ค้างจริง ↑</text>
+<text x="468.0" y="542.0" font-size="16" fill="#5b6068" font-weight="600" text-anchor="end">หนี้ที่ควรค้างตามตาราง →</text>
+<line x1="344.0" y1="335.5" x2="344.0" y2="492.0" stroke="#b9bec6" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 5"/>
+<text x="344.0" y="516.0" font-size="15" fill="#5b6068" font-weight="400" text-anchor="middle">$8,000</text>
+<line x1="344.0" y1="166.5" x2="344.0" y2="244.0" stroke="#c62f2f" stroke-width="3" stroke-linecap="round"/>
+<line x1="344.0" y1="244.0" x2="344.0" y2="321.5" stroke="#1a7f4b" stroke-width="3" stroke-linecap="round"/>
+<text x="330.0" y="209.2" font-size="16" fill="#c62f2f" font-weight="700" text-anchor="end">+$2,500</text>
+<text x="358.0" y="290.8" font-size="16" fill="#1a7f4b" font-weight="700" text-anchor="start">−$2,500</text>
+<circle cx="344.0" cy="166.5" r="14" fill="#c62f2f" stroke="#fff" stroke-width="2"/>
+<text x="344.0" y="172.0" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">A</text>
+<circle cx="344.0" cy="244.0" r="14" fill="#2457d6" stroke="#fff" stroke-width="2"/>
+<text x="344.0" y="249.5" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">B</text>
+<circle cx="344.0" cy="321.5" r="14" fill="#1a7f4b" stroke="#fff" stroke-width="2"/>
+<text x="344.0" y="327.0" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">C</text>
+<rect x="508" y="120" width="420" height="116" rx="12" fill="#c62f2f" fill-opacity=".07"/>
+<circle cx="540" cy="153" r="15" fill="#c62f2f"/>
+<text x="540.0" y="159.0" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">A</text>
+<text x="568.0" y="160.0" font-size="19" fill="#c62f2f" font-weight="700" text-anchor="start">เหนือเส้น = ค้างมากกว่าตาราง</text>
+<text x="568.0" y="190.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">ควรค้าง $8,000 แต่ค้างจริง $10,500</text>
+<text x="568.0" y="217.0" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">อาจข้ามงวด หรือจ่ายไม่ครบ</text>
+<rect x="508" y="248" width="420" height="116" rx="12" fill="#2457d6" fill-opacity=".07"/>
+<circle cx="540" cy="281" r="15" fill="#2457d6"/>
+<text x="540.0" y="287.0" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">B</text>
+<text x="568.0" y="288.0" font-size="19" fill="#2457d6" font-weight="700" text-anchor="start">บนเส้น = ค้างตรงตามตาราง</text>
+<text x="568.0" y="318.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">ควรค้าง $8,000 ค้างจริง $8,000</text>
+<text x="568.0" y="345.0" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">ยอดคงค้างตรงกับตาราง ณ งวดที่วัด</text>
+<rect x="508" y="376" width="420" height="116" rx="12" fill="#1a7f4b" fill-opacity=".07"/>
+<circle cx="540" cy="409" r="15" fill="#1a7f4b"/>
+<text x="540.0" y="415.0" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">C</text>
+<text x="568.0" y="416.0" font-size="19" fill="#1a7f4b" font-weight="700" text-anchor="start">ใต้เส้น = ค้างน้อยกว่าตาราง</text>
+<text x="568.0" y="446.0" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">ควรค้าง $8,000 แต่ค้างจริง $5,500</text>
+<text x="568.0" y="473.0" font-size="16" fill="#5b6068" font-weight="400" text-anchor="start">อาจเคยจ่ายเกิน หรือโปะ</text>
+<rect x="32" y="568" width="896" height="52" rx="12" fill="#f3f4f6"/>
+<text x="480.0" y="601.0" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">ดูระยะห่างจากเส้นประในแนวตั้ง ยิ่งไกลเส้น ยิ่งต่างจากตารางผ่อน</text>
+</svg>

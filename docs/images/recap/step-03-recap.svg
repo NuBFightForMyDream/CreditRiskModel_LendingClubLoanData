@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 662" width="960" height="662" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">Step 03 ทำความสะอาดและสร้างตัวแปรเป้าหมาย</title>
+<desc id="description">เริ่มจาก loans_raw.parquet และขอบเขตที่เลือกจาก Step 02 Task 1. กรองตามขอบเขต. ตัดแถวสรุป แล้วเก็บสัญญา 36 เดือน ปี 2012–2015. ผลคือ เหลือ 589,396 สัญญารายบุคคล. หลังกรองประเภทผู้กู้ Individual. Task 2. สร้าง default_flag. Fully Paid → 0 · Default หรือ Charged Off → 1. ผลคือ เหลือ 589,249 สัญญาที่รู้ผล. ตัด 147 สัญญาที่ยังไม่รู้ผล · ปี 2015 ผิดนัด 14.9%. Task 3. จัดรูปแบบตัวเลข วันที่ และหมวดหมู่. แปลง term และวันที่ แล้วรวมหมวด home_ownership. ผลคือ เหลือ home_ownership 4 กลุ่ม. จำนวนสัญญาคงเดิมหลังจัดรูปแบบ. Task 4. ตรวจช่องว่างและค่าผิดปกติ. เช็กความหมายของค่าว่างก่อนตัดสินใจแก้. ผลคือ พบ revol_util &gt; 100% จำนวน 2,203 ราย. เก็บไว้เพราะเป็นค่าที่เกิดขึ้นได้. Task 5. แยกข้อมูลทำนายออกจากผลชำระ. เก็บ id ไว้เชื่อมสองไฟล์เมื่อจำเป็น. ผลคือ loans_clean.parquet. loans_outcomes.parquet. Step 04–05 ใช้ไฟล์ clean · ขั้นที่ต้องดูผลชำระหรือเงินที่เสียให้เชื่อมไฟล์ outcomes ผ่าน id</desc>
+<rect x="1" y="1" width="958" height="660" rx="18" fill="#f8fafc" stroke="#d1dce8"/>
+<rect x="29" y="27" width="60" height="54" rx="11" fill="#12674f" stroke="none"/>
+<text x="59" y="62" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle">03</text>
+<text x="107" y="62" font-size="29" fill="#17263b" font-weight="700" text-anchor="start">ทำความสะอาดและสร้างตัวแปรเป้าหมาย</text>
+<rect x="29" y="96" width="902" height="38" rx="8" fill="#e6f4ee" stroke="none"/>
+<text x="46" y="121" font-size="17" fill="#12674f" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<text x="121" y="121" font-size="17" fill="#17263b" font-weight="400" text-anchor="start">loans_raw.parquet และขอบเขตที่เลือกจาก Step 02</text>
+<text x="96" y="162" font-size="16" fill="#425670" font-weight="700" text-anchor="start">ทำอะไร</text>
+<text x="548" y="162" font-size="16" fill="#12674f" font-weight="700" text-anchor="start">ผลที่ได้จากขั้นนี้</text>
+<path d="M53 230V276m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="212" r="16" fill="#12674f"/>
+<text x="53" y="218" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<rect x="81" y="175" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="175" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 212H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="205" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">กรองตามขอบเขต</text>
+<text x="96" y="231" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ตัดแถวสรุป แล้วเก็บสัญญา 36 เดือน ปี 2012–2015</text>
+<text x="548" y="205" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">เหลือ 589,396 สัญญารายบุคคล</text>
+<text x="548" y="231" font-size="16" fill="#425670" font-weight="400" text-anchor="start">หลังกรองประเภทผู้กู้ Individual</text>
+<path d="M53 318V364m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="300" r="16" fill="#12674f"/>
+<text x="53" y="306" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<rect x="81" y="263" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="263" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 300H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="293" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">สร้าง default_flag</text>
+<text x="96" y="319" font-size="16" fill="#425670" font-weight="400" text-anchor="start">Fully Paid → 0 · Default หรือ Charged Off → 1</text>
+<text x="548" y="293" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">เหลือ 589,249 สัญญาที่รู้ผล</text>
+<text x="548" y="319" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ตัด 147 สัญญาที่ยังไม่รู้ผล · ปี 2015 ผิดนัด 14.9%</text>
+<path d="M53 406V452m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="388" r="16" fill="#12674f"/>
+<text x="53" y="394" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<rect x="81" y="351" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="351" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 388H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="381" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">จัดรูปแบบตัวเลข วันที่ และหมวดหมู่</text>
+<text x="96" y="407" font-size="16" fill="#425670" font-weight="400" text-anchor="start">แปลง term และวันที่ แล้วรวมหมวด home_ownership</text>
+<text x="548" y="381" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">เหลือ home_ownership 4 กลุ่ม</text>
+<text x="548" y="407" font-size="16" fill="#425670" font-weight="400" text-anchor="start">จำนวนสัญญาคงเดิมหลังจัดรูปแบบ</text>
+<path d="M53 494V540m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="476" r="16" fill="#12674f"/>
+<text x="53" y="482" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<rect x="81" y="439" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="439" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 476H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="469" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">ตรวจช่องว่างและค่าผิดปกติ</text>
+<text x="96" y="495" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เช็กความหมายของค่าว่างก่อนตัดสินใจแก้</text>
+<text x="548" y="469" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">พบ revol_util &gt; 100% จำนวน 2,203 ราย</text>
+<text x="548" y="495" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เก็บไว้เพราะเป็นค่าที่เกิดขึ้นได้</text>
+<circle cx="53" cy="564" r="16" fill="#12674f"/>
+<text x="53" y="570" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<rect x="81" y="527" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="527" width="399" height="75" rx="10" fill="#e6f4ee" stroke="none"/>
+<path d="M501 564H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="557" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">แยกข้อมูลทำนายออกจากผลชำระ</text>
+<text x="96" y="583" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เก็บ id ไว้เชื่อมสองไฟล์เมื่อจำเป็น</text>
+<text x="548" y="557" font-size="18" fill="#12674f" font-weight="700" text-anchor="start">loans_clean.parquet</text>
+<text x="548" y="583" font-size="16" fill="#425670" font-weight="400" text-anchor="start">loans_outcomes.parquet</text>
+<rect x="29" y="614" width="902" height="33" rx="8" fill="#17263b" stroke="none"/>
+<text x="46" y="636" font-size="15" fill="#ffffff" font-weight="700" text-anchor="start">ส่งต่อ</text>
+<text x="110" y="636" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">Step 04–05 ใช้ไฟล์ clean · ขั้นที่ต้องดูผลชำระหรือเงินที่เสียให้เชื่อมไฟล์ outcomes ผ่าน id</text>
+</svg>

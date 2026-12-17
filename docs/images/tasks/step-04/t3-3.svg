@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 04 Task 03 · ขั้นที่ 3: หาคู่ feature ที่สัมพันธ์กันเกิน 0.7" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 04 Task 03 · ขั้นที่ 3: หาคู่ feature ที่สัมพันธ์กันเกิน 0.7</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 03 · ขั้นที่ 3</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 04 · Exploratory Data Analysis</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">หาคู่ feature ที่สัมพันธ์กันเกิน 0.7</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="156.0" width="83.0" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="93.5" y="172.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">fico_low</text>
+<rect x="141.0" y="156.0" width="90.6" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="186.3" y="172.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">fico_high</text>
+<rect x="52.0" y="186.0" width="75.4" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="89.7" y="202.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">pub_rec</text>
+<rect x="133.4" y="186.0" width="83.0" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="174.9" y="202.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">bankrupt</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">คอลัมน์ตัวเลขทั้งหมด</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ที่มีค่ามากกว่า 1 แบบ</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">corr = df.corr()</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">corr.where(np.triu(...,k=1))</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">  .stack() &gt; 0.7</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ใช้แค่ครึ่งบนของตาราง</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ไม่นับคู่ซ้ำและตัวเอง</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<rect x="736.0" y="153.0" width="20.0" height="10.0" rx="2" fill="#2457d6"/>
+<rect x="758.0" y="153.0" width="20.0" height="10.0" rx="2" fill="#d98a1c"/>
+<rect x="780.0" y="153.0" width="20.0" height="10.0" rx="2" fill="#8da6ea"/>
+<rect x="802.0" y="153.0" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="824.0" y="153.0" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="736.0" y="164.5" width="20.0" height="10.0" rx="2" fill="#d98a1c"/>
+<rect x="758.0" y="164.5" width="20.0" height="10.0" rx="2" fill="#2457d6"/>
+<rect x="780.0" y="164.5" width="20.0" height="10.0" rx="2" fill="#8da6ea"/>
+<rect x="802.0" y="164.5" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="824.0" y="164.5" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="736.0" y="176.0" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="758.0" y="176.0" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="780.0" y="176.0" width="20.0" height="10.0" rx="2" fill="#2457d6"/>
+<rect x="802.0" y="176.0" width="20.0" height="10.0" rx="2" fill="#d98a1c"/>
+<rect x="824.0" y="176.0" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="736.0" y="187.5" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="758.0" y="187.5" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="780.0" y="187.5" width="20.0" height="10.0" rx="2" fill="#d98a1c"/>
+<rect x="802.0" y="187.5" width="20.0" height="10.0" rx="2" fill="#2457d6"/>
+<rect x="824.0" y="187.5" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="736.0" y="199.0" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="758.0" y="199.0" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="780.0" y="199.0" width="20.0" height="10.0" rx="2" fill="#8da6ea"/>
+<rect x="802.0" y="199.0" width="20.0" height="10.0" rx="2" fill="#eef1f8"/>
+<rect x="824.0" y="199.0" width="20.0" height="10.0" rx="2" fill="#2457d6"/>
+<text x="730.0" y="162.0" font-size="9.5" fill="#5b6068" font-weight="500" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">fico_lo</text>
+<text x="730.0" y="173.5" font-size="9.5" fill="#5b6068" font-weight="500" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">fico_hi</text>
+<text x="730.0" y="185.0" font-size="9.5" fill="#5b6068" font-weight="500" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">pub_rec</text>
+<text x="730.0" y="196.5" font-size="9.5" fill="#5b6068" font-weight="500" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">bankr</text>
+<text x="730.0" y="208.0" font-size="9.5" fill="#5b6068" font-weight="500" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">dti</text>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">รายชื่อคู่ที่ซ้ำกัน</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ส่งไปตัดสินใจใน Step 06</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">2 feature ที่บอกเรื่องเดียวกัน ทำให้ค่าน้ำหนักในโมเดลไม่นิ่ง</text>
+</svg>

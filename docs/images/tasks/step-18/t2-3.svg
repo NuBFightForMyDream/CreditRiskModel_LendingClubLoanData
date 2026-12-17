@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 18 Task 02 · ขั้นที่ 3: หา PSI แต่ละไตรมาสเทียบกับ train" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 18 Task 02 · ขั้นที่ 3: หา PSI แต่ละไตรมาสเทียบกับ train</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 02 · ขั้นที่ 3</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 18 · Model Monitoring</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">หา PSI แต่ละไตรมาสเทียบกับ train</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="156.0" width="57.8" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="80.9" y="172.5" font-size="13" fill="#15171a" font-weight="600" text-anchor="middle">score</text>
+<rect x="115.8" y="156.0" width="122.1" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="176.8" y="172.5" font-size="13" fill="#15171a" font-weight="600" text-anchor="middle">woe ต่อ feature</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ของแต่ละไตรมาส</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">for q, g in groupby(quarter):</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">  psi(train_score, g.score)</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">assert psi(train, train) == 0</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">PSI คะแนน + ราย feature</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">เช็ก train เทียบตัวเองได้ 0</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676" y1="210" x2="908" y2="210" stroke="#8a9099" stroke-width="1.2"/>
+<rect x="678.0" y="207.3" width="28.1" height="2.7" rx="2" fill="#1a7f4b"/>
+<rect x="711.1" y="206.2" width="28.1" height="3.8" rx="2" fill="#1a7f4b"/>
+<rect x="744.3" y="205.1" width="28.1" height="4.9" rx="2" fill="#1a7f4b"/>
+<rect x="777.4" y="203.5" width="28.1" height="6.5" rx="2" fill="#d98a1c"/>
+<rect x="810.6" y="201.9" width="28.1" height="8.1" rx="2" fill="#d98a1c"/>
+<rect x="843.7" y="198.1" width="28.1" height="11.9" rx="2" fill="#d98a1c"/>
+<rect x="876.9" y="194.9" width="28.1" height="15.1" rx="2" fill="#c62f2f"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">สีตามเกณฑ์ไฟจราจร</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">+ feature ที่เปลี่ยนมากสุด</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">drift เป็นสัญญาณที่รู้ได้ทันที ไม่ต้องรอผล</text>
+</svg>

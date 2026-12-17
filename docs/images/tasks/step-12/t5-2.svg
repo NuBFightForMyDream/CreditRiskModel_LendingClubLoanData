@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 464" width="1024" height="464"
+     role="img" aria-labelledby="title description"
+     font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+  <title id="title">จาก 3 สถานการณ์เศรษฐกิจเป็น ECL ถ่วงน้ำหนัก</title>
+  <desc id="description">ตัวอย่างจำลองจากชุดทดสอบปี 2015 หน่วยล้านดอลลาร์ กรณีดีคูณ PD ด้วย 0.8 ได้ ECL หลังคิดลด 154.02 ถ่วงน้ำหนัก 20% เหลือ 30.80 กรณีปกติคูณ PD ด้วย 1.0 ได้ ECL 192.53 ถ่วงน้ำหนัก 60% เหลือ 115.52 กรณีแย่คูณ PD ด้วย 1.5 ได้ ECL 288.79 ถ่วงน้ำหนัก 20% เหลือ 57.76 รวมเป็น 204.08 ล้านดอลลาร์ สูงกว่ากรณีปกติ 6%</desc>
+
+  <rect x="1" y="1" width="1022" height="462" rx="18" fill="#f8fafc" stroke="#ccd7e3" stroke-width="2"/>
+  <text x="34" y="51" fill="#17263b" font-size="29" font-weight="700">จาก 3 สถานการณ์เศรษฐกิจเป็น ECL ถ่วงน้ำหนัก</text>
+  <text x="35" y="82" fill="#44566d" font-size="17">ชุดทดสอบปี 2015 · ECL หลังคิดลด · หน่วยล้านดอลลาร์</text>
+
+  <g transform="translate(34 109)">
+    <rect width="302" height="237" rx="14" fill="#e7f4ee" stroke="#c3e3d4"/>
+    <text x="20" y="37" fill="#16644e" font-size="22" font-weight="700">เศรษฐกิจดี</text>
+    <text x="20" y="70" fill="#334a41" font-size="17">ปรับ PD × 0.8</text>
+    <text x="20" y="110" fill="#334a41" font-size="16">ECL ของกรณีนี้</text>
+    <text x="280" y="110" fill="#17263b" font-size="23" font-weight="700" text-anchor="end">$154.02</text>
+    <text x="20" y="147" fill="#334a41" font-size="16">คูณน้ำหนัก</text>
+    <text x="280" y="147" fill="#16644e" font-size="21" font-weight="700" text-anchor="end">× 20%</text>
+    <path d="M20 165H282" stroke="#b9d4c9"/>
+    <text x="20" y="208" fill="#334a41" font-size="16">ส่วนที่นำไปรวม</text>
+    <text x="280" y="208" fill="#16644e" font-size="27" font-weight="700" text-anchor="end">$30.80</text>
+  </g>
+
+  <g transform="translate(361 109)">
+    <rect width="302" height="237" rx="14" fill="#eaf1ff" stroke="#cbdafa"/>
+    <text x="20" y="37" fill="#214f9d" font-size="22" font-weight="700">เศรษฐกิจปกติ</text>
+    <text x="20" y="70" fill="#3d4b66" font-size="17">คง PD เดิม × 1.0</text>
+    <text x="20" y="110" fill="#3d4b66" font-size="16">ECL ของกรณีนี้</text>
+    <text x="280" y="110" fill="#17263b" font-size="23" font-weight="700" text-anchor="end">$192.53</text>
+    <text x="20" y="147" fill="#3d4b66" font-size="16">คูณน้ำหนัก</text>
+    <text x="280" y="147" fill="#214f9d" font-size="21" font-weight="700" text-anchor="end">× 60%</text>
+    <path d="M20 165H282" stroke="#bac9e6"/>
+    <text x="20" y="208" fill="#3d4b66" font-size="16">ส่วนที่นำไปรวม</text>
+    <text x="280" y="208" fill="#214f9d" font-size="27" font-weight="700" text-anchor="end">$115.52</text>
+  </g>
+
+  <g transform="translate(688 109)">
+    <rect width="302" height="237" rx="14" fill="#fbeaf0" stroke="#f0ced9"/>
+    <text x="20" y="37" fill="#992e49" font-size="22" font-weight="700">เศรษฐกิจแย่</text>
+    <text x="20" y="70" fill="#5e414b" font-size="17">ปรับ PD × 1.5</text>
+    <text x="20" y="110" fill="#5e414b" font-size="16">ECL ของกรณีนี้</text>
+    <text x="280" y="110" fill="#17263b" font-size="23" font-weight="700" text-anchor="end">$288.79</text>
+    <text x="20" y="147" fill="#5e414b" font-size="16">คูณน้ำหนัก</text>
+    <text x="280" y="147" fill="#992e49" font-size="21" font-weight="700" text-anchor="end">× 20%</text>
+    <path d="M20 165H282" stroke="#dfbdc9"/>
+    <text x="20" y="208" fill="#5e414b" font-size="16">ส่วนที่นำไปรวม</text>
+    <text x="280" y="208" fill="#992e49" font-size="27" font-weight="700" text-anchor="end">$57.76</text>
+  </g>
+
+  <g fill="none" stroke="#72839b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M185 347V357H839V347M512 347V373M505 367L512 374L519 367"/>
+  </g>
+  <rect x="34" y="380" width="956" height="59" rx="12" fill="#17263b"/>
+  <text x="53" y="415" fill="#ffffff" font-size="20" font-weight="700">ECL ถ่วงน้ำหนัก</text>
+  <text x="230" y="416" fill="#ffffff" font-size="23" font-weight="700">$30.80 + $115.52 + $57.76 = $204.08 ล้าน</text>
+  <text x="971" y="416" fill="#deebff" font-size="16" text-anchor="end">สูงกว่ากรณีปกติ 6.0%</text>
+</svg>

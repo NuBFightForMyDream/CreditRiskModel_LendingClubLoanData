@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Calibrator ปรับ % ของโมเดลให้ใกล้อัตราเบี้ยวจริง โดยลำดับความเสี่ยงไม่เปลี่ยน" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Calibrator ปรับ % ของโมเดลให้ใกล้อัตราเบี้ยวจริง โดยลำดับความเสี่ยงไม่เปลี่ยน</title>
+<rect x="0.5" y="0.5" width="959" height="439" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<text x="32" y="52" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">Calibrator: ปรับ % ให้ตรงกับที่เบี้ยวจริง</text>
+<rect x="32" y="74" width="14" height="14" rx="3" fill="#2457d6"/>
+<text x="54" y="87" font-size="15" fill="#15171a" font-weight="400" text-anchor="start">PD ที่โมเดลบอก</text>
+<rect x="190" y="74" width="14" height="14" rx="3" fill="#8a9099"/>
+<text x="212" y="87" font-size="15" fill="#15171a" font-weight="400" text-anchor="start">ที่เบี้ยวจริง</text>
+
+<!-- left panel: before -->
+<rect x="32" y="104" width="380" height="264" rx="14" fill="#f4f5f6"/>
+<circle cx="66" cy="138" r="14" fill="#c62f2f"/><path d="M61.2 133.2L70.8 142.8M70.8 133.2L61.2 142.8" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="92" y="145" font-size="19" fill="#15171a" font-weight="700" text-anchor="start">ก่อนปรับ: บอกต่ำไป</text>
+<text x="92" y="170" font-size="15" fill="#5b6068" font-weight="400" text-anchor="start">เอาไปคิดเงิน จะเผื่อเงินไว้น้อยไป</text>
+<line x1="62" y1="330" x2="382" y2="330" stroke="#8a9099" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="77" y="304" width="34" height="26" rx="4" fill="#2457d6"/>
+<text x="94" y="296" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">5%</text>
+<rect x="115" y="298.8" width="34" height="31.2" rx="4" fill="#8a9099"/>
+<text x="132" y="290.8" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">6%</text>
+<rect x="184" y="272.8" width="34" height="57.2" rx="4" fill="#2457d6"/>
+<text x="201" y="264.8" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">11%</text>
+<rect x="222" y="257.2" width="34" height="72.8" rx="4" fill="#8a9099"/>
+<text x="239" y="249.2" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">14%</text>
+<rect x="291" y="226" width="34" height="104" rx="4" fill="#2457d6"/>
+<text x="308" y="218" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">20%</text>
+<rect x="329" y="200" width="34" height="130" rx="4" fill="#8a9099"/>
+<text x="346" y="192" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">25%</text>
+<text x="113" y="352" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="middle">เสี่ยงต่ำ</text>
+<text x="220" y="352" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="middle">เสี่ยงกลาง</text>
+<text x="327" y="352" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="middle">เสี่ยงสูง</text>
+
+<!-- middle: the calibrator -->
+<text x="480" y="222" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">calibrator</text>
+<line x1="432" y1="238" x2="520" y2="238" stroke="#15171a" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M512 230L524 238L512 246" fill="none" stroke="#15171a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="264" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="middle">ปรับ % ขึ้น</text>
+
+<!-- right panel: after -->
+<rect x="548" y="104" width="380" height="264" rx="14" fill="#f4f5f6"/>
+<circle cx="582" cy="138" r="14" fill="#1a7f4b"/><path d="M576.1 138.4L580.6 143.0L588.4 133.5" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="608" y="145" font-size="19" fill="#15171a" font-weight="700" text-anchor="start">หลังปรับ: ใกล้ของจริง</text>
+<text x="608" y="170" font-size="15" fill="#5b6068" font-weight="400" text-anchor="start">เอาไปคูณเป็นเงินได้</text>
+<line x1="578" y1="330" x2="898" y2="330" stroke="#8a9099" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="593" y="298.8" width="34" height="31.2" rx="4" fill="#2457d6"/>
+<text x="610" y="290.8" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">6%</text>
+<rect x="631" y="298.8" width="34" height="31.2" rx="4" fill="#8a9099"/>
+<text x="648" y="290.8" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">6%</text>
+<rect x="700" y="257.2" width="34" height="72.8" rx="4" fill="#2457d6"/>
+<text x="717" y="249.2" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">14%</text>
+<rect x="738" y="257.2" width="34" height="72.8" rx="4" fill="#8a9099"/>
+<text x="755" y="249.2" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">14%</text>
+<rect x="807" y="205.2" width="34" height="124.8" rx="4" fill="#2457d6"/>
+<text x="824" y="197.2" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">24%</text>
+<rect x="845" y="200" width="34" height="130" rx="4" fill="#8a9099"/>
+<text x="862" y="192" font-size="14" fill="#15171a" font-weight="700" text-anchor="middle">25%</text>
+<text x="629" y="352" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="middle">เสี่ยงต่ำ</text>
+<text x="736" y="352" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="middle">เสี่ยงกลาง</text>
+<text x="843" y="352" font-size="13.5" fill="#5b6068" font-weight="400" text-anchor="middle">เสี่ยงสูง</text>
+
+<!-- takeaway -->
+<text x="32" y="400" font-size="16" fill="#15171a" font-weight="700" text-anchor="start">ลำดับเหมือนเดิม: ต่ำ &lt; กลาง &lt; สูง จึงได้ AUC เท่าเดิม เปลี่ยนแค่ตัวเลข %</text>
+<text x="32" y="424" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ภาพจำลองเพื่ออธิบาย ไม่ใช่ผลจริง</text>
+</svg>

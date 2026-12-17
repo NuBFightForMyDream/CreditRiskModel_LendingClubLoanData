@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 662" width="960" height="662" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">Step 10 หา LGD ว่าผิดนัดแล้วเสียกี่เปอร์เซ็นต์</title>
+<desc id="description">เริ่มจาก รายที่ผิดนัดใน train / valid และข้อมูลชำระกับยอดเรียกคืน Task 1. คำนวณขาดทุนของแต่ละสัญญา. เอาเงินต้นค้างหักยอดที่เรียกคืนได้สุทธิ. ผลคือ ได้ LGD proxy รายสัญญา. LGD = ขาดทุนสุทธิ ÷ เงินต้นที่ค้าง. Task 2. ตรวจการกระจายและหาค่ารวม. เช็กค่าที่หลุดช่วง แล้วถ่วงน้ำหนักตามเงินต้นค้าง. ผลคือ LGD รวมบน train = 89.3%. 5.8% ของสัญญาในชุดที่วิเคราะห์เรียกคืนสุทธิไม่ได้. Task 3. ลองคำนวณ LGD แยก Band. หารขาดทุนรวมด้วยยอดค้างรวมในแต่ละกลุ่ม. ผลคือ ได้ค่า LGD ราย Band ไว้เทียบ. ยังต้องวัดความแม่นบนข้อมูลปี 2014. Task 4. เทียบความแม่นบน valid ปี 2014. ลองค่าเดียว ค่าแยก Band และโมเดลทำนาย. ผลคือ ค่าเดียวดีที่สุด · MAE 7.61 จุดเปอร์เซ็นต์. แบบแยก Band ได้ MAE 7.63 จุดเปอร์เซ็นต์. Task 5. ล็อกวิธีแล้วบันทึกตาราง. เลือกค่าเดียวจาก train สำหรับใช้กับทุกสัญญา. ผลคือ lgd_table.parquet · LGD 89.3%. LGD รวมที่สังเกตใน valid อยู่ที่ 88.6%. Step 12 ใช้ LGD 89.3% คูณกับ PD และ EAD · LGD นี้ประมาณจากยอดรวมที่มีในชุดข้อมูล</desc>
+<rect x="1" y="1" width="958" height="660" rx="18" fill="#f8fafc" stroke="#d1dce8"/>
+<rect x="29" y="27" width="60" height="54" rx="11" fill="#603b88" stroke="none"/>
+<text x="59" y="62" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle">10</text>
+<text x="107" y="62" font-size="29" fill="#17263b" font-weight="700" text-anchor="start">หา LGD ว่าผิดนัดแล้วเสียกี่เปอร์เซ็นต์</text>
+<rect x="29" y="96" width="902" height="38" rx="8" fill="#f1eafa" stroke="none"/>
+<text x="46" y="121" font-size="17" fill="#603b88" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<text x="121" y="121" font-size="17" fill="#17263b" font-weight="400" text-anchor="start">รายที่ผิดนัดใน train / valid และข้อมูลชำระกับยอดเรียกคืน</text>
+<text x="96" y="162" font-size="16" fill="#425670" font-weight="700" text-anchor="start">ทำอะไร</text>
+<text x="548" y="162" font-size="16" fill="#603b88" font-weight="700" text-anchor="start">ผลที่ได้จากขั้นนี้</text>
+<path d="M53 230V276m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="212" r="16" fill="#603b88"/>
+<text x="53" y="218" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<rect x="81" y="175" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="175" width="399" height="75" rx="10" fill="#f1eafa" stroke="none"/>
+<path d="M501 212H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="205" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">คำนวณขาดทุนของแต่ละสัญญา</text>
+<text x="96" y="231" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เอาเงินต้นค้างหักยอดที่เรียกคืนได้สุทธิ</text>
+<text x="548" y="205" font-size="18" fill="#603b88" font-weight="700" text-anchor="start">ได้ LGD proxy รายสัญญา</text>
+<text x="548" y="231" font-size="16" fill="#425670" font-weight="400" text-anchor="start">LGD = ขาดทุนสุทธิ ÷ เงินต้นที่ค้าง</text>
+<path d="M53 318V364m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="300" r="16" fill="#603b88"/>
+<text x="53" y="306" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<rect x="81" y="263" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="263" width="399" height="75" rx="10" fill="#f1eafa" stroke="none"/>
+<path d="M501 300H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="293" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">ตรวจการกระจายและหาค่ารวม</text>
+<text x="96" y="319" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เช็กค่าที่หลุดช่วง แล้วถ่วงน้ำหนักตามเงินต้นค้าง</text>
+<text x="548" y="293" font-size="18" fill="#603b88" font-weight="700" text-anchor="start">LGD รวมบน train = 89.3%</text>
+<text x="548" y="319" font-size="16" fill="#425670" font-weight="400" text-anchor="start">5.8% ของสัญญาในชุดที่วิเคราะห์เรียกคืนสุทธิไม่ได้</text>
+<path d="M53 406V452m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="388" r="16" fill="#603b88"/>
+<text x="53" y="394" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<rect x="81" y="351" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="351" width="399" height="75" rx="10" fill="#f1eafa" stroke="none"/>
+<path d="M501 388H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="381" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">ลองคำนวณ LGD แยก Band</text>
+<text x="96" y="407" font-size="16" fill="#425670" font-weight="400" text-anchor="start">หารขาดทุนรวมด้วยยอดค้างรวมในแต่ละกลุ่ม</text>
+<text x="548" y="381" font-size="18" fill="#603b88" font-weight="700" text-anchor="start">ได้ค่า LGD ราย Band ไว้เทียบ</text>
+<text x="548" y="407" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ยังต้องวัดความแม่นบนข้อมูลปี 2014</text>
+<path d="M53 494V540m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="476" r="16" fill="#603b88"/>
+<text x="53" y="482" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<rect x="81" y="439" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="439" width="399" height="75" rx="10" fill="#f1eafa" stroke="none"/>
+<path d="M501 476H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="469" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">เทียบความแม่นบน valid ปี 2014</text>
+<text x="96" y="495" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ลองค่าเดียว ค่าแยก Band และโมเดลทำนาย</text>
+<text x="548" y="469" font-size="18" fill="#603b88" font-weight="700" text-anchor="start">ค่าเดียวดีที่สุด · MAE 7.61 จุดเปอร์เซ็นต์</text>
+<text x="548" y="495" font-size="16" fill="#425670" font-weight="400" text-anchor="start">แบบแยก Band ได้ MAE 7.63 จุดเปอร์เซ็นต์</text>
+<circle cx="53" cy="564" r="16" fill="#603b88"/>
+<text x="53" y="570" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<rect x="81" y="527" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="527" width="399" height="75" rx="10" fill="#f1eafa" stroke="none"/>
+<path d="M501 564H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="557" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">ล็อกวิธีแล้วบันทึกตาราง</text>
+<text x="96" y="583" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เลือกค่าเดียวจาก train สำหรับใช้กับทุกสัญญา</text>
+<text x="548" y="557" font-size="18" fill="#603b88" font-weight="700" text-anchor="start">lgd_table.parquet · LGD 89.3%</text>
+<text x="548" y="583" font-size="16" fill="#425670" font-weight="400" text-anchor="start">LGD รวมที่สังเกตใน valid อยู่ที่ 88.6%</text>
+<rect x="29" y="614" width="902" height="33" rx="8" fill="#17263b" stroke="none"/>
+<text x="46" y="636" font-size="15" fill="#ffffff" font-weight="700" text-anchor="start">ส่งต่อ</text>
+<text x="110" y="636" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">Step 12 ใช้ LGD 89.3% คูณกับ PD และ EAD · LGD นี้ประมาณจากยอดรวมที่มีในชุดข้อมูล</text>
+</svg>

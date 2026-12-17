@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 15 Task 01 · ขั้นที่ 1: เริ่มจากตาราง 3 สถานการณ์ แก้ได้ถ้ามีเหตุผล" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 15 Task 01 · ขั้นที่ 1: เริ่มจากตาราง 3 สถานการณ์ แก้ได้ถ้ามีเหตุผล</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 01 · ขั้นที่ 1</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 15 · Stress Testing</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">เริ่มจากตาราง 3 สถานการณ์ แก้ได้ถ้ามีเหตุผล</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="156.0" width="29.1" height="24.0" rx="12" fill="#edf7f1"/>
+<text x="66.6" y="172.5" font-size="13" fill="#1a7f4b" font-weight="600" text-anchor="middle">ดี</text>
+<rect x="87.2" y="156.0" width="43.5" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="108.9" y="172.5" font-size="13" fill="#15171a" font-weight="600" text-anchor="middle">ปกติ</text>
+<rect x="136.6" y="156.0" width="36.3" height="24.0" rx="12" fill="#fbeaea"/>
+<text x="154.8" y="172.5" font-size="13" fill="#c62f2f" font-weight="600" text-anchor="middle">แย่</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">3 เรื่องราวเศรษฐกิจ</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="154.0" width="70.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="399.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">สถานการณ์</text>
+<rect x="364.0" y="172.0" width="70.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="364.0" y="185.0" width="70.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="364.0" y="198.0" width="70.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="437.0" y="154.0" width="50.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="462.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">PD ×</text>
+<rect x="437.0" y="172.0" width="50.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="437.0" y="185.0" width="50.0" height="10.0" rx="2" fill="#fdf3e6" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="437.0" y="198.0" width="50.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="490.0" y="154.0" width="50.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="515.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">LGD +</text>
+<rect x="490.0" y="172.0" width="50.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="490.0" y="185.0" width="50.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="490.0" y="198.0" width="50.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="543.0" y="154.0" width="50.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="568.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">EAD ×</text>
+<rect x="543.0" y="172.0" width="50.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="543.0" y="185.0" width="50.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="543.0" y="198.0" width="50.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ตัวคูณของแต่ละค่า</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ทุกตัวเลขคือ assumed</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<rect x="676.0" y="154.0" width="232.0" height="17.0" rx="4" fill="#edf7f1" stroke="#dfe2e6" stroke-width="1"/>
+<text x="684.0" y="167.0" font-size="11.5" fill="#1a7f4b" font-weight="500" text-anchor="start">ดี    PD ×0.8  LGD −3 จุด</text>
+<rect x="676.0" y="174.0" width="232.0" height="17.0" rx="4" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<text x="684.0" y="187.0" font-size="11.5" fill="#15171a" font-weight="500" text-anchor="start">ปกติ  PD ×1.0  LGD 0</text>
+<rect x="676.0" y="194.0" width="232.0" height="17.0" rx="4" fill="#fdf3e6" stroke="#dfe2e6" stroke-width="1"/>
+<text x="684.0" y="207.0" font-size="11.5" fill="#a65f00" font-weight="500" text-anchor="start">แย่   PD ×1.5  LGD +5 จุด</text>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ตารางสมมติฐาน</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ใช้ต่อใน Task 05</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">สมมติเบาไปก็ไม่ได้ทดสอบอะไร แรงไปก็ไม่มีใครเชื่อ</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 13 Task 03 · ขั้นที่ 1: แบ่งผู้สมัครเป็น 3 โซน: อนุมัติ / ให้คนดู / ปฏิเสธ" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 13 Task 03 · ขั้นที่ 1: แบ่งผู้สมัครเป็น 3 โซน: อนุมัติ / ให้คนดู / ปฏิเสธ</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 03 · ขั้นที่ 1</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 13 · Credit Decision</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">แบ่งผู้สมัครเป็น 3 โซน: อนุมัติ / ให้คนดู / ปฏิเสธ</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<line x1="52.0" y1="210.0" x2="284.0" y2="210.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="52.0" y1="210.0" x2="52.0" y2="156.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M52.0 204.6 L121.6 177.6 L179.6 164.1 L226.0 167.9 L284.0 188.4" fill="none" stroke="#2457d6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">กราฟกำไรจาก Task 02</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="164.0" width="66.7" height="36.0" rx="8" fill="#fbeaea" stroke="#c62f2f" stroke-width="1.2"/>
+<text x="397.3" y="186.0" font-size="12" fill="#c62f2f" font-weight="700" text-anchor="middle">ปฏิเสธ</text>
+<line x1="433.7" y1="182.0" x2="442.7" y2="182.0" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M438.6666666666667 178L443.6666666666667 182L438.6666666666667 186" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="446.7" y="164.0" width="66.7" height="36.0" rx="8" fill="#fdf3e6" stroke="#a65f00" stroke-width="1.2"/>
+<text x="480.0" y="186.0" font-size="12" fill="#a65f00" font-weight="700" text-anchor="middle">ให้คนดู</text>
+<line x1="516.3" y1="182.0" x2="525.3" y2="182.0" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M521.3333333333334 178L526.3333333333334 182L521.3333333333334 186" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="529.3" y="164.0" width="66.7" height="36.0" rx="8" fill="#edf7f1" stroke="#1a7f4b" stroke-width="1.2"/>
+<text x="562.7" y="186.0" font-size="12" fill="#1a7f4b" font-weight="700" text-anchor="middle">อนุมัติ</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">2 เส้นตัด</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">กำไรชัด / ก้ำกึ่ง / ขาดทุนชัด</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<rect x="676.0" y="154.0" width="64.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="708.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">โซน</text>
+<rect x="676.0" y="172.0" width="64.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="676.0" y="185.0" width="64.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="676.0" y="198.0" width="64.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="743.0" y="154.0" width="50.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="768.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">% คน</text>
+<rect x="743.0" y="172.0" width="50.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="743.0" y="185.0" width="50.0" height="10.0" rx="2" fill="#fdf3e6" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="743.0" y="198.0" width="50.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="796.0" y="154.0" width="56.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="824.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">% เบี้ยว</text>
+<rect x="796.0" y="172.0" width="56.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="796.0" y="185.0" width="56.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="796.0" y="198.0" width="56.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="855.0" y="154.0" width="52.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="881.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">กำไร</text>
+<rect x="855.0" y="172.0" width="52.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="855.0" y="185.0" width="52.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="855.0" y="198.0" width="52.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ตาราง 3 โซน</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">คนที่ก้ำกึ่ง ให้คนช่วยดูดีกว่าให้โมเดลตัดสินเอง</text>
+</svg>

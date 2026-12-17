@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 13 Task 04 · ขั้นที่ 2: เทียบกับดอกเบี้ยที่ Lending Club เก็บจริง" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 13 Task 04 · ขั้นที่ 2: เทียบกับดอกเบี้ยที่ Lending Club เก็บจริง</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 04 · ขั้นที่ 2</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 13 · Credit Decision</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">เทียบกับดอกเบี้ยที่ Lending Club เก็บจริง</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<line x1="52" y1="200" x2="284" y2="200" stroke="#8a9099" stroke-width="1.2"/>
+<rect x="54.0" y="191.2" width="33.7" height="8.8" rx="2" fill="#2457d6"/>
+<text x="71.3" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">A</text>
+<rect x="92.7" y="186.8" width="33.7" height="13.2" rx="2" fill="#2457d6"/>
+<text x="110.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">B</text>
+<rect x="131.3" y="181.5" width="33.7" height="18.5" rx="2" fill="#2457d6"/>
+<text x="148.7" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">C</text>
+<rect x="170.0" y="175.8" width="33.7" height="24.2" rx="2" fill="#2457d6"/>
+<text x="187.3" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">D</text>
+<rect x="208.7" y="169.2" width="33.7" height="30.8" rx="2" fill="#2457d6"/>
+<text x="226.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">E</text>
+<rect x="247.3" y="160.4" width="33.7" height="39.6" rx="2" fill="#2457d6"/>
+<text x="264.7" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">F</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ดอกเบี้ยคุ้มทุน</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">จากขั้นที่ 1</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="158.0" width="232.0" height="48.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="178.0" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">int_rate.groupby(band).mean()</text>
+<text x="376.0" y="195.0" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">margin = actual - breakeven</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ดอกเบี้ยจริงเฉลี่ยต่อ band</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ลบกัน</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676" y1="182" x2="908" y2="182" stroke="#8a9099" stroke-width="1.2"/>
+<rect x="678.0" y="174.2" width="33.7" height="7.8" rx="2" fill="#2457d6"/>
+<rect x="716.7" y="175.5" width="33.7" height="6.5" rx="2" fill="#2457d6"/>
+<rect x="755.3" y="178.1" width="33.7" height="3.9" rx="2" fill="#2457d6"/>
+<rect x="794.0" y="180.7" width="33.7" height="1.3" rx="2" fill="#2457d6"/>
+<rect x="832.7" y="182.0" width="33.7" height="2.6" rx="2" fill="#a65f00"/>
+<rect x="871.3" y="182.0" width="33.7" height="7.8" rx="2" fill="#a65f00"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ส่วนต่าง: บวก = คุ้ม</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ติดลบ = เก็บถูกเกินไป</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">แพงไปก็ยิ่งผ่อนไม่ไหว ถูกไปก็ไม่คุ้มความเสี่ยง (simulation)</text>
+</svg>

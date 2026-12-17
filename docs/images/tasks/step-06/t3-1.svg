@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 06 Task 03 · ขั้นที่ 1: แบ่ง FICO เป็น 5 ช่วง แล้วนับ Good/Bad ในแต่ละช่วง" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 06 Task 03 · ขั้นที่ 1: แบ่ง FICO เป็น 5 ช่วง แล้วนับ Good/Bad ในแต่ละช่วง</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 03 · ขั้นที่ 1</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 06 · Data Splitting &amp; Feature Selection</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">แบ่ง FICO เป็น 5 ช่วง แล้วนับ Good/Bad ในแต่ละช่วง</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="160.0" width="112.0" height="44.0" rx="8" fill="#eff3fe" stroke="#2457d6" stroke-width="1.2"/>
+<text x="108.0" y="179.0" font-size="12.5" fill="#2457d6" font-weight="700" text-anchor="middle">2012 H1</text>
+<text x="108.0" y="196.0" font-size="11.5" fill="#2457d6" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">fit bins</text>
+<rect x="168.0" y="160.0" width="112.0" height="44.0" rx="8" fill="#edf7f1" stroke="#1a7f4b" stroke-width="1.2"/>
+<text x="224.0" y="179.0" font-size="12.5" fill="#1a7f4b" font-weight="700" text-anchor="middle">2012 H2</text>
+<text x="224.0" y="196.0" font-size="11.5" fill="#1a7f4b" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">check</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ปี 2012 แบ่งครึ่ง</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">H1 ใช้สร้างช่วง</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">pd.qcut(fico, 5, retbins=True)</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">edges[[0,-1]] = [-inf, inf]</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">pd.crosstab(bins, flag)</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">หาเส้นแบ่งจาก H1</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ขอบนอกสุดเปิดกว้าง</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<rect x="676.0" y="154.0" width="68.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="710.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">ช่วง FICO</text>
+<rect x="676.0" y="172.0" width="68.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="676.0" y="185.0" width="68.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="676.0" y="198.0" width="68.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="747.0" y="154.0" width="36.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="765.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">good</text>
+<rect x="747.0" y="172.0" width="36.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="747.0" y="185.0" width="36.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="747.0" y="198.0" width="36.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="786.0" y="154.0" width="36.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="804.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">bad</text>
+<rect x="786.0" y="172.0" width="36.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="786.0" y="185.0" width="36.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="786.0" y="198.0" width="36.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="825.0" y="154.0" width="42.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="846.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">good%</text>
+<rect x="825.0" y="172.0" width="42.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="825.0" y="185.0" width="42.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="825.0" y="198.0" width="42.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="870.0" y="154.0" width="38.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="889.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">bad%</text>
+<rect x="870.0" y="172.0" width="38.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="870.0" y="185.0" width="38.0" height="10.0" rx="2" fill="#fdf3e6" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="870.0" y="198.0" width="38.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ตาราง Good/Bad ต่อช่วง</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">+ % ของ Good และ Bad ทั้งหมด</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ขอบ -inf/inf ทำให้ค่าที่ต่ำหรือสูงกว่าที่เคยเห็น ยังมีช่องให้ลง</text>
+</svg>

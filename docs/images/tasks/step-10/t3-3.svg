@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 10 Task 03 · ขั้นที่ 3: เช็กว่ารูปแบบเดิมเกิดซ้ำทุกปีไหม" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 10 Task 03 · ขั้นที่ 3: เช็กว่ารูปแบบเดิมเกิดซ้ำทุกปีไหม</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 03 · ขั้นที่ 3</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 10 · LGD Modeling</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">เช็กว่ารูปแบบเดิมเกิดซ้ำทุกปีไหม</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="156.0" width="52.5" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="78.2" y="172.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">band</text>
+<rect x="110.5" y="156.0" width="98.2" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="159.6" y="172.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">issue_year</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">2012 กับ 2013</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">groupby([&#x27;band&#x27;, &#x27;year&#x27;])</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">  .agg(loss, balance)</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">lgd.unstack(&#x27;issue_year&#x27;)</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">LGD ของ band × ปี</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">+ จำนวนรายในแต่ละช่อง</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676.0" y1="200.0" x2="908.0" y2="200.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="676.0" y1="200.0" x2="676.0" y2="154.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M676.0 186.2 L792.0 177.0 L908.0 167.8" fill="none" stroke="#2457d6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M676.0 185.3 L792.0 177.9 L908.0 166.9" fill="none" stroke="#1a7f4b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="676.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">A</text>
+<text x="792.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">C</text>
+<text x="908.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">F</text>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">2 เส้นไปทางเดียวกัน</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">= ความต่างมีจริง</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ความต่างที่เห็นแค่ปีเดียวอาจเป็นโชค ต้องเห็นซ้ำถึงจะแยกกลุ่ม</text>
+</svg>

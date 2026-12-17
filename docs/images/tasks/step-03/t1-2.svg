@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 03 Task 01 · ขั้นที่ 2: กรองทีละเงื่อนไข แล้วนับแถวหลังทุกครั้ง" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 03 Task 01 · ขั้นที่ 2: กรองทีละเงื่อนไข แล้วนับแถวหลังทุกครั้ง</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 01 · ขั้นที่ 2</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 03 · Data Cleaning</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">กรองทีละเงื่อนไข แล้วนับแถวหลังทุกครั้ง</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="154.0" width="26.0" height="11.0" rx="2" fill="#15171a"/>
+<rect x="81.0" y="154.0" width="26.0" height="11.0" rx="2" fill="#15171a"/>
+<rect x="110.0" y="154.0" width="26.0" height="11.0" rx="2" fill="#15171a"/>
+<rect x="139.0" y="154.0" width="26.0" height="11.0" rx="2" fill="#15171a"/>
+<rect x="168.0" y="154.0" width="26.0" height="11.0" rx="2" fill="#15171a"/>
+<rect x="197.0" y="154.0" width="26.0" height="11.0" rx="2" fill="#15171a"/>
+<rect x="226.0" y="154.0" width="26.0" height="11.0" rx="2" fill="#15171a"/>
+<rect x="255.0" y="154.0" width="26.0" height="11.0" rx="2" fill="#15171a"/>
+<rect x="52.0" y="168.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="81.0" y="168.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="110.0" y="168.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="139.0" y="168.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="168.0" y="168.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="197.0" y="168.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="226.0" y="168.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="255.0" y="168.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="52.0" y="182.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="81.0" y="182.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="110.0" y="182.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="139.0" y="182.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="168.0" y="182.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="197.0" y="182.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="226.0" y="182.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="255.0" y="182.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="52.0" y="196.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="81.0" y="196.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="110.0" y="196.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="139.0" y="196.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="168.0" y="196.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="197.0" y="196.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="226.0" y="196.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="255.0" y="196.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="52.0" y="210.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="81.0" y="210.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="110.0" y="210.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="139.0" y="210.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="168.0" y="210.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="197.0" y="210.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="226.0" y="210.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="255.0" y="210.0" width="26.0" height="11.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">raw_loans</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ทุกเงินกู้ทุกปี</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="164.0" width="66.7" height="36.0" rx="8" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="397.3" y="186.0" font-size="12" fill="#15171a" font-weight="700" text-anchor="middle">ไม่ซ้ำ</text>
+<line x1="433.7" y1="182.0" x2="442.7" y2="182.0" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M438.6666666666667 178L443.6666666666667 182L438.6666666666667 186" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="446.7" y="164.0" width="66.7" height="36.0" rx="8" fill="#eff3fe" stroke="#2457d6" stroke-width="1.2"/>
+<text x="480.0" y="179.0" font-size="12" fill="#2457d6" font-weight="700" text-anchor="middle">36 เดือน</text>
+<text x="480.0" y="193.0" font-size="12" fill="#2457d6" font-weight="700" text-anchor="middle">2012–15</text>
+<line x1="516.3" y1="182.0" x2="525.3" y2="182.0" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M521.3333333333334 178L526.3333333333334 182L521.3333333333334 186" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="529.3" y="164.0" width="66.7" height="36.0" rx="8" fill="#eff3fe" stroke="#2457d6" stroke-width="1.2"/>
+<text x="562.7" y="186.0" font-size="12" fill="#2457d6" font-weight="700" text-anchor="middle">กู้คนเดียว</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ตัดแถวสรุปกับ id ซ้ำ</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">แล้วกรองทีละข้อ print(len)</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676" y1="200" x2="908" y2="200" stroke="#8a9099" stroke-width="1.2"/>
+<rect x="678.0" y="156.0" width="53.0" height="44.0" rx="2" fill="#2457d6"/>
+<text x="705.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">raw</text>
+<rect x="736.0" y="168.8" width="53.0" height="31.2" rx="2" fill="#2457d6"/>
+<text x="763.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">36m</text>
+<rect x="794.0" y="188.6" width="53.0" height="11.4" rx="2" fill="#2457d6"/>
+<text x="821.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">ปี</text>
+<rect x="852.0" y="188.6" width="53.0" height="11.4" rx="2" fill="#2457d6"/>
+<text x="879.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">ind.</text>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">scoped_loans</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">พร้อมจำนวนแถวแต่ละขั้น</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ถ้าแถวหายผิดปกติ จะรู้ทันทีว่าเงื่อนไขไหนเป็นต้นเหตุ</text>
+</svg>

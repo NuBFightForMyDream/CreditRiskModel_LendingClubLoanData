@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 816" width="960" height="816" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">กระบวนการ Step 02–12</title>
+<desc id="description">Step 2. สำรวจไฟล์และเลือกช่วงปี. ผลที่ได้ loans_raw.parquet · 36 เดือน ปี 2012–2015. Step 3. กรองสัญญาและกำหนด default_flag. ผลที่ได้ 589,249 สัญญาที่รู้ผล · clean / outcomes. Step 4. เทียบอัตราผิดนัดตามลักษณะผู้กู้. ผลที่ได้ FICO ต่ำสุด 17.41% → สูงสุด 7.04%. Step 5. สร้างตัวแปรจากข้อมูลวันขอกู้. ผลที่ได้ 12 ตัวแปร · loans_features.parquet. Step 6. แบ่งชุดตามปี แล้วคัดตัวแปร. ผลที่ได้ 7 ตัวแปร · selected_features.joblib. Step 7. จูนและเลือกโมเดล PD. ผลที่ได้ WoE logistic · AUC 0.6419 (valid ปี 2014). Step 8. ทดสอบโมเดลกับปี 2015. ผลที่ได้ AUC 0.6420 · PD 12.8% เทียบผิดนัดจริง 14.9%. Step 9. รวมแต้มแล้วแบ่ง Band A–F. ผลที่ได้ ปี 2015 · A ผิดนัด 6.0% → F 25.0%. Step 10. ประมาณสัดส่วนที่เสียเมื่อผิดนัด. ผลที่ได้ LGD 89.3% ของเงินต้นที่ค้าง. Step 11. ประมาณยอดเงินต้นที่ยังค้าง. ผลที่ได้ EAD 57.7% ของยอดกู้. Step 12. รวม PD × LGD × EAD และจำลองสถานการณ์. ผลที่ได้ ปี 2015 · คิดลด $192.53M → ถ่วงแล้ว $204.08M.</desc>
+<rect x="1" y="1" width="958" height="814" rx="18" fill="#f8fafc" stroke="#d1dce8"/>
+<text x="31" y="54" font-size="29" fill="#17263b" font-weight="700" text-anchor="start">กระบวนการ Step 02–12</text>
+<text x="32" y="85" font-size="17" fill="#425670" font-weight="400" text-anchor="start">จากข้อมูลดิบ ไปถึง ECL รายสัญญาและผลจำลองเศรษฐกิจ</text>
+<text x="97" y="118" font-size="16" fill="#425670" font-weight="700" text-anchor="start">ทำอะไร</text>
+<text x="512" y="118" font-size="16" fill="#425670" font-weight="700" text-anchor="start">ผลที่ได้</text>
+<rect x="31" y="130" width="897" height="30" rx="7" fill="#e6f4ee" stroke="none"/>
+<text x="46" y="151" font-size="16" fill="#12674f" font-weight="700" text-anchor="start">เตรียมข้อมูล</text>
+<rect x="31" y="168" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="189" r="15" fill="#12674f"/>
+<text x="61" y="195" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">02</text>
+<text x="97" y="196" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">สำรวจไฟล์และเลือกช่วงปี</text>
+<path d="M470 189H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="196" font-size="17" fill="#12674f" font-weight="700" text-anchor="start">loans_raw.parquet · 36 เดือน ปี 2012–2015</text>
+<rect x="31" y="216" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="237" r="15" fill="#12674f"/>
+<text x="61" y="243" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">03</text>
+<text x="97" y="244" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">กรองสัญญาและกำหนด default_flag</text>
+<path d="M470 237H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="244" font-size="17" fill="#12674f" font-weight="700" text-anchor="start">589,249 สัญญาที่รู้ผล · clean / outcomes</text>
+<rect x="31" y="264" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="285" r="15" fill="#12674f"/>
+<text x="61" y="291" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">04</text>
+<text x="97" y="292" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">เทียบอัตราผิดนัดตามลักษณะผู้กู้</text>
+<path d="M470 285H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="292" font-size="17" fill="#12674f" font-weight="700" text-anchor="start">FICO ต่ำสุด 17.41% → สูงสุด 7.04%</text>
+<rect x="31" y="312" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="333" r="15" fill="#12674f"/>
+<text x="61" y="339" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">05</text>
+<text x="97" y="340" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">สร้างตัวแปรจากข้อมูลวันขอกู้</text>
+<path d="M470 333H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="340" font-size="17" fill="#12674f" font-weight="700" text-anchor="start">12 ตัวแปร · loans_features.parquet</text>
+<rect x="31" y="360" width="897" height="30" rx="7" fill="#eaf1ff" stroke="none"/>
+<text x="46" y="381" font-size="16" fill="#214e9d" font-weight="700" text-anchor="start">ประเมินความเสี่ยง</text>
+<rect x="31" y="398" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="419" r="15" fill="#214e9d"/>
+<text x="61" y="425" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">06</text>
+<text x="97" y="426" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">แบ่งชุดตามปี แล้วคัดตัวแปร</text>
+<path d="M470 419H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="426" font-size="17" fill="#214e9d" font-weight="700" text-anchor="start">7 ตัวแปร · selected_features.joblib</text>
+<rect x="31" y="446" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="467" r="15" fill="#214e9d"/>
+<text x="61" y="473" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">07</text>
+<text x="97" y="474" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">จูนและเลือกโมเดล PD</text>
+<path d="M470 467H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="474" font-size="17" fill="#214e9d" font-weight="700" text-anchor="start">WoE logistic · AUC 0.6419 (valid ปี 2014)</text>
+<rect x="31" y="494" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="515" r="15" fill="#214e9d"/>
+<text x="61" y="521" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">08</text>
+<text x="97" y="522" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">ทดสอบโมเดลกับปี 2015</text>
+<path d="M470 515H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="522" font-size="17" fill="#214e9d" font-weight="700" text-anchor="start">AUC 0.6420 · PD 12.8% เทียบผิดนัดจริง 14.9%</text>
+<rect x="31" y="542" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="563" r="15" fill="#214e9d"/>
+<text x="61" y="569" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">09</text>
+<text x="97" y="570" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">รวมแต้มแล้วแบ่ง Band A–F</text>
+<path d="M470 563H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="570" font-size="17" fill="#214e9d" font-weight="700" text-anchor="start">ปี 2015 · A ผิดนัด 6.0% → F 25.0%</text>
+<rect x="31" y="590" width="897" height="30" rx="7" fill="#f1eafa" stroke="none"/>
+<text x="46" y="611" font-size="16" fill="#603b88" font-weight="700" text-anchor="start">คิดเป็นเงิน</text>
+<rect x="31" y="628" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="649" r="15" fill="#603b88"/>
+<text x="61" y="655" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">10</text>
+<text x="97" y="656" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">ประมาณสัดส่วนที่เสียเมื่อผิดนัด</text>
+<path d="M470 649H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="656" font-size="17" fill="#603b88" font-weight="700" text-anchor="start">LGD 89.3% ของเงินต้นที่ค้าง</text>
+<rect x="31" y="676" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="697" r="15" fill="#603b88"/>
+<text x="61" y="703" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">11</text>
+<text x="97" y="704" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">ประมาณยอดเงินต้นที่ยังค้าง</text>
+<path d="M470 697H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="704" font-size="17" fill="#603b88" font-weight="700" text-anchor="start">EAD 57.7% ของยอดกู้</text>
+<rect x="31" y="724" width="897" height="43" rx="8" fill="#ffffff" stroke="#d1dce8"/>
+<circle cx="61" cy="745" r="15" fill="#603b88"/>
+<text x="61" y="751" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">12</text>
+<text x="97" y="752" font-size="17" fill="#17263b" font-weight="700" text-anchor="start">รวม PD × LGD × EAD และจำลองสถานการณ์</text>
+<path d="M470 745H489m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="512" y="752" font-size="17" fill="#603b88" font-weight="700" text-anchor="start">ปี 2015 · คิดลด $192.53M → ถ่วงแล้ว $204.08M</text>
+<rect x="31" y="777" width="897" height="27" rx="7" fill="#17263b" stroke="none"/>
+<text x="46" y="796" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">Step 12 รับ PD จาก 07, Band จาก 09, LGD จาก 10 และ EAD จาก 11 · ผลชำระจาก 03 ใช้เทียบกับ ECL</text>
+</svg>

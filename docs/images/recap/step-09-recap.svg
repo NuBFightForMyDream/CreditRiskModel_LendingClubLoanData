@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 662" width="960" height="662" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">Step 09 แปลงโมเดลเป็นคะแนนและ Band</title>
+<desc id="description">เริ่มจาก WoE logistic และ bins ที่ล็อกไว้จาก Step 06–07 Task 1. กำหนดสเกลคะแนน. แปลง odds จ่ายครบต่อผิดนัดให้อยู่บนสเกลคะแนน. ผลคือ 600 คะแนนที่ odds 30:1. เพิ่ม 20 คะแนนเมื่อ odds จ่ายครบต่อผิดนัดเพิ่ม 2 เท่า. Task 2. ทำตารางแต้มทีละช่วง. แปลง WoE และสัมประสิทธิ์เป็นแต้มรายตัวแปร. ผลคือ ได้ตาราง 46 ช่วง · FICO ต่างได้ 24 แต้ม. คะแนนปัดเศษต่างจากสูตรเดิมไม่เกิน 1.89 แต้ม. Task 3. รวมแต้มแล้วตัดเป็น 6 Band. หาขอบจาก train แล้วใช้ขอบเดิมกับ valid และ test. ผลคือ ปี 2015 · Band A ผิดนัด 6.0% → F 25.0%. อัตราผิดนัดเพิ่มทุก Band ในทั้ง 3 ชุด. Task 4. ไล่แต้มลูกหนี้ตัวอย่าง. เช็กว่าบวกแต้มด้วยมือแล้วตรงกับโค้ด. ผลคือ ได้ 584 / 561 / 541 ตรงทั้ง 3 ราย. เห็นว่า FICO และการขอสินเชื่อดึงแต้มลงอย่างไร. Task 5. เทียบคะแนนกับ LightGBM. ดูผลเมื่ออนุมัติ 80% เท่ากันบน test ปี 2015. ผลคือ จับผิดนัดต่างเพียง 0.7 รายต่อ 1,000 สัญญา. ใช้ Scorecard เพื่ออ่านและอธิบายแต้มได้ง่าย. ส่งต่อ scorecard.joblib และ scorecard_scores.parquet ให้ Step 10–13 ใช้คะแนนและ Band</desc>
+<rect x="1" y="1" width="958" height="660" rx="18" fill="#f8fafc" stroke="#d1dce8"/>
+<rect x="29" y="27" width="60" height="54" rx="11" fill="#214e9d" stroke="none"/>
+<text x="59" y="62" font-size="26" fill="#ffffff" font-weight="700" text-anchor="middle">09</text>
+<text x="107" y="62" font-size="29" fill="#17263b" font-weight="700" text-anchor="start">แปลงโมเดลเป็นคะแนนและ Band</text>
+<rect x="29" y="96" width="902" height="38" rx="8" fill="#eaf1ff" stroke="none"/>
+<text x="46" y="121" font-size="17" fill="#214e9d" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<text x="121" y="121" font-size="17" fill="#17263b" font-weight="400" text-anchor="start">WoE logistic และ bins ที่ล็อกไว้จาก Step 06–07</text>
+<text x="96" y="162" font-size="16" fill="#425670" font-weight="700" text-anchor="start">ทำอะไร</text>
+<text x="548" y="162" font-size="16" fill="#214e9d" font-weight="700" text-anchor="start">ผลที่ได้จากขั้นนี้</text>
+<path d="M53 230V276m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="212" r="16" fill="#214e9d"/>
+<text x="53" y="218" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<rect x="81" y="175" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="175" width="399" height="75" rx="10" fill="#eaf1ff" stroke="none"/>
+<path d="M501 212H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="205" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">กำหนดสเกลคะแนน</text>
+<text x="96" y="231" font-size="16" fill="#425670" font-weight="400" text-anchor="start">แปลง odds จ่ายครบต่อผิดนัดให้อยู่บนสเกลคะแนน</text>
+<text x="548" y="205" font-size="18" fill="#214e9d" font-weight="700" text-anchor="start">600 คะแนนที่ odds 30:1</text>
+<text x="548" y="231" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เพิ่ม 20 คะแนนเมื่อ odds จ่ายครบต่อผิดนัดเพิ่ม 2 เท่า</text>
+<path d="M53 318V364m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="300" r="16" fill="#214e9d"/>
+<text x="53" y="306" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<rect x="81" y="263" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="263" width="399" height="75" rx="10" fill="#eaf1ff" stroke="none"/>
+<path d="M501 300H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="293" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">ทำตารางแต้มทีละช่วง</text>
+<text x="96" y="319" font-size="16" fill="#425670" font-weight="400" text-anchor="start">แปลง WoE และสัมประสิทธิ์เป็นแต้มรายตัวแปร</text>
+<text x="548" y="293" font-size="18" fill="#214e9d" font-weight="700" text-anchor="start">ได้ตาราง 46 ช่วง · FICO ต่างได้ 24 แต้ม</text>
+<text x="548" y="319" font-size="16" fill="#425670" font-weight="400" text-anchor="start">คะแนนปัดเศษต่างจากสูตรเดิมไม่เกิน 1.89 แต้ม</text>
+<path d="M53 406V452m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="388" r="16" fill="#214e9d"/>
+<text x="53" y="394" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<rect x="81" y="351" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="351" width="399" height="75" rx="10" fill="#eaf1ff" stroke="none"/>
+<path d="M501 388H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="381" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">รวมแต้มแล้วตัดเป็น 6 Band</text>
+<text x="96" y="407" font-size="16" fill="#425670" font-weight="400" text-anchor="start">หาขอบจาก train แล้วใช้ขอบเดิมกับ valid และ test</text>
+<text x="548" y="381" font-size="18" fill="#214e9d" font-weight="700" text-anchor="start">ปี 2015 · Band A ผิดนัด 6.0% → F 25.0%</text>
+<text x="548" y="407" font-size="16" fill="#425670" font-weight="400" text-anchor="start">อัตราผิดนัดเพิ่มทุก Band ในทั้ง 3 ชุด</text>
+<path d="M53 494V540m-5 -5 5 5 5 -5" fill="none" stroke="#7b8fa9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="53" cy="476" r="16" fill="#214e9d"/>
+<text x="53" y="482" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<rect x="81" y="439" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="439" width="399" height="75" rx="10" fill="#eaf1ff" stroke="none"/>
+<path d="M501 476H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="469" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">ไล่แต้มลูกหนี้ตัวอย่าง</text>
+<text x="96" y="495" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เช็กว่าบวกแต้มด้วยมือแล้วตรงกับโค้ด</text>
+<text x="548" y="469" font-size="18" fill="#214e9d" font-weight="700" text-anchor="start">ได้ 584 / 561 / 541 ตรงทั้ง 3 ราย</text>
+<text x="548" y="495" font-size="16" fill="#425670" font-weight="400" text-anchor="start">เห็นว่า FICO และการขอสินเชื่อดึงแต้มลงอย่างไร</text>
+<circle cx="53" cy="564" r="16" fill="#214e9d"/>
+<text x="53" y="570" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<rect x="81" y="527" width="412" height="75" rx="10" fill="#ffffff" stroke="#d1dce8"/>
+<rect x="532" y="527" width="399" height="75" rx="10" fill="#eaf1ff" stroke="none"/>
+<path d="M501 564H522m-5 -5 5 5-5 5" fill="none" stroke="#7b8fa9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="96" y="557" font-size="20" fill="#17263b" font-weight="700" text-anchor="start">เทียบคะแนนกับ LightGBM</text>
+<text x="96" y="583" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ดูผลเมื่ออนุมัติ 80% เท่ากันบน test ปี 2015</text>
+<text x="548" y="557" font-size="18" fill="#214e9d" font-weight="700" text-anchor="start">จับผิดนัดต่างเพียง 0.7 รายต่อ 1,000 สัญญา</text>
+<text x="548" y="583" font-size="16" fill="#425670" font-weight="400" text-anchor="start">ใช้ Scorecard เพื่ออ่านและอธิบายแต้มได้ง่าย</text>
+<rect x="29" y="614" width="902" height="33" rx="8" fill="#17263b" stroke="none"/>
+<text x="46" y="636" font-size="15" fill="#ffffff" font-weight="700" text-anchor="start">ส่งต่อ</text>
+<text x="110" y="636" font-size="15" fill="#ffffff" font-weight="400" text-anchor="start">ส่งต่อ scorecard.joblib และ scorecard_scores.parquet ให้ Step 10–13 ใช้คะแนนและ Band</text>
+</svg>

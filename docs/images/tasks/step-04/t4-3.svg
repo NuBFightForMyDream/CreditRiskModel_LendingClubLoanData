@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 04 Task 04 · ขั้นที่ 3: หาสัดส่วนของแต่ละ grade ในแต่ละไตรมาส" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 04 Task 04 · ขั้นที่ 3: หาสัดส่วนของแต่ละ grade ในแต่ละไตรมาส</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 04 · ขั้นที่ 3</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 04 · Exploratory Data Analysis</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">หาสัดส่วนของแต่ละ grade ในแต่ละไตรมาส</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="156.0" width="121.1" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="112.6" y="172.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">issue_quarter</text>
+<rect x="179.1" y="156.0" width="60.1" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="209.2" y="172.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">grade</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">นับเงินกู้</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ไตรมาส × grade</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="158.0" width="232.0" height="48.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="178.0" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">pd.crosstab(quarter, grade,</text>
+<text x="376.0" y="195.0" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">  normalize=&#x27;index&#x27;)</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">normalize=&#x27;index&#x27;</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ให้แต่ละไตรมาสรวมได้ 100%</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<rect x="678.0" y="154.0" width="32.7" height="20.2" fill="#2457d6"/>
+<rect x="678.0" y="174.2" width="32.7" height="19.0" fill="#1a7f4b"/>
+<rect x="678.0" y="193.2" width="32.7" height="11.2" fill="#d98a1c"/>
+<rect x="678.0" y="204.4" width="32.7" height="5.6" fill="#c62f2f"/>
+<rect x="716.7" y="154.0" width="32.7" height="17.9" fill="#2457d6"/>
+<rect x="716.7" y="171.9" width="32.7" height="19.6" fill="#1a7f4b"/>
+<rect x="716.7" y="191.5" width="32.7" height="12.3" fill="#d98a1c"/>
+<rect x="716.7" y="203.8" width="32.7" height="6.2" fill="#c62f2f"/>
+<rect x="755.3" y="154.0" width="32.7" height="15.7" fill="#2457d6"/>
+<rect x="755.3" y="169.7" width="32.7" height="20.2" fill="#1a7f4b"/>
+<rect x="755.3" y="189.8" width="32.7" height="13.4" fill="#d98a1c"/>
+<rect x="755.3" y="203.3" width="32.7" height="6.7" fill="#c62f2f"/>
+<rect x="794.0" y="154.0" width="32.7" height="14.0" fill="#2457d6"/>
+<rect x="794.0" y="168.0" width="32.7" height="20.2" fill="#1a7f4b"/>
+<rect x="794.0" y="188.2" width="32.7" height="14.6" fill="#d98a1c"/>
+<rect x="794.0" y="202.7" width="32.7" height="7.3" fill="#c62f2f"/>
+<rect x="832.7" y="154.0" width="32.7" height="12.3" fill="#2457d6"/>
+<rect x="832.7" y="166.3" width="32.7" height="20.7" fill="#1a7f4b"/>
+<rect x="832.7" y="187.0" width="32.7" height="15.1" fill="#d98a1c"/>
+<rect x="832.7" y="202.2" width="32.7" height="7.8" fill="#c62f2f"/>
+<rect x="871.3" y="154.0" width="32.7" height="11.2" fill="#2457d6"/>
+<rect x="871.3" y="165.2" width="32.7" height="20.7" fill="#1a7f4b"/>
+<rect x="871.3" y="185.9" width="32.7" height="15.7" fill="#d98a1c"/>
+<rect x="871.3" y="201.6" width="32.7" height="8.4" fill="#c62f2f"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">แท่งซ้อน 100% ต่อไตรมาส</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">เห็น mix ที่เปลี่ยนไป</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">อัตรารวมลดลงได้ 2 แบบ: ปล่อย grade ดีมากขึ้น (mix) หรือคนใน grade เดิมดีขึ้น (quality)</text>
+</svg>

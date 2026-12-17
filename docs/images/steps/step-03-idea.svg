@@ -1,29 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 516" width="960" height="516" role="img" aria-label="ตัดแถวทีละชั้น แล้วแยกข้อมูลหลังปล่อยกู้ไว้อีกไฟล์" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
-<title>ตัดแถวทีละชั้น แล้วแยกข้อมูลหลังปล่อยกู้ไว้อีกไฟล์</title>
-<rect x="0.5" y="0.5" width="959.0" height="515.0" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1" />
-<text x="32.0" y="52.0" font-size="24" fill="#15171a" font-weight="700" text-anchor="start">ตัดแถวทีละชั้น แล้วแยกข้อมูลหลังปล่อยกู้ไว้อีกไฟล์</text>
-<text x="262.0" y="111.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">ไฟล์ดิบ</text>
-<rect x="280.0" y="84.0" width="500.0" height="40.0" rx="7" fill="#2457d6" />
-<text x="794.0" y="110.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="start">2,260,701</text>
-<text x="262.0" y="165.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">ตัดบรรทัดสรุป</text>
-<rect x="280.0" y="138.0" width="500.0" height="40.0" rx="7" fill="#2457d6" />
-<text x="794.0" y="164.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="start">2,260,668</text>
-<text x="262.0" y="219.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">เหลือแค่ 36 เดือน</text>
-<rect x="280.0" y="192.0" width="331.8" height="40.0" rx="7" fill="#ffffff" stroke="#8a9099" stroke-width="2" stroke-dasharray="6 5"/>
-<text x="625.8" y="218.0" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">เติมใน Task 01</text>
-<text x="262.0" y="273.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">เหลือแค่ปี 2012–2015</text>
-<rect x="280.0" y="246.0" width="130.4" height="40.0" rx="7" fill="#1a7f4b" />
-<text x="424.4" y="272.0" font-size="17" fill="#15171a" font-weight="700" text-anchor="start">589,635</text>
-<text x="262.0" y="327.0" font-size="17" fill="#15171a" font-weight="600" text-anchor="end">ตัดกู้ร่วม และที่ยังไม่จบ</text>
-<rect x="280.0" y="300.0" width="119.4" height="40.0" rx="7" fill="#ffffff" stroke="#8a9099" stroke-width="2" stroke-dasharray="6 5"/>
-<text x="413.4" y="326.0" font-size="17" fill="#5b6068" font-weight="400" text-anchor="start">เติมใน Task 01–02</text>
-<line x1="480.0" y1="360.0" x2="370.0" y2="388.0" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M378.6 390.7L370.0 388.0L376.3 381.5" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="520.0" y1="360.0" x2="640.0" y2="388.0" stroke="#8a9099" stroke-width="3" stroke-linecap="round"/><path d="M633.6 381.7L640.0 388.0L631.5 390.8" fill="none" stroke="#8a9099" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="180.0" y="396.0" width="310.0" height="74.0" rx="12" fill="#edf7f1" stroke="#1a7f4b" stroke-width="2" />
-<text x="200.0" y="426.0" font-size="16" fill="#1a7f4b" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loans_clean.parquet</text>
-<text x="200.0" y="452.0" font-size="15" fill="#15171a" font-weight="400" text-anchor="start">สิ่งที่รู้วันขอกู้ + เฉลย 0/1</text>
-<rect x="520.0" y="396.0" width="330.0" height="74.0" rx="12" fill="#fdf5e3" stroke="#b27300" stroke-width="2" />
-<text x="540.0" y="426.0" font-size="16" fill="#b27300" font-weight="700" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">loans_outcomes.parquet</text>
-<text x="540.0" y="452.0" font-size="15" fill="#15171a" font-weight="400" text-anchor="start">การจ่ายเงิน (ห้ามใช้ทำนาย)</text>
-<text x="32.0" y="496.0" font-size="14" fill="#5b6068" font-weight="400" text-anchor="start">ตัวเลขจริงจาก Step 02 · แท่งเส้นประ = ยังไม่รู้ ความยาวไม่ใช่ค่าจริง</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 428" width="960" height="428" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">จากข้อมูลดิบเหลือสินเชื่อที่รู้ผล 589,249 สัญญา</title>
+<desc id="description">จาก 2,260,701 แถว เหลือ 2,260,668 หลังตัดแถวสรุปและ ID ซ้ำ เหลือ 1,609,754 หลังกรองอายุสัญญา เหลือ 589,635 หลังกรองปี เหลือ 589,396 หลังเลือกผู้กู้รายบุคคล และเหลือ 589,249 หลังตัดรายที่ยังไม่รู้ผล</desc>
+<rect x="1" y="1" width="958" height="426" rx="16" fill="#f8fafc" stroke="#ccd7e3"/>
+<text x="28" y="42" fill="#17263b" font-size="28" font-weight="700" text-anchor="start">จากข้อมูลดิบเหลือสินเชื่อที่รู้ผล 589,249 สัญญา</text>
+<text x="29" y="71" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">นับหลังทำทีละเงื่อนไข · จำนวนจากผล Step 03</text>
+<text x="78" y="109" fill="#44566d" font-size="16" font-weight="700" text-anchor="start">เงื่อนไข</text>
+<text x="651" y="109" fill="#44566d" font-size="16" font-weight="700" text-anchor="end">แถวที่ตัด</text>
+<text x="902" y="109" fill="#44566d" font-size="16" font-weight="700" text-anchor="end">แถวที่เหลือ</text>
+<path d="M49 142L49 353" fill="none" stroke="#a5b6cc" stroke-width="2" stroke-linecap="round"/>
+<rect x="63" y="122" width="857" height="35" rx="7" fill="#edf2f8" stroke="none"/>
+<circle cx="49" cy="139" r="5" fill="#1e4eaa"/>
+<text x="78" y="145" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">ไฟล์ดิบ</text>
+<text x="651" y="145" fill="#44566d" font-size="17" font-weight="400" text-anchor="end">—</text>
+<text x="902" y="145" fill="#17263b" font-size="19" font-weight="700" text-anchor="end">2,260,701</text>
+<rect x="63" y="164" width="857" height="35" rx="7" fill="#ffffff" stroke="none"/>
+<circle cx="49" cy="181" r="5" fill="#1e4eaa"/>
+<text x="78" y="187" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">ตัดแถวสรุปและ ID ซ้ำ</text>
+<text x="651" y="187" fill="#44566d" font-size="17" font-weight="400" text-anchor="end">33</text>
+<text x="902" y="187" fill="#17263b" font-size="19" font-weight="700" text-anchor="end">2,260,668</text>
+<rect x="63" y="206" width="857" height="35" rx="7" fill="#edf2f8" stroke="none"/>
+<circle cx="49" cy="223" r="5" fill="#1e4eaa"/>
+<text x="78" y="229" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">เก็บสัญญา 36 เดือน</text>
+<text x="651" y="229" fill="#44566d" font-size="17" font-weight="400" text-anchor="end">650,914</text>
+<text x="902" y="229" fill="#17263b" font-size="19" font-weight="700" text-anchor="end">1,609,754</text>
+<rect x="63" y="248" width="857" height="35" rx="7" fill="#ffffff" stroke="none"/>
+<circle cx="49" cy="265" r="5" fill="#1e4eaa"/>
+<text x="78" y="271" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">เก็บปี 2012–2015</text>
+<text x="651" y="271" fill="#44566d" font-size="17" font-weight="400" text-anchor="end">1,020,119</text>
+<text x="902" y="271" fill="#17263b" font-size="19" font-weight="700" text-anchor="end">589,635</text>
+<rect x="63" y="290" width="857" height="35" rx="7" fill="#edf2f8" stroke="none"/>
+<circle cx="49" cy="307" r="5" fill="#1e4eaa"/>
+<text x="78" y="313" fill="#17263b" font-size="18" font-weight="400" text-anchor="start">เฉพาะผู้กู้รายบุคคล</text>
+<text x="651" y="313" fill="#44566d" font-size="17" font-weight="400" text-anchor="end">239</text>
+<text x="902" y="313" fill="#17263b" font-size="19" font-weight="700" text-anchor="end">589,396</text>
+<rect x="63" y="332" width="857" height="35" rx="7" fill="#e3f3ec" stroke="none"/>
+<circle cx="49" cy="349" r="5" fill="#16644e"/>
+<text x="78" y="355" fill="#17263b" font-size="18" font-weight="700" text-anchor="start">เก็บเฉพาะที่รู้ผลแล้ว</text>
+<text x="651" y="355" fill="#44566d" font-size="17" font-weight="400" text-anchor="end">147</text>
+<text x="902" y="355" fill="#16644e" font-size="19" font-weight="700" text-anchor="end">589,249</text>
+<text x="78" y="398" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">ใช้ ID เชื่อมไฟล์ข้อมูลสำหรับโมเดล กับไฟล์ข้อมูลผลการชำระ</text>
 </svg>

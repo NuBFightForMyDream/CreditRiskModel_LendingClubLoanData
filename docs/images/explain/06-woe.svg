@@ -1,22 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 384" width="960" height="384" role="img" aria-label="WoE บอกว่าคนกลุ่มนี้ปลอดภัยแค่ไหน" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
-<title>WoE บอกว่าคนกลุ่มนี้ปลอดภัยแค่ไหน</title>
-<rect x="0.5" y="0.5" width="959" height="383" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
-<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">WoE บอกว่าคนกลุ่มนี้ปลอดภัยแค่ไหน</text>
-<g transform="translate(0 0)">
-<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
-<line x1="480" y1="96" x2="480" y2="290" stroke="#8a9099" stroke-width="2.5" stroke-linecap="round"/>
-<text x="330" y="110" font-size="17" fill="#c62f2f" font-weight="700" text-anchor="middle">เสี่ยงกว่าเฉลี่ย</text>
-<text x="630" y="110" font-size="17" fill="#1a7f4b" font-weight="700" text-anchor="middle">ปลอดภัยกว่าเฉลี่ย</text>
-<text x="44" y="156" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="start">DTI ต่ำกว่า 15</text>
-<rect x="480" y="130" width="226.8" height="40" rx="6" fill="#1a7f4b"/>
-<text x="718.8" y="157" font-size="18" fill="#1a7f4b" font-weight="700" text-anchor="start">+0.405</text>
-<text x="44" y="210" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="start">DTI 15–25</text>
-<rect x="404.96" y="184" width="75.04" height="40" rx="6" fill="#c62f2f"/>
-<text x="392.96" y="211" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="end">-0.134</text>
-<text x="44" y="264" font-size="17.5" fill="#15171a" font-weight="600" text-anchor="start">DTI มากกว่า 25</text>
-<rect x="253.2" y="238" width="226.8" height="40" rx="6" fill="#c62f2f"/>
-<text x="241.2" y="265" font-size="18" fill="#c62f2f" font-weight="700" text-anchor="end">-0.405</text>
-<rect x="32" y="308" width="896" height="52" rx="12" fill="#f3f4f6"/>
-<text x="480" y="341" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">WoE = เลขในแต่ละแท่ง  ·  IV = แรงรวมทั้ง feature (ตัวอย่างนี้ 0.108 = ปานกลาง)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 357" width="960" height="357" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">WoE เปรียบเทียบสัดส่วนของคนจ่ายครบกับคนผิดนัด</title>
+<desc id="description">DTI ต่ำกว่า 15 มีคนจ่ายครบ 50 จาก 100 และคนผิดนัด 25 จาก 100 ค่า WoE เท่ากับ ln ของ 50% หารด้วย 25% ได้บวก 0.693</desc>
+<rect x="1" y="1" width="958" height="355" rx="16" fill="#f8fafc" stroke="#ccd7e3"/>
+<text x="28" y="42" fill="#17263b" font-size="28" font-weight="700" text-anchor="start">WoE เปรียบเทียบสัดส่วนของคนจ่ายครบกับคนผิดนัด</text>
+<text x="29" y="71" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">ตัวอย่างสมมติ · ทั้งพอร์ตมีคนจ่ายครบ 100 ราย และคนผิดนัด 100 ราย</text>
+<text x="49" y="119" fill="#44566d" font-size="17" font-weight="700" text-anchor="start">ช่วง DTI</text>
+<text x="370" y="119" fill="#44566d" font-size="17" font-weight="700" text-anchor="middle">สัดส่วนคนจ่ายครบ</text>
+<text x="590" y="119" fill="#44566d" font-size="17" font-weight="700" text-anchor="middle">สัดส่วนคนผิดนัด</text>
+<text x="837" y="119" fill="#44566d" font-size="15" font-weight="700" text-anchor="middle">WoE = ln(สัดส่วนแรก ÷ สัดส่วนหลัง)</text>
+<rect x="30" y="140" width="900" height="42" rx="8" fill="#e9f5ef" stroke="none"/>
+<text x="49" y="171" fill="#17263b" font-size="18" font-weight="700" text-anchor="start">ต่ำกว่า 15%</text>
+<text x="370" y="171" fill="#17263b" font-size="18" font-weight="400" text-anchor="middle">50 / 100 = 50%</text>
+<text x="590" y="171" fill="#17263b" font-size="18" font-weight="400" text-anchor="middle">25 / 100 = 25%</text>
+<text x="837" y="171" fill="#16644e" font-size="22" font-weight="700" text-anchor="middle">+0.693</text>
+<rect x="30" y="191" width="900" height="42" rx="8" fill="#faedf0" stroke="none"/>
+<text x="49" y="222" fill="#17263b" font-size="18" font-weight="700" text-anchor="start">15–25%</text>
+<text x="370" y="222" fill="#17263b" font-size="18" font-weight="400" text-anchor="middle">30 / 100 = 30%</text>
+<text x="590" y="222" fill="#17263b" font-size="18" font-weight="400" text-anchor="middle">35 / 100 = 35%</text>
+<text x="837" y="222" fill="#9f2943" font-size="22" font-weight="700" text-anchor="middle">-0.154</text>
+<rect x="30" y="242" width="900" height="42" rx="8" fill="#faedf0" stroke="none"/>
+<text x="49" y="273" fill="#17263b" font-size="18" font-weight="700" text-anchor="start">มากกว่า 25%</text>
+<text x="370" y="273" fill="#17263b" font-size="18" font-weight="400" text-anchor="middle">20 / 100 = 20%</text>
+<text x="590" y="273" fill="#17263b" font-size="18" font-weight="400" text-anchor="middle">40 / 100 = 40%</text>
+<text x="837" y="273" fill="#9f2943" font-size="22" font-weight="700" text-anchor="middle">-0.693</text>
+<text x="40" y="309" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">WoE บวก: คนกลุ่มนี้พบมากกว่าในฝั่งจ่ายครบ  ·  WoE ลบ: พบมากกว่าในฝั่งผิดนัด</text>
+<text x="40" y="335" fill="#44566d" font-size="16" font-weight="400" text-anchor="start">IV รวมข้อมูลจากทุกช่วง DTI เพื่อสรุปพลังแยกกลุ่มของตัวแปรนี้</text>
 </svg>

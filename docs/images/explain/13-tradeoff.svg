@@ -1,34 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 426" width="960" height="426" role="img" aria-label="เข้มแค่ไหนถึงจะดี?" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
-<title>เข้มแค่ไหนถึงจะดี?</title>
-<rect x="0.5" y="0.5" width="959" height="425" rx="10" fill="#fff" stroke="#d8dade" stroke-width="1"/>
-<text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">เข้มแค่ไหนถึงจะดี?</text>
-<g transform="translate(0 0)">
-<text x="928" y="50" font-size="15" fill="#5b6068" font-weight="400" text-anchor="end">ตัวเลขสมมติ</text>
-<rect x="32" y="84" width="284" height="250" rx="14" fill="#f3f4f6"/>
-<text x="174.0" y="118" font-size="18.5" fill="#15171a" font-weight="700" text-anchor="middle">อนุมัติทุกคน</text>
-<rect x="84" y="249.5" width="76" height="40.5" rx="5" fill="#c62f2f"/>
-<text x="122.0" y="240.5" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">15%</text>
-<rect x="188" y="288" width="76" height="2" rx="5" fill="#a65f00"/>
-<text x="226.0" y="279" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">0%</text>
-<text x="122" y="318" font-size="16" fill="#c62f2f" font-weight="700" text-anchor="middle">เบี้ยว</text>
-<text x="226" y="318" font-size="16" fill="#a65f00" font-weight="700" text-anchor="middle">ลูกค้าดีที่เสีย</text>
-<rect x="338" y="84" width="284" height="250" rx="14" fill="#f3f4f6"/>
-<text x="480.0" y="118" font-size="18.5" fill="#15171a" font-weight="700" text-anchor="middle">อนุมัติ 80%</text>
-<rect x="390" y="260.3" width="76" height="29.700000000000003" rx="5" fill="#c62f2f"/>
-<text x="428.0" y="251.3" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">11%</text>
-<rect x="494" y="246.8" width="76" height="43.2" rx="5" fill="#a65f00"/>
-<text x="532.0" y="237.8" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">16%</text>
-<text x="428" y="318" font-size="16" fill="#c62f2f" font-weight="700" text-anchor="middle">เบี้ยว</text>
-<text x="532" y="318" font-size="16" fill="#a65f00" font-weight="700" text-anchor="middle">ลูกค้าดีที่เสีย</text>
-<rect x="644" y="84" width="284" height="250" rx="14" fill="#f3f4f6"/>
-<text x="786.0" y="118" font-size="18.5" fill="#15171a" font-weight="700" text-anchor="middle">อนุมัติ 50%</text>
-<rect x="696" y="268.4" width="76" height="21.6" rx="5" fill="#c62f2f"/>
-<text x="734.0" y="259.4" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">8%</text>
-<rect x="800" y="165.8" width="76" height="124.2" rx="5" fill="#a65f00"/>
-<text x="838.0" y="156.8" font-size="17" fill="#15171a" font-weight="700" text-anchor="middle">46%</text>
-<text x="734" y="318" font-size="16" fill="#c62f2f" font-weight="700" text-anchor="middle">เบี้ยว</text>
-<text x="838" y="318" font-size="16" fill="#a65f00" font-weight="700" text-anchor="middle">ลูกค้าดีที่เสีย</text>
-<rect x="32" y="350" width="896" height="52" rx="12" fill="#f3f4f6"/>
-<text x="480" y="383" font-size="18" fill="#15171a" font-weight="600" text-anchor="middle">ยิ่งเข้ม คนเบี้ยวยิ่งน้อย แต่ก็เสียลูกค้าดีมากขึ้น</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 375" width="960" height="375" role="img" aria-labelledby="title description" font-family="'Sukhumvit Set','Noto Sans Thai',Thonburi,Tahoma,sans-serif">
+<title id="title">อนุมัติน้อยลง แลกอะไรกับอะไร?</title>
+<desc id="description">อนุมัติ 100% ผิดนัด 150 จาก 1000 และเสียคนจ่ายครบ 0 จาก 850 อนุมัติ 80% ผิดนัด 90 จาก 800 และเสียคนจ่ายครบ 140 จาก 850 อนุมัติ 50% ผิดนัด 35 จาก 500 และเสียคนจ่ายครบ 385 จาก 850</desc>
+<rect x="1" y="1" width="958" height="373" rx="16" fill="#f8fafc" stroke="#ccd7e3"/>
+<text x="28" y="42" fill="#17263b" font-size="28" font-weight="700" text-anchor="start">อนุมัติน้อยลง แลกอะไรกับอะไร?</text>
+<text x="29" y="71" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">ตัวอย่างสมมติ · ผู้สมัครเดิม 1,000 ราย ในจำนวนนี้มีคนจ่ายครบ 850 ราย</text>
+<rect x="28" y="98" width="288" height="227" rx="12" fill="#ffffff" stroke="#ccd7e3"/>
+<text x="45" y="133" fill="#1e4eaa" font-size="20" font-weight="700" text-anchor="start">อนุมัติ 100% · 1,000 ราย</text>
+<text x="45" y="169" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">ผิดนัดในกลุ่มที่อนุมัติ</text>
+<text x="45" y="200" fill="#9f2943" font-size="22" font-weight="700" text-anchor="start">150 ÷ 1,000 = 15.0%</text>
+<path d="M45 217L299 217" fill="none" stroke="#ccd7e3" stroke-width="1" stroke-linecap="round"/>
+<text x="45" y="252" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">คนจ่ายครบที่ถูกปฏิเสธ</text>
+<text x="45" y="287" fill="#875008" font-size="22" font-weight="700" text-anchor="start">0 ÷ 850 = 0.0%</text>
+<rect x="336" y="98" width="288" height="227" rx="12" fill="#ffffff" stroke="#ccd7e3"/>
+<text x="353" y="133" fill="#1e4eaa" font-size="20" font-weight="700" text-anchor="start">อนุมัติ 80% · 800 ราย</text>
+<text x="353" y="169" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">ผิดนัดในกลุ่มที่อนุมัติ</text>
+<text x="353" y="200" fill="#9f2943" font-size="22" font-weight="700" text-anchor="start">90 ÷ 800 = 11.25%</text>
+<path d="M353 217L607 217" fill="none" stroke="#ccd7e3" stroke-width="1" stroke-linecap="round"/>
+<text x="353" y="252" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">คนจ่ายครบที่ถูกปฏิเสธ</text>
+<text x="353" y="287" fill="#875008" font-size="22" font-weight="700" text-anchor="start">140 ÷ 850 = 16.5%</text>
+<rect x="644" y="98" width="288" height="227" rx="12" fill="#ffffff" stroke="#ccd7e3"/>
+<text x="661" y="133" fill="#1e4eaa" font-size="20" font-weight="700" text-anchor="start">อนุมัติ 50% · 500 ราย</text>
+<text x="661" y="169" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">ผิดนัดในกลุ่มที่อนุมัติ</text>
+<text x="661" y="200" fill="#9f2943" font-size="22" font-weight="700" text-anchor="start">35 ÷ 500 = 7.0%</text>
+<path d="M661 217L915 217" fill="none" stroke="#ccd7e3" stroke-width="1" stroke-linecap="round"/>
+<text x="661" y="252" fill="#44566d" font-size="17" font-weight="400" text-anchor="start">คนจ่ายครบที่ถูกปฏิเสธ</text>
+<text x="661" y="287" fill="#875008" font-size="22" font-weight="700" text-anchor="start">385 ÷ 850 = 45.3%</text>
+<text x="480" y="355" fill="#44566d" font-size="16" font-weight="400" text-anchor="middle">อัตราผิดนัดใช้คนที่อนุมัติเป็นฐาน ส่วนลูกค้าดีที่เสียไปใช้คนจ่ายครบทั้งหมดเป็นฐาน</text>
 </svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 07 Task 05 · ขั้นที่ 2: ถ้าผิดไปทางเดียวกัน: fit calibrator ครึ่งแรก วัดครึ่งหลัง" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 07 Task 05 · ขั้นที่ 2: ถ้าผิดไปทางเดียวกัน: fit calibrator ครึ่งแรก วัดครึ่งหลัง</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 05 · ขั้นที่ 2</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 07 · PD Modeling</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">ถ้าผิดไปทางเดียวกัน: fit calibrator ครึ่งแรก วัดครึ่งหลัง</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="160.0" width="112.0" height="44.0" rx="8" fill="#eff3fe" stroke="#2457d6" stroke-width="1.2"/>
+<text x="108.0" y="179.0" font-size="12.5" fill="#2457d6" font-weight="700" text-anchor="middle">ม.ค.–มิ.ย.</text>
+<text x="108.0" y="196.0" font-size="11.5" fill="#2457d6" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">fit</text>
+<rect x="168.0" y="160.0" width="112.0" height="44.0" rx="8" fill="#edf7f1" stroke="#1a7f4b" stroke-width="1.2"/>
+<text x="224.0" y="179.0" font-size="12.5" fill="#1a7f4b" font-weight="700" text-anchor="middle">ก.ค.–ธ.ค.</text>
+<text x="224.0" y="196.0" font-size="11.5" fill="#1a7f4b" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">check</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ปี 2014 แบ่งครึ่ง</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">LogisticRegression()</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">  .fit(logit(raw_pd_h1), y_h1)</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">brier(before) vs brier(after)</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">Platt scaling บนครึ่งแรก</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">เทียบ Brier บนครึ่งหลัง</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676" y1="210" x2="908" y2="210" stroke="#8a9099" stroke-width="1.2"/>
+<rect x="678.0" y="199.2" width="26.0" height="10.8" rx="2" fill="#2457d6"/>
+<rect x="705.0" y="199.2" width="26.0" height="10.8" rx="2" fill="#8a9099"/>
+<rect x="736.0" y="189.5" width="26.0" height="20.5" rx="2" fill="#2457d6"/>
+<rect x="763.0" y="189.5" width="26.0" height="20.5" rx="2" fill="#8a9099"/>
+<rect x="794.0" y="177.6" width="26.0" height="32.4" rx="2" fill="#2457d6"/>
+<rect x="821.0" y="177.6" width="26.0" height="32.4" rx="2" fill="#8a9099"/>
+<rect x="852.0" y="161.4" width="26.0" height="48.6" rx="2" fill="#2457d6"/>
+<rect x="879.0" y="160.3" width="26.0" height="49.7" rx="2" fill="#8a9099"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">PD ใกล้ค่าจริงขึ้น</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">อันดับเดิม AUC ไม่เปลี่ยน</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ใช้ครึ่งหลังวัด เพราะถ้าวัดบนข้อมูลที่ใช้ fit จะดูดีเกินจริง</text>
+</svg>

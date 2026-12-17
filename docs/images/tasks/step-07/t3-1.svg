@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 07 Task 03 · ขั้นที่ 1: Decision tree เล็ก ๆ (ลึก 3–4 ชั้น) แล้ววาดออกมาอ่าน" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 07 Task 03 · ขั้นที่ 1: Decision tree เล็ก ๆ (ลึก 3–4 ชั้น) แล้ววาดออกมาอ่าน</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 03 · ขั้นที่ 1</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 07 · PD Modeling</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">Decision tree เล็ก ๆ (ลึก 3–4 ชั้น) แล้ววาดออกมาอ่าน</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="156.0" width="122.1" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="113.1" y="172.5" font-size="13" fill="#15171a" font-weight="600" text-anchor="middle">ค่าเดิม ไม่ใช่ WoE</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">feature ที่คัดแล้ว</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">แปลงกลุ่มเป็น dummy</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">DecisionTreeClassifier(</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">  max_depth=3)</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">print_tree(node=0)</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ถามทีละคำถาม</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">แล้วพิมพ์ทุกกิ่งออกมา</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<rect x="676.0" y="164.0" width="66.7" height="36.0" rx="8" fill="#eff3fe" stroke="#2457d6" stroke-width="1.2"/>
+<text x="709.3" y="186.0" font-size="12" fill="#2457d6" font-weight="700" text-anchor="middle">fico ต่ำ?</text>
+<line x1="745.7" y1="182.0" x2="754.7" y2="182.0" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M750.6666666666666 178L755.6666666666666 182L750.6666666666666 186" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="758.7" y="164.0" width="66.7" height="36.0" rx="8" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="792.0" y="186.0" font-size="12" fill="#15171a" font-weight="700" text-anchor="middle">ใช่: dti?</text>
+<line x1="828.3" y1="182.0" x2="837.3" y2="182.0" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M833.3333333333333 178L838.3333333333333 182L833.3333333333333 186" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="841.3" y="164.0" width="66.7" height="36.0" rx="8" fill="#fdf3e6" stroke="#a65f00" stroke-width="1.2"/>
+<text x="874.7" y="186.0" font-size="12" fill="#a65f00" font-weight="700" text-anchor="middle">PD ใบ</text>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">คำถามแรก = feature ที่สำคัญสุด</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ใบไม้ = PD ของกลุ่มนั้น</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ต้นไม้เล็กอ่านได้ด้วยตา ช่วยเช็กว่าโมเดลแบ่งคนแบบที่สมเหตุสมผล</text>
+</svg>

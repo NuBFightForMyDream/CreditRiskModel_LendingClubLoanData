@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 05 Task 01 · ขั้นที่ 4: สร้าง log_income เพื่อบีบค่ารายได้ที่สูงมาก" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 05 Task 01 · ขั้นที่ 4: สร้าง log_income เพื่อบีบค่ารายได้ที่สูงมาก</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 01 · ขั้นที่ 4</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 05 · Feature Engineering</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">สร้าง log_income เพื่อบีบค่ารายได้ที่สูงมาก</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<line x1="52.0" y1="210.0" x2="284.0" y2="210.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="53.0" y="203.9" width="8.5" height="6.1" rx="1.5" fill="#2457d6"/>
+<rect x="63.5" y="196.4" width="8.5" height="13.6" rx="1.5" fill="#2457d6"/>
+<rect x="74.1" y="191.0" width="8.5" height="19.0" rx="1.5" fill="#2457d6"/>
+<rect x="84.6" y="187.9" width="8.5" height="22.1" rx="1.5" fill="#2457d6"/>
+<rect x="95.2" y="186.9" width="8.5" height="23.1" rx="1.5" fill="#2457d6"/>
+<rect x="105.7" y="187.4" width="8.5" height="22.6" rx="1.5" fill="#2457d6"/>
+<rect x="116.3" y="188.8" width="8.5" height="21.2" rx="1.5" fill="#2457d6"/>
+<rect x="126.8" y="190.8" width="8.5" height="19.2" rx="1.5" fill="#2457d6"/>
+<rect x="137.4" y="193.1" width="8.5" height="16.9" rx="1.5" fill="#2457d6"/>
+<rect x="147.9" y="195.3" width="8.5" height="14.7" rx="1.5" fill="#2457d6"/>
+<rect x="158.5" y="197.5" width="8.5" height="12.5" rx="1.5" fill="#2457d6"/>
+<rect x="169.0" y="199.5" width="8.5" height="10.5" rx="1.5" fill="#2457d6"/>
+<rect x="179.5" y="201.3" width="8.5" height="8.7" rx="1.5" fill="#2457d6"/>
+<rect x="190.1" y="202.8" width="8.5" height="7.2" rx="1.5" fill="#2457d6"/>
+<rect x="200.6" y="204.1" width="8.5" height="5.9" rx="1.5" fill="#2457d6"/>
+<rect x="211.2" y="205.2" width="8.5" height="4.8" rx="1.5" fill="#2457d6"/>
+<rect x="221.7" y="206.2" width="8.5" height="3.8" rx="1.5" fill="#2457d6"/>
+<rect x="232.3" y="206.9" width="8.5" height="3.1" rx="1.5" fill="#2457d6"/>
+<rect x="242.8" y="207.5" width="8.5" height="2.5" rx="1.5" fill="#2457d6"/>
+<rect x="253.4" y="208.0" width="8.5" height="2.0" rx="1.5" fill="#2457d6"/>
+<rect x="263.9" y="208.5" width="8.5" height="1.5" rx="1.5" fill="#2457d6"/>
+<rect x="274.5" y="208.8" width="8.5" height="1.2" rx="1.5" fill="#2457d6"/>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">annual_inc</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">หางยาวไปทางขวา</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="166.5" width="232.0" height="31.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">np.log(positive_income)</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ลอการิทึมธรรมชาติ</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ค่าสูงมากจะถูกบีบเข้ามา</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676.0" y1="210.0" x2="908.0" y2="210.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="677.0" y="208.3" width="8.5" height="1.7" rx="1.5" fill="#2457d6"/>
+<rect x="687.5" y="206.9" width="8.5" height="3.1" rx="1.5" fill="#2457d6"/>
+<rect x="698.1" y="204.6" width="8.5" height="5.4" rx="1.5" fill="#2457d6"/>
+<rect x="708.6" y="201.0" width="8.5" height="9.0" rx="1.5" fill="#2457d6"/>
+<rect x="719.2" y="196.1" width="8.5" height="13.9" rx="1.5" fill="#2457d6"/>
+<rect x="729.7" y="189.8" width="8.5" height="20.2" rx="1.5" fill="#2457d6"/>
+<rect x="740.3" y="182.4" width="8.5" height="27.6" rx="1.5" fill="#2457d6"/>
+<rect x="750.8" y="174.5" width="8.5" height="35.5" rx="1.5" fill="#2457d6"/>
+<rect x="761.4" y="167.2" width="8.5" height="42.8" rx="1.5" fill="#2457d6"/>
+<rect x="771.9" y="161.5" width="8.5" height="48.5" rx="1.5" fill="#2457d6"/>
+<rect x="782.5" y="158.4" width="8.5" height="51.6" rx="1.5" fill="#2457d6"/>
+<rect x="793.0" y="158.4" width="8.5" height="51.6" rx="1.5" fill="#2457d6"/>
+<rect x="803.5" y="161.5" width="8.5" height="48.5" rx="1.5" fill="#2457d6"/>
+<rect x="814.1" y="167.2" width="8.5" height="42.8" rx="1.5" fill="#2457d6"/>
+<rect x="824.6" y="174.5" width="8.5" height="35.5" rx="1.5" fill="#2457d6"/>
+<rect x="835.2" y="182.4" width="8.5" height="27.6" rx="1.5" fill="#2457d6"/>
+<rect x="845.7" y="189.8" width="8.5" height="20.2" rx="1.5" fill="#2457d6"/>
+<rect x="856.3" y="196.1" width="8.5" height="13.9" rx="1.5" fill="#2457d6"/>
+<rect x="866.8" y="201.0" width="8.5" height="9.0" rx="1.5" fill="#2457d6"/>
+<rect x="877.4" y="204.6" width="8.5" height="5.4" rx="1.5" fill="#2457d6"/>
+<rect x="887.9" y="206.9" width="8.5" height="3.1" rx="1.5" fill="#2457d6"/>
+<rect x="898.5" y="208.3" width="8.5" height="1.7" rx="1.5" fill="#2457d6"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">log_income</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">รูปทรงสมมาตรขึ้น</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ไม่ให้คนรายได้สูงมากไม่กี่คนมีอิทธิพลกับโมเดลเกินไป</text>
+</svg>

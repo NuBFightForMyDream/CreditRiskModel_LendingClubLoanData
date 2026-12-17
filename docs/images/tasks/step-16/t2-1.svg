@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 16 Task 02 · ขั้นที่ 1: เลือก 3 รายจาก valid: ผ่านชัด / ไม่ผ่านชัด / ก้ำกึ่ง" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 16 Task 02 · ขั้นที่ 1: เลือก 3 รายจาก valid: ผ่านชัด / ไม่ผ่านชัด / ก้ำกึ่ง</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 02 · ขั้นที่ 1</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 16 · Explainable AI</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">เลือก 3 รายจาก valid: ผ่านชัด / ไม่ผ่านชัด / ก้ำกึ่ง</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<line x1="52.0" y1="210.0" x2="284.0" y2="210.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="53.0" y="208.3" width="8.5" height="1.7" rx="1.5" fill="#2457d6"/>
+<rect x="63.5" y="206.9" width="8.5" height="3.1" rx="1.5" fill="#2457d6"/>
+<rect x="74.1" y="204.6" width="8.5" height="5.4" rx="1.5" fill="#2457d6"/>
+<rect x="84.6" y="201.0" width="8.5" height="9.0" rx="1.5" fill="#2457d6"/>
+<rect x="95.2" y="196.1" width="8.5" height="13.9" rx="1.5" fill="#2457d6"/>
+<rect x="105.7" y="189.8" width="8.5" height="20.2" rx="1.5" fill="#2457d6"/>
+<rect x="116.3" y="182.4" width="8.5" height="27.6" rx="1.5" fill="#2457d6"/>
+<rect x="126.8" y="174.5" width="8.5" height="35.5" rx="1.5" fill="#2457d6"/>
+<rect x="137.4" y="167.2" width="8.5" height="42.8" rx="1.5" fill="#2457d6"/>
+<rect x="147.9" y="161.5" width="8.5" height="48.5" rx="1.5" fill="#2457d6"/>
+<rect x="158.5" y="158.4" width="8.5" height="51.6" rx="1.5" fill="#2457d6"/>
+<rect x="169.0" y="158.4" width="8.5" height="51.6" rx="1.5" fill="#2457d6"/>
+<rect x="179.5" y="161.5" width="8.5" height="48.5" rx="1.5" fill="#2457d6"/>
+<rect x="190.1" y="167.2" width="8.5" height="42.8" rx="1.5" fill="#2457d6"/>
+<rect x="200.6" y="174.5" width="8.5" height="35.5" rx="1.5" fill="#2457d6"/>
+<rect x="211.2" y="182.4" width="8.5" height="27.6" rx="1.5" fill="#2457d6"/>
+<rect x="221.7" y="189.8" width="8.5" height="20.2" rx="1.5" fill="#2457d6"/>
+<rect x="232.3" y="196.1" width="8.5" height="13.9" rx="1.5" fill="#2457d6"/>
+<rect x="242.8" y="201.0" width="8.5" height="9.0" rx="1.5" fill="#2457d6"/>
+<rect x="253.4" y="204.6" width="8.5" height="5.4" rx="1.5" fill="#2457d6"/>
+<rect x="263.9" y="206.9" width="8.5" height="3.1" rx="1.5" fill="#2457d6"/>
+<rect x="274.5" y="208.3" width="8.5" height="1.7" rx="1.5" fill="#2457d6"/>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">คะแนนของ valid</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">+ เส้นตัดจาก Step 13</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="164.0" width="66.7" height="36.0" rx="8" fill="#fbeaea" stroke="#c62f2f" stroke-width="1.2"/>
+<text x="397.3" y="186.0" font-size="12" fill="#c62f2f" font-weight="700" text-anchor="middle">ไม่ผ่านชัด</text>
+<line x1="433.7" y1="182.0" x2="442.7" y2="182.0" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M438.6666666666667 178L443.6666666666667 182L438.6666666666667 186" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="446.7" y="164.0" width="66.7" height="36.0" rx="8" fill="#fdf3e6" stroke="#a65f00" stroke-width="1.2"/>
+<text x="480.0" y="186.0" font-size="12" fill="#a65f00" font-weight="700" text-anchor="middle">ก้ำกึ่ง</text>
+<line x1="516.3" y1="182.0" x2="525.3" y2="182.0" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M521.3333333333334 178L526.3333333333334 182L521.3333333333334 186" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="529.3" y="164.0" width="66.7" height="36.0" rx="8" fill="#edf7f1" stroke="#1a7f4b" stroke-width="1.2"/>
+<text x="562.7" y="186.0" font-size="12" fill="#1a7f4b" font-weight="700" text-anchor="middle">ผ่านชัด</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">หยิบคนจากแต่ละช่วง</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<rect x="676.0" y="156.0" width="67.8" height="24.0" rx="12" fill="#eff3fe"/>
+<text x="709.9" y="172.5" font-size="12.5" fill="#2457d6" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">id × 3</text>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">3 คนที่จะอธิบาย</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ลูกค้าอยากรู้เรื่องของตัวเอง ไม่ใช่ภาพรวม</text>
+</svg>

@@ -4,7 +4,7 @@
 <text x="32" y="52" font-size="25" fill="#15171a" font-weight="700" text-anchor="start">ทำไมต้องแปลงเป็น Parquet?</text>
 <g transform="translate(0 0)">
 <rect x="32" y="84" width="428" height="236" rx="14" fill="#fdf0ef"/>
-<text x="44" y="118" font-size="18.5" fill="#c62f2f" font-weight="700" text-anchor="start">CSV: เปิดทีต้องอ่านทุกคอลัมน์</text>
+<text x="44" y="118" font-size="18.5" fill="#c62f2f" font-weight="700" text-anchor="start">CSV: ข้อมูลเก็บเรียงทีละแถว</text>
 <rect x="44.0" y="138" width="16" height="17" rx="3" fill="#c62f2f"/>
 <rect x="44.0" y="160" width="16" height="17" rx="3" fill="#c62f2f"/>
 <rect x="44.0" y="182" width="16" height="17" rx="3" fill="#c62f2f"/>
@@ -125,7 +125,7 @@
 <rect x="429.7" y="204" width="16" height="17" rx="3" fill="#c62f2f"/>
 <rect x="429.7" y="226" width="16" height="17" rx="3" fill="#c62f2f"/>
 <rect x="429.7" y="248" width="16" height="17" rx="3" fill="#c62f2f"/>
-<text x="44" y="304" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">151 คอลัมน์เข้าแรมหมด เสี่ยงแรมเต็ม</text>
+<text x="44" y="304" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">แม้เลือกคอลัมน์ ก็ยังต้องอ่านผ่านแถว</text>
 <rect x="508" y="84" width="428" height="236" rx="14" fill="#edf7f1"/>
 <text x="520" y="118" font-size="18.5" fill="#1a7f4b" font-weight="700" text-anchor="start">Parquet: หยิบเฉพาะที่ใช้</text>
 <rect x="520.0" y="138" width="16" height="17" rx="3" fill="#e3e6ea"/>
@@ -248,6 +248,6 @@
 <rect x="905.7" y="204" width="16" height="17" rx="3" fill="#e3e6ea"/>
 <rect x="905.7" y="226" width="16" height="17" rx="3" fill="#e3e6ea"/>
 <rect x="905.7" y="248" width="16" height="17" rx="3" fill="#e3e6ea"/>
-<text x="520" y="304" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">เบาและเร็ว ใช้ได้ทั้งโปรเจกต์</text>
+<text x="520" y="304" font-size="17" fill="#15171a" font-weight="400" text-anchor="start">อ่านจากไฟล์เฉพาะคอลัมน์ที่ขอ</text>
 </g>
 </svg>

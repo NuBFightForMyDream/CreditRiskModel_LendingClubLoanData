@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 04 Task 01 · ขั้นที่ 1: วาด histogram แล้วหาค่ามัธยฐานกับช่วงกลาง 50%" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 04 Task 01 · ขั้นที่ 1: วาด histogram แล้วหาค่ามัธยฐานกับช่วงกลาง 50%</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 01 · ขั้นที่ 1</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 04 · Exploratory Data Analysis</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">วาด histogram แล้วหาค่ามัธยฐานกับช่วงกลาง 50%</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="156.0" width="90.6" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="97.3" y="172.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">loan_amnt</text>
+<rect x="148.6" y="156.0" width="98.2" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="197.8" y="172.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">annual_inc</text>
+<rect x="52.0" y="186.0" width="44.9" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="74.4" y="202.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">dti</text>
+<rect x="102.9" y="186.0" width="128.8" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="167.2" y="202.5" font-size="12.5" fill="#15171a" font-weight="600" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">fico_range_low</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">5 คอลัมน์ตัวเลข</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">รวม revol_util (ทุกปี)</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">describe()  # 25% 50% 75%</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">ax.hist(col, bins=edges)</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">ax.axvline(col.median())</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">กำหนดช่วงแท่งเองทีละคอลัมน์</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">รายได้ใช้ช่วงแบบ log</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676.0" y1="210.0" x2="908.0" y2="210.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="677.0" y="203.9" width="8.5" height="6.1" rx="1.5" fill="#2457d6"/>
+<rect x="687.5" y="196.4" width="8.5" height="13.6" rx="1.5" fill="#2457d6"/>
+<rect x="698.1" y="191.0" width="8.5" height="19.0" rx="1.5" fill="#2457d6"/>
+<rect x="708.6" y="187.9" width="8.5" height="22.1" rx="1.5" fill="#2457d6"/>
+<rect x="719.2" y="186.9" width="8.5" height="23.1" rx="1.5" fill="#2457d6"/>
+<rect x="729.7" y="187.4" width="8.5" height="22.6" rx="1.5" fill="#2457d6"/>
+<rect x="740.3" y="188.8" width="8.5" height="21.2" rx="1.5" fill="#2457d6"/>
+<rect x="750.8" y="190.8" width="8.5" height="19.2" rx="1.5" fill="#2457d6"/>
+<rect x="761.4" y="193.1" width="8.5" height="16.9" rx="1.5" fill="#2457d6"/>
+<rect x="771.9" y="195.3" width="8.5" height="14.7" rx="1.5" fill="#2457d6"/>
+<rect x="782.5" y="197.5" width="8.5" height="12.5" rx="1.5" fill="#2457d6"/>
+<rect x="793.0" y="199.5" width="8.5" height="10.5" rx="1.5" fill="#2457d6"/>
+<rect x="803.5" y="201.3" width="8.5" height="8.7" rx="1.5" fill="#2457d6"/>
+<rect x="814.1" y="202.8" width="8.5" height="7.2" rx="1.5" fill="#2457d6"/>
+<rect x="824.6" y="204.1" width="8.5" height="5.9" rx="1.5" fill="#2457d6"/>
+<rect x="835.2" y="205.2" width="8.5" height="4.8" rx="1.5" fill="#2457d6"/>
+<rect x="845.7" y="206.2" width="8.5" height="3.8" rx="1.5" fill="#2457d6"/>
+<rect x="856.3" y="206.9" width="8.5" height="3.1" rx="1.5" fill="#2457d6"/>
+<rect x="866.8" y="207.5" width="8.5" height="2.5" rx="1.5" fill="#2457d6"/>
+<rect x="877.4" y="208.0" width="8.5" height="2.0" rx="1.5" fill="#2457d6"/>
+<rect x="887.9" y="208.5" width="8.5" height="1.5" rx="1.5" fill="#2457d6"/>
+<rect x="898.5" y="208.8" width="8.5" height="1.2" rx="1.5" fill="#2457d6"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">รูปทรงการกระจาย + เส้นมัธยฐาน</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">รู้ว่าลูกค้าทั่วไปหน้าตาแบบไหน</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">รายได้สูงมากไม่กี่คนดึงค่าเฉลี่ยขึ้นได้ มัธยฐานจึงบอกค่าทั่วไปได้ดีกว่า</text>
+</svg>

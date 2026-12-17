@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 18 Task 01 · ขั้นที่ 2: ตั้งเกณฑ์เหลือง/แดง และสิ่งที่ต้องทำเมื่อเตือน" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 18 Task 01 · ขั้นที่ 2: ตั้งเกณฑ์เหลือง/แดง และสิ่งที่ต้องทำเมื่อเตือน</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 01 · ขั้นที่ 2</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 18 · Model Monitoring</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">ตั้งเกณฑ์เหลือง/แดง และสิ่งที่ต้องทำเมื่อเตือน</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="154.0" width="76.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="90.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">ดูอะไร</text>
+<rect x="52.0" y="172.0" width="76.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="52.0" y="185.0" width="76.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="52.0" y="198.0" width="76.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="131.0" y="154.0" width="76.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="169.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">วัดด้วย</text>
+<rect x="131.0" y="172.0" width="76.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="131.0" y="185.0" width="76.0" height="10.0" rx="2" fill="#fdf3e6" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="131.0" y="198.0" width="76.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="210.0" y="154.0" width="70.0" height="15.0" rx="2" fill="#15171a"/>
+<text x="245.0" y="165.0" font-size="10.5" fill="#ffffff" font-weight="600" text-anchor="middle">บ่อย</text>
+<rect x="210.0" y="172.0" width="70.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="210.0" y="185.0" width="70.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<rect x="210.0" y="198.0" width="70.0" height="10.0" rx="2" fill="#ffffff" stroke="#dfe2e6" stroke-width="1"/>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ตารางจากขั้นที่ 1</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="164.0" width="66.7" height="36.0" rx="8" fill="#edf7f1" stroke="#1a7f4b" stroke-width="1.2"/>
+<text x="397.3" y="179.0" font-size="12" fill="#1a7f4b" font-weight="700" text-anchor="middle">PSI &lt; 0.1</text>
+<text x="397.3" y="193.0" font-size="12" fill="#1a7f4b" font-weight="700" text-anchor="middle">ปกติ</text>
+<line x1="433.7" y1="182.0" x2="442.7" y2="182.0" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M438.6666666666667 178L443.6666666666667 182L438.6666666666667 186" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="446.7" y="164.0" width="66.7" height="36.0" rx="8" fill="#fdf3e6" stroke="#a65f00" stroke-width="1.2"/>
+<text x="480.0" y="179.0" font-size="12" fill="#a65f00" font-weight="700" text-anchor="middle">0.1–0.25</text>
+<text x="480.0" y="193.0" font-size="12" fill="#a65f00" font-weight="700" text-anchor="middle">เหลือง</text>
+<line x1="516.3" y1="182.0" x2="525.3" y2="182.0" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M521.3333333333334 178L526.3333333333334 182L521.3333333333334 186" fill="none" stroke="#8a9099" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="529.3" y="164.0" width="66.7" height="36.0" rx="8" fill="#fbeaea" stroke="#c62f2f" stroke-width="1.2"/>
+<text x="562.7" y="179.0" font-size="12" fill="#c62f2f" font-weight="700" text-anchor="middle">&gt; 0.25</text>
+<text x="562.7" y="193.0" font-size="12" fill="#c62f2f" font-weight="700" text-anchor="middle">แดง</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">เกณฑ์ที่นิยมใช้</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<rect x="676.0" y="154.0" width="232.0" height="17.0" rx="4" fill="#fdf3e6" stroke="#dfe2e6" stroke-width="1"/>
+<text x="684.0" y="167.0" font-size="11.5" fill="#a65f00" font-weight="500" text-anchor="start">เหลือง → ใครดู ทำอะไร</text>
+<rect x="676.0" y="174.0" width="232.0" height="17.0" rx="4" fill="#fbeaea" stroke="#dfe2e6" stroke-width="1"/>
+<text x="684.0" y="187.0" font-size="11.5" fill="#c62f2f" font-weight="500" text-anchor="start">แดง → ใครดู ทำอะไร</text>
+<line x1="684" y1="182.5" x2="791.525" y2="182.5" stroke="#c62f2f" stroke-width="1.5"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ทุกช่องแดงต้องมีงานที่ทำ</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">เตือนแล้วไม่มีใครทำอะไร ก็ไม่มีประโยชน์</text>
+</svg>

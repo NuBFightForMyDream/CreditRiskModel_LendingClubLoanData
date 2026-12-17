@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 13 Task 04 · ขั้นที่ 1: หาดอกเบี้ยคุ้มทุนของแต่ละ band = ECL + ต้นทุน" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 13 Task 04 · ขั้นที่ 1: หาดอกเบี้ยคุ้มทุนของแต่ละ band = ECL + ต้นทุน</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 04 · ขั้นที่ 1</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 13 · Credit Decision</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">หาดอกเบี้ยคุ้มทุนของแต่ละ band = ECL + ต้นทุน</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="156.0" width="115.0" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="109.5" y="172.5" font-size="13" fill="#15171a" font-weight="600" text-anchor="middle">ECL % ต่อ band</text>
+<rect x="172.9" y="156.0" width="50.6" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="198.2" y="172.5" font-size="13" fill="#15171a" font-weight="600" text-anchor="middle">cost</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">จาก Step 12</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">+ ต้นทุนจาก Task 02</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="158.0" width="232.0" height="48.0" rx="10" fill="#eff3fe"/>
+<text x="480.0" y="182.0" font-size="17" fill="#2457d6" font-weight="700" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">rate ≈ ECL% + cost</text>
+<text x="480.0" y="199.0" font-size="11.5" fill="#2457d6" font-weight="500" text-anchor="middle">ดอกเบี้ยที่ได้ = เงินที่เสีย</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ทำทีละ band</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676" y1="200" x2="908" y2="200" stroke="#8a9099" stroke-width="1.2"/>
+<rect x="678.0" y="191.2" width="33.7" height="8.8" rx="2" fill="#2457d6"/>
+<text x="695.3" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">A</text>
+<rect x="716.7" y="186.8" width="33.7" height="13.2" rx="2" fill="#2457d6"/>
+<text x="734.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">B</text>
+<rect x="755.3" y="181.5" width="33.7" height="18.5" rx="2" fill="#2457d6"/>
+<text x="772.7" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">C</text>
+<rect x="794.0" y="175.8" width="33.7" height="24.2" rx="2" fill="#2457d6"/>
+<text x="811.3" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">D</text>
+<rect x="832.7" y="169.2" width="33.7" height="30.8" rx="2" fill="#2457d6"/>
+<text x="850.0" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">E</text>
+<rect x="871.3" y="160.4" width="33.7" height="39.6" rx="2" fill="#2457d6"/>
+<text x="888.7" y="214.0" font-size="10.5" fill="#5b6068" font-weight="600" text-anchor="middle">F</text>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ดอกเบี้ยคุ้มทุน</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ต้องสูงขึ้นตามความเสี่ยง</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">คนเสี่ยงควรจ่ายดอกเบี้ยแพงกว่า (risk-based pricing)</text>
+</svg>

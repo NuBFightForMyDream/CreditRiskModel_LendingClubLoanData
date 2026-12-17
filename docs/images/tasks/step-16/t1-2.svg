@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 16 Task 01 · ขั้นที่ 2: โมเดลต้นไม้: SHAP summary จาก valid 2,000 ราย" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 16 Task 01 · ขั้นที่ 2: โมเดลต้นไม้: SHAP summary จาก valid 2,000 ราย</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 01 · ขั้นที่ 2</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 16 · Explainable AI</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">โมเดลต้นไม้: SHAP summary จาก valid 2,000 ราย</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<rect x="52.0" y="156.0" width="79.2" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="91.6" y="172.5" font-size="13" fill="#15171a" font-weight="600" text-anchor="middle">LightGBM</text>
+<rect x="137.2" y="156.0" width="129.2" height="24.0" rx="12" fill="#ffffff" stroke="#dfe2e6" stroke-width="1.2"/>
+<text x="201.8" y="172.5" font-size="13" fill="#15171a" font-weight="600" text-anchor="middle">valid 2,000 ราย</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ต้นไม้ที่ดีที่สุดจาก Step 07</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">ex = shap.TreeExplainer(m)</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">sv = ex(X_sample)</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">shap.plots.beeswarm(sv)</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">สุ่ม 2,000 รายให้เร็ว</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start"></text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676.0" y1="210.0" x2="908.0" y2="210.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="676.0" y1="210.0" x2="676.0" y2="154.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="753.2" cy="177.1" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="697.9" cy="174.7" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="799.9" cy="184.6" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="793.6" cy="181.2" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="690.2" cy="185.4" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="702.0" cy="181.9" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="775.4" cy="181.3" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="731.1" cy="186.2" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="820.0" cy="174.3" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="769.3" cy="186.0" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="896.8" cy="169.7" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="745.7" cy="179.0" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="713.7" cy="178.5" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="861.5" cy="178.9" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="721.8" cy="191.7" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="763.9" cy="187.9" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="802.5" cy="180.7" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="727.3" cy="182.1" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="831.7" cy="188.5" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="810.8" cy="180.3" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="781.7" cy="186.8" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="835.8" cy="171.1" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="735.7" cy="190.6" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="874.5" cy="186.9" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="842.5" cy="187.6" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="708.0" cy="163.9" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="774.0" cy="182.8" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="789.6" cy="187.0" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="690.6" cy="188.9" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="808.1" cy="193.4" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="874.6" cy="187.2" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="812.8" cy="173.0" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="809.6" cy="195.9" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<circle cx="889.8" cy="179.3" r="3" fill="#2457d6" fill-opacity="0.55"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">แต่ละจุด = 1 คน</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ดันความเสี่ยงขึ้นหรือลง</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">SHAP บอกว่าแต่ละ feature ดันความเสี่ยงของแต่ละคนขึ้นหรือลงเท่าไร</text>
+</svg>

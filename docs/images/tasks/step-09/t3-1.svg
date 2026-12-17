@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Step 09 Task 03 · ขั้นที่ 1: รวมแต้มทุก feature ให้เงินกู้ทุกราย" font-family="'Sukhumvit Set','Noto Sans Thai','IBM Plex Sans Thai',Thonburi,'Leelawadee UI',Tahoma,-apple-system,'Segoe UI',sans-serif">
+<title>Step 09 Task 03 · ขั้นที่ 1: รวมแต้มทุก feature ให้เงินกู้ทุกราย</title>
+<rect x="0.5" y="0.5" width="959" height="331" rx="10" fill="#ffffff" stroke="#d8dade" stroke-width="1"/>
+<rect x="32.0" y="26.0" width="141.4" height="28.0" rx="14" fill="#eff3fe"/>
+<text x="102.7" y="45.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="middle">Task 03 · ขั้นที่ 1</text>
+<text x="187.4" y="46.0" font-size="13.5" fill="#5b6068" font-weight="500" text-anchor="start">Step 09 · Credit Scorecard</text>
+<text x="32.0" y="92.0" font-size="23" fill="#15171a" font-weight="700" text-anchor="start">รวมแต้มทุก feature ให้เงินกู้ทุกราย</text>
+<rect x="32.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="52.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">เริ่มจาก</text>
+<path d="M52 156H82L94 168V208H52Z" fill="#ffffff" stroke="#8a9099" stroke-width="1.5" stroke-linejoin="round"/><path d="M82 156V168H94" fill="none" stroke="#8a9099" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="60" y1="180" x2="86" y2="180" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="188" x2="86" y2="188" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="196" x2="86" y2="196" stroke="#dfe2e6" stroke-width="2" stroke-linecap="round"/>
+<text x="102.0" y="172.0" font-size="12.5" fill="#15171a" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">points</text>
+<text x="102.0" y="189.0" font-size="12.5" fill="#15171a" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">_table</text>
+<text x="52.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">แต้มของแต่ละช่วง</text>
+<text x="52.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">จาก Task 02</text>
+<rect x="344.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#eff3fe"/>
+<text x="364.0" y="140.0" font-size="13.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำ</text>
+<rect x="364.0" y="149.5" width="232.0" height="65.0" rx="8" fill="#15171a"/>
+<text x="376.0" y="169.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">for f in features:</text>
+<text x="376.0" y="186.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">  total += bins.map(points)</text>
+<text x="376.0" y="203.5" font-size="11.5" fill="#ffffff" font-weight="500" text-anchor="start" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" xml:space="preserve">  .fillna(neutral_points)</text>
+<text x="364.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">หาช่วงของแต่ละคน → แต้ม</text>
+<text x="364.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ช่วงที่ไม่เคยเห็น = แต้มกลาง</text>
+<rect x="656.0" y="112.0" width="272.0" height="172.0" rx="12" fill="#f4f5f6"/>
+<text x="676.0" y="140.0" font-size="13.5" fill="#5b6068" font-weight="700" text-anchor="start">ได้</text>
+<line x1="676.0" y1="210.0" x2="908.0" y2="210.0" stroke="#8a9099" stroke-width="1.2" stroke-linecap="round"/>
+<rect x="677.0" y="208.3" width="8.5" height="1.7" rx="1.5" fill="#2457d6"/>
+<rect x="687.5" y="206.9" width="8.5" height="3.1" rx="1.5" fill="#2457d6"/>
+<rect x="698.1" y="204.6" width="8.5" height="5.4" rx="1.5" fill="#2457d6"/>
+<rect x="708.6" y="201.0" width="8.5" height="9.0" rx="1.5" fill="#2457d6"/>
+<rect x="719.2" y="196.1" width="8.5" height="13.9" rx="1.5" fill="#2457d6"/>
+<rect x="729.7" y="189.8" width="8.5" height="20.2" rx="1.5" fill="#2457d6"/>
+<rect x="740.3" y="182.4" width="8.5" height="27.6" rx="1.5" fill="#2457d6"/>
+<rect x="750.8" y="174.5" width="8.5" height="35.5" rx="1.5" fill="#2457d6"/>
+<rect x="761.4" y="167.2" width="8.5" height="42.8" rx="1.5" fill="#2457d6"/>
+<rect x="771.9" y="161.5" width="8.5" height="48.5" rx="1.5" fill="#2457d6"/>
+<rect x="782.5" y="158.4" width="8.5" height="51.6" rx="1.5" fill="#2457d6"/>
+<rect x="793.0" y="158.4" width="8.5" height="51.6" rx="1.5" fill="#2457d6"/>
+<rect x="803.5" y="161.5" width="8.5" height="48.5" rx="1.5" fill="#2457d6"/>
+<rect x="814.1" y="167.2" width="8.5" height="42.8" rx="1.5" fill="#2457d6"/>
+<rect x="824.6" y="174.5" width="8.5" height="35.5" rx="1.5" fill="#2457d6"/>
+<rect x="835.2" y="182.4" width="8.5" height="27.6" rx="1.5" fill="#2457d6"/>
+<rect x="845.7" y="189.8" width="8.5" height="20.2" rx="1.5" fill="#2457d6"/>
+<rect x="856.3" y="196.1" width="8.5" height="13.9" rx="1.5" fill="#2457d6"/>
+<rect x="866.8" y="201.0" width="8.5" height="9.0" rx="1.5" fill="#2457d6"/>
+<rect x="877.4" y="204.6" width="8.5" height="5.4" rx="1.5" fill="#2457d6"/>
+<rect x="887.9" y="206.9" width="8.5" height="3.1" rx="1.5" fill="#2457d6"/>
+<rect x="898.5" y="208.3" width="8.5" height="1.7" rx="1.5" fill="#2457d6"/>
+<text x="676.0" y="240.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">คะแนนของ train</text>
+<text x="676.0" y="261.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">valid และ test</text>
+<line x1="310" y1="198.0" x2="332" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M326 192.0L333 198.0L326 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="622" y1="198.0" x2="644" y2="198.0" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round"/><path d="M638 192.0L645 198.0L638 204.0" fill="none" stroke="#8a9099" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.0" y="314.0" font-size="14.5" fill="#2457d6" font-weight="700" text-anchor="start">ทำไม</text>
+<text x="78.0" y="314.0" font-size="14.5" fill="#15171a" font-weight="400" text-anchor="start">ช่วงใหม่ที่ไม่เคยเห็นได้ WoE = 0 จึงได้แต้มกลาง ไม่เอนไปทางไหน</text>
+</svg>
